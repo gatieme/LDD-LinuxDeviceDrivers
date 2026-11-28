@@ -252,6 +252,9 @@ riscv-boom 是用 Chisel 硬件构造语言编写的 RV64G RISC-V 超标量 Berk
 | 13 | [Re-Order Buffer](https://www.cnblogs.com/TaigaCon/p/7604152.html)<br>[Intel Core Microarchitecture Pipeline](https://www.cnblogs.com/TaigaCon/p/7678394.html)<br>[micro-fusion & macro-fusion](https://www.cnblogs.com/TaigaCon/p/7702920.html)<br>[Stack Pointer Tracker](https://www.cnblogs.com/TaigaCon/p/7711504.html)<br>[Branch Prediction](https://www.cnblogs.com/TaigaCon/p/7791303.html) | NA |
 | 14 | [Intel X86 优化指南阅读笔记--基础体系结构](https://zhuanlan.zhihu.com/p/354130316) | NA |
 | 15 | 知乎-拓荒犬的专栏, uOps 哲学三问—— 带你梳理 x86 微架构, [① 我是谁?](https://zhuanlan.zhihu.com/p/509264784), [我来自哪里?](https://zhuanlan.zhihu.com/p/511035787) |
+| 16 | [](https://www.zerotoasiccourse.com/) | [2026/11/25, Matthew Venn
+@matthewvenn, 和我一起，通过我的 Zero to ASIC 课程开启你的芯片设计之旅！数字电路 -> PDK、MOSFET、Verilog 项目、验证、物理设计流程、流片; 模拟电路 -> 原理图绘制、仿真、版图设计、LVS、流片](https://x.com/matthewvenn/status/2125510526092370044) |
+
 
 <br>
 

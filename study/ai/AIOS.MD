@@ -114,6 +114,12 @@ blogexcerpt: 虚拟化 & KVM 子系统
 | 2021 | SBU-FSL | [kernel-ml](https://github.com/sbu-fsl/kernel-ml) | 由纽约州立大学石溪分校(SBU)文件系统与存储实验室(FSL)开发的机器学习框架, 用于优化操作系统和存储系统的性能, 该项目通过 ML 技术自适应地调整存储系统的参数(如预读值), 识别工作负载模式, 使系统能够动态适应复杂多变的应用场景. 相比较手动调优, KML 内存占用小, 开销低. |
 
 
+## 1.5 统一内存
+-------
+
+[](https://github.com/Cinderella-Man/drmshare), [2026/11/27, Kamil Skowron @kamilskowron, 小型 DRMShare 项目更新 - 它现在支持 Maxwell🦖](https://x.com/kamilskowron/status/2126253117482107091), [2026/11/27, Kamil Skowron @kamilskowron, NCCL不让你为同一机箱里的两个GPU添加一种新方式来通信，所以我fork了它并添加了一个。现在大块数据直接从一张卡的VRAM通过PCIe进入另一张卡，没有东西停在系统RAM里。用我的DRMShare项目（从“Hidden Gem”改名）加载后，你只需替换一个.so文件，无需修改你的应用。](https://x.com/kamilskowron/status/2126091888851865689)
+
+
 <br>
 
 *   本作品 / 博文 ([AderStep - 紫夜阑珊 - 青伶巷草 Copyright ©2013-2017](http://blog.csdn.net/gatieme) ), 由 [成坚 (gatieme)](http://blog.csdn.net/gatieme) 创作.

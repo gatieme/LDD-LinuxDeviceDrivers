@@ -56,6 +56,7 @@ blogexcerpt: 虚拟化 & KVM 子系统
 
 [知乎--机器之心--跟不上、读不完？上万篇顶会论文, 这个工具一键分析](https://zhuanlan.zhihu.com/p/1968619277394346770)
 
+[AI Engineer, Step by step guide to becoming an AI Engineer in 2026](https://roadmap.sh/ai-engineer)
 
 # 2 模型
 -------
@@ -71,6 +72,8 @@ blogexcerpt: 虚拟化 & KVM 子系统
 
 [机器之心 - 盘一盘, 2017 年 Transformer 之后, LLM 领域的重要论文](https://www.jiqizhixin.com/articles/2025-06-29-4)
 
+
+[LLM Architecture Gallery, A curated reference for modern language-model architectures](https://sebastianraschka.com/llm-architecture-gallery) [Sebastian Raschka](https://x.com/rasbt) 推出的大语言模型架构图视觉画廊, 这是一个精选的视觉和技术参考, 比较了现代纯文本语言模型、注意力机制和上下文长度. GitHub 地址 [rasbt/llm-architecture-gallery](https://github.com/rasbt/llm-architecture-gallery), 它将每个模型的元数据组织在 models.yml 中, 用于画廊卡片, 并将存储库发布为轻量级的公共数据导出, 而不是完整的网站实现. 主要特性: ① 使用 models.yml 作为画廊卡片的每个模型元数据源. ② 为每个模型条目包含图像路径. ③ 在模型元数据中记录日期. ④为模型条目提供事实表字段. ⑤ 将相关链接与每个模型的元数据一起存储. [RSS 源](https://sebastianraschka.com/llm-architecture-gallery/rss.xml).
 
 | 编号 | 结构 | 描述 |
 |:---:|:---:|:----:|
@@ -183,11 +186,20 @@ blogexcerpt: 虚拟化 & KVM 子系统
 
 [2026/09/22, 苏乐 @ai_suxiaole, Jev与你有什么关系？它提供了一套AI工作流拆分法](https://x.com/ai_suxiaole/status/2102337405508616441)
 [2026/09/23, 蓝哥AI @0xlangeai, 用 Jev 管理 X 书签](https://x.com/0xlangeai/status/2102339022043668855)
-[yibie @yibie, 有人把 Jev 开源复刻了, 还给出了「自己微调」的完整闭环](https://x.com/yibie/status/2104523904932831359)
+[2026/09/28, yibie @yibie, 有人把 Jev 开源复刻了, 还给出了「自己微调」的完整闭环](https://x.com/yibie/status/2104523904932831359)
+[2026/09/21, 小码哥 @xmglab, Jev 接入 Claude Code、Codex 保姆级教程: 让你的 Coding Agent 决策能力直接起飞！](https://x.com/xmglab/status/2101932146416075073)
+[2026/09/20, yibie @yibie, 实测: Jev 与 Laya 对比, 以及测试两者级联方案](https://x.com/yibie/status/2101553680889598094)
 
 [](https://jevable.com)
 
 [Awesome Jev ZH](https://github.com/yzfly/awesome-jev-zh)
+[](https://github.com/v-modal/awesome-jev-tools) 把围绕 Jev 决策模型做的公开项目整理到了一起, 给 AI agent 加路由、加关卡的现成思路都在里面. awesome-jev-tools 光“基础设施、SDK 和集成”一类就收了 250 条, 分类与路由 109 条, 验证与护栏 98 条, 代理决策 80 条.
+
+[](https://github.com/heyjunpenn/awesome-jev) 在 GitHub 上从头翻到尾, 心里真有点顶不住: 页面上几乎满眼都是 Jev, 而 Awesome Jev 这份清单, 干脆把这股热劲一网全收了进来. 先亮几组数: 1️⃣ 640 个开源项目, 清一色拿 Jev 做出来的2️⃣ 横跨 11 个类别、27 种语言3️⃣ 单是 9 月 22 日这一天, 就补进了 110 个, 它不玩虚的: 每个项目都写明白 Jev 替你接下了哪个判断, 后头还缀着证据链接, 不是光喊口号.
+
+[](https://github.com/markrussinovich/venn-vdm), venn, 首个向量决策模型, 就像一个决策/经验哈希表或反应快速路径🤯这个, 结合特定类型的记忆(记忆向量空间的谱系), 可以实现神奇的用例/可能性. venn 的作者提供了一个基于仅 vdm 和 play-action 记忆的 doom 游戏玩法演示. 超级兴奋地看到最近不同碎片正在成为一个真实世界智能实体/物理代理的组成部分.
+
+[2026/11/21, 福叔 @fngly343149, 一个 Rust 命令行能把二十多个决策模型拉到本地跑, 还要不要给云端按次付费？](https://github.com/ollaya-dev/ollaya) ollaya 做的本地决策模型服务, 一条命令拉模型: snap 最多 26 个选项、jevk5 最多 16 个、jeb 有 4B 和 27B、decider 有 0.8B 到 4B; 🔹 RTX 5090 桌面跑 0.13.0, 之后 0.14 到 0.19 六个版本改实现, MCP 在 Claude Code 和 Cursor 一键可用; 🔹 输出带校准概率, 一次决策几百 token, 本地跑不按调用计费; 做 agent 路由和分类的人, 省的是每次问云端那点固定开销. 判断: 高频二选一的场景值, 低频用云端更省心.
 
 ## 2.2 稠密模型与稀疏模型
 -------
@@ -210,6 +222,9 @@ MoE(Mixed Expert Models), 即混合专家模型, 首次在 1991 年的论文 [Ad
 [OLMoE](https://github.com/allenai/OLMoE)
 
 [Awesome MoE LLM Inference System and Algorithm](https://github.com/MoE-Inf/awesome-moe-inference/)
+
+[The Ultimate MoE Training Handbook, How to train a Mixture-of-Experts model at scale, setting by setting, with the runs that back each choice](https://huggingface.co/spaces/huggingface/moe-blogpost) 头部的开源模型基本都是 MOE 大模型, 但这些经验基本没有完全公开里面的细节. 而 huggingface LLM 团队 [Nouamane Tazi @Nouamanetazi](https://x.com/Nouamanetazi) 等人他们花费了800k GPU 小时自己运行实验, 并在刚刚开放的一个《终极MOE大模型训练手册》补齐了这个缺口！ [中文版, MoE 训练终极手册](https://huggingface.co/spaces/fat-pig/moe-blogpost-zh#s-1)
+
 
 | 编号 | 日期 | 模型/论文 | 团队 | 详情 |
 |:---:|:---:|:---------:|:---:|:----:|
@@ -258,6 +273,8 @@ MoE(Mixed Expert Models), 即混合专家模型, 首次在 1991 年的论文 [Ad
 
 [一文弄懂模型知识蒸馏、剪枝、压缩、量化](https://blog.csdn.net/RuanJian_GC/article/details/128841124)
 
+[A Visual Guide to Quantization](https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-quantization)
+
 | 技术 | 描述 |
 |:---:|:---:|
 | 量化 | 类似 "量子级别的减肥", 神经网络模型的参数一般都用 float32 的数据表示, 但如果我们将 float32 的数据计算精度变成 int8 的计算精度. 则可以牺牲一点模型精度来换取更快的计算速度. |
@@ -266,9 +283,25 @@ MoE(Mixed Expert Models), 即混合专家模型, 首次在 1991 年的论文 [Ad
 | 神经网络架构搜索(NAS) | 类似 "化学结构式的重构", 以模型大小和推理速度为约束进行模型结构搜索, 从而获得更高效的网络结构. 参见 [一文详解神经网络结构搜索(NAS)](https://zhuanlan.zhihu.com/p/73785074). |
 
 
+## 2.4 模型可编辑
+-------
+
+按照如下格式
+| 编号 | 日期 | 模型/论文 | 团队 | 详情 |
+|:---:|:---:|:---------:|:---:|:----:|
+| 1 | 2026/11/02 | [Sparks of Weight-Space Programming: LLMs can natively read & write neural network weights](https://rikiyat.github.io/blog/weight-space-programming) | MIT CSAIL | 提出「权重空间编程」: 不让 LLM 写训练循环、不用梯度下降, 而是让前沿模型 GPT-6 Astra 直接读/写其它网络权重. 实验包括: ①只看原始权重识别出 PPO 训练的小游戏策略网络和扩散模型目标; ②从零写出 MinAtar 游戏网络, 部分表现超过 PPO 训练 1 亿步的基线; ③定位 Qwen3.5-0.8B 中导致推理死循环的晚期 MLP 方向, 仅修改 0.016% 权重(约 13.1 万参数), MATH-500 从 7.9% → 48.1%, GSM8K 13.8% → 67.1%, IFEval 21.0% → 62.3%. 本质不是“凭空教会新能力”, 而是移除阻碍已有能力输出的故障(推理循环). 随后 [simonw](https://x.com/simonw) 发帖称在笔记本电脑上用 Qwen 3.8 27B 试了一下, 发现经过 45 分钟多后, 那个模型也能做到同样的事情. [2026/11/03, Qwen 3.8 27B on my laptop can interpret model weights, too](https://simonwillison.net/2026/Nov/3/qwen-can-interpret-model-weights). [2026/11/03, yishan @tspy, 权重空间编程的火花: 大模型可以原生读取和写入神经网络权重(中文版)](https://x.com/tspy/status/2117419870304538934) |
+| 2 | 2026/10/27 | [Logs: LLMs can understand and write neural network weights](https://github.com/RikiyaT/lm_understand-logs) | lm_understand-logs 公开了一组实验的全部过程: 让大模型直接读懂、甚至从零写出神经网络的权重. 它是博文《Sparks of Weight Space Programming》背后八项实验的完整日志. 八个实验个个离谱: 只看权重判断一个网络是拿哪个游戏训出来的、修好一个坏掉的网络、从零写一个 150 万权重的围棋网络、揪出一个爱拍马屁的语言模型、给模型提升数学能力. 用的是 OpenAI 的 gpt-6-astra, 通过 Codex CLI 调用. 很多 AI 研究只给结论, 你没法知道模型到底是怎么做到的. 这份日志把 1125 轮对话全摊开: 发给模型什么、模型回了什么、跑了哪段代码、每个数值怎么评估, 都在里面. Codex 自带的搜索、子代理这些工具全关了, 每一轮都审计过是无工具轮次, 想复核结论可以一轮一轮对着看. |
 
 
+## 2.5 权重硬化
+-------
 
+[2026/11/02, vixhal-baraiya/qwenGPU](https://github.com/vixhal-baraiya/qwenGPU) | [vixha @TheVixhal, 认识 qwenGPU: Qwen3.5-2B, 其权重内部内置一个 SIMT GPU, 在 Qwen 自身的层前面有 45 个编译层, 利用其 Gated DeltaNet 层作为寄存器和内存. ](https://x.com/TheVixhal/status/2116938733815738516)
+
+
+[2026/11/03, 认识一下 qwenFS: Qwen3.5-2B, 其文件系统直接编译到其权重中](https://x.com/TheVixhal/status/2117641713036759494). 没有任何东西在模型外部运行. 它在 Qwen 自身的 24 层前面添加了 8 层, 使用注意力机制来保存文件, 并使用 Gated DeltaNet 状态来保存表格. 每次保存和读取都在模型自身的正向传播中运行. 写入操作将其文本存储在复制层的注意力日志中, 以文件、版本和偏移量作为键. 读取操作使用相同的键, 因此注意力机制会逐个标记精确地复制回文本.
+
+[2026/11/05, Deepak Singh @deepaksinghml, 认识一下 qwenLab: Qwen3.5-9B, 内部居住着六个小型 transformer. 每个都是一个 420k 参数的模型, 学习模块化加法, 这是经典的 grokking 任务. 该模型在自己的前向传播中并排训练它们, 由 Qwen 决定如何进行. ](https://x.com/deepaksinghml/status/2118047922403324115)
 
 # 3 推理框架
 -------
@@ -315,7 +348,8 @@ MoE(Mixed Expert Models), 即混合专家模型, 首次在 1991 年的论文 [Ad
 | 22 | [JD/xllm](https://github.com/jd-opensource/xllm) | 京东 | [京东 xllm 功能介绍](https://xllm.readthedocs.io/zh-cn/latest/features/overview), [xLLM Technical Report](https://arxiv.org/html/2510.14686) |
 | 23 | [Anbeeld/beellama.cpp](https://github.com/Anbeeld/beellama.cpp) | BeeLlama.cpp(或简称 Bee)是一个以性能为核心的 llama.cpp 分支, 旨在从本地 GGUF 推断中榨取更多速度和上下文. 它保留了熟悉的 llama.cpp 工具和服务器流程, 同时增加了 DFlash 投机解码、自适应草稿控制、TurboQuant/TCQ KV 缓存压缩和推理环保护, 并支持完整的多模态. |
 | 24 | [z-lab/dflash](https://github.com/z-lab/dflash) | DFlash 是一种轻量级块扩散模型, 专为投机解码设计. 它能够高效且高质量地进行并行投机. |
-
+| 25 | [](https://github.com/alesha-pro/llm.asm) | [2026/11/27, Swarogan @swarogan, 在一个仅有 24 KB 的操作系统上, 速度比 llama.cpp 快 32%！一位程序员打造了一个仅有 24 KB 的操作系统, 完全使用 x86-64 汇编语言编写, 可直接在硬件上运行 Qwen3-0.6B 模型. ](https://x.com/swarogan/status/2126228659560177910)
+| 26 | [](https://github.com/ddalcu/mlx-serve) |
 
 
 ### 3.1.2 推理加速库
@@ -372,23 +406,37 @@ MoE(Mixed Expert Models), 即混合专家模型, 首次在 1991 年的论文 [Ad
 
 [论文笔记: DejaVu、LLM in Flash、PowerInfer](https://zhuanlan.zhihu.com/p/675585887)
 
-
+[2026/11/04, FHILY👑 @Oluwaphilemon1, Bonsai 2 将 Qwen3.8-27B 据报道已从 55.6GB 压缩至仅 5.9GB, 同时保留了 98.2% 的综合基准性能. ]()
 
 | 编号 | 时间 | 论文 | 描述 |
 |:---:|:----:|:---:|:----:|
 |  1  | 2025/07/17 | [Apple Intelligence Foundation Language Models: Tech Report 2025](https://arxiv.org/abs/2507.13575v3) | 本文系统介绍了支撑 Apple Intelligence 的两代基础语言模型——3B 参数端侧模型(KV-cache 共享 + 2-bit QAT)与基于 Parallel-Track Mixture-of-Experts (PT-MoE) 的服务器模型(track 并行 + ASTC 硬件压缩), 通过架构、训练、推理三层的协同优化, 在公开基准与人类评估上达到与同规模开源基线相当或更优的水平, 同时显著降低内存、延迟与计算成本. |
 |  2  | 2026/04/20 | [Efficient Mixture-of-Experts LLM Inference with Apple Silicon NPUs](https://arxiv.org/abs/2604.18788) | NPUMoE 是一个为 Apple Silicon NPU 设计的 MoE 推理引擎: 通过离线校准 + 静态容量分层 + 分组专家执行 + 负载感知图驻留三件套, 把 MoE 的稠密计算卸载到 NPU、把动态计算留给 CPU, 在 M2 Ultra 上把长上下文 prefill 延迟降 1.32x-5.55x、能效升 1.81x-7.37x、CPU 周期降 1.78x-5.54x, 精度损失 <1.1%. |
 
-
-#### 3.2.2.2 系统垂直整合
+| 日期 | 概要 | 论文 / 链接 | 团队 | 描述 |
+|:---:|:----:|----------:|:----:|:----:|
+| 2025/03 | 通过灵活的内存管理和异步预加载技术提升设备端推理性能 | [FlexInfer: Breaking Memory Constraint via Flexible and Efficient Offloading for On-Device LLM Inference, EuroMLSys '25](https://arxiv.org/abs/2503.03777) | NA | FlexInfer 通过灵活的内存管理和异步预加载技术提升设备端推理性能. 其核心优化策略包括异步预取、平衡内存锁定和灵活的张量保存机制, 能在限定资源下显著提升吞吐率. 核心优化技术:<br>1. 异步预取: 通过提前加载模型参数和中间数据, 减少推理过程中的 I/O 延迟.<br>2. 平衡内存锁定: 动态调整内存分配策略, 避免单一任务占用过多内存导致性能瓶颈.<br>3. 灵活的张量保存机制: 根据计算需求动态调整张量存储方式, 平衡计算效率与内存占用.<br>性能表现: FlexInfer 在端侧推理任务中, 相比传统方法可提升 2~4 倍的吞吐率, 适用于分类、语义分割等场景. |
+#### 3.2.2.2 低内存推理
 -------
+
+
+##### 3.2.2.2.1 显存卸载到 DRAM
+-------
+
+
 
 | 编号 | 时间 | 论文 | 描述 |
 |:---:|:----:|:---:|:----:|
 |  1  | 2024/09/09 | [Hermes: Memory-Efficient Pipeline Inference for Large Models on Edge Devices](https://arxiv.org/abs/2409.04249) |  多 Loading Agent 并行加载 + Daemon Agent 动态销毁已推理层, 在纯 CPU 边缘设备上同时缓解大模型推理的内存压力和 pipeline stall. 通过 Profiler + Planner + Execution Engine 协作, 将模型加载与推理进行流水线并行, Profiler 先把模型每一层都"摸一遍底",记录它的加载时间、推理时间、内存大小; Planner 拿着这份"层简历"在不同内存约束下挑出最优 LA 数; Execution Engine 才真正下场干活, 根据当前内存约束调度 LA + IA + DA + 信号机制. 这是一种典型的"先量体裁衣、再下场干活"的工程哲学. 实测对 BERT/ViT 最高 4.24× 加速、86.7% 内存下降,GPT 风格模型最高 2.58× 加速、90.3% 内存下降. |
 |  2  | 2024/12/04 | [FlexNN: Efficient and Adaptive DNN Inference on Memory-Constrained Edge Devices](https://dl.acm.org/doi/10.1145/3636534.3649391) | FlexNN 针对边缘设备 DNN 推理的"内存瓶颈"问题, 提出 **slicing-loading-computing 联合规划**框架: 离线阶段用 bottleneck-aware layer slicing(按层瓶颈类型选 weights slicing 或 input slicing)切小瓶颈层, 用 preload-aware memory planning(2DBP 半固定时间变体)生成无碎片+零 I/O 等待的内存布局; 在线阶段用 dependency-based synchronization + type-based static allocator 把规划落地为多线程并发执行. 基于 NCNN 实现的 prototype 在 Pixel 6 Pro 上把 ResNet-152 峰值内存砍掉 93.81% 仅增 3.64% 延迟, 支持约 1 秒内动态适配内存预算变化, 是首个把"内存"作为第一优先级设计的移动推理框架.  对应专利 [面向内存受限设备的深度学习模型自适应推理方法及系统(CN118349492A, 202410279838.2)](https://patents.google.com/patent/CN118349492A) |
-|  3  | 2025/09/23 | [Scaling Up On-Device LLMs via Active-Weight Swapping Between DRAM and Flash](https://arxiv.org/abs/2504.08378) | ActiveFlow 是首个支持现代非 ReLU 大模型在移动端实现自适应 DRAM 使用的推理框架, 通过跨层激活权重预加载、稀疏感知自蒸馏、DRAM-Flash 交换 Pipeline 三项技术, 在中端 Pixel 6 上首次部署 Mixtral-8x7B 4bit 模型(1.8 tokens/s @ 2.9GB), 相对原始 24.6GB 内存需求压缩 8.5×. |
 |  4  | 2026/04/09 | [DuoServe-MoE: Dual-Phase Expert Prefetch and Caching for LLM Inference QoS Assurance](https://arxiv.org/abs/2509.07379)| DuoServe-MoE 是面向资源受限单 GPU MoE 大模型服务的双阶段专家调度系统. 采用双阶段调度核心思想——承认 prefill 与 decode 是"两种生意", 差异化调度. 系统的核心张力在于: prefill 不需要预测器(多 token 几乎激活所有专家), 却必须严格控制峰值内存; decode 只需 Top-k 个专家, 却必须把传输延迟彻底藏到计算背后.整体流程分三步: 离线 preprocess → prefill 调度 → decode 调度. 系统由离线预处理与在线服务两部分组成: ① 离线部分收集专家激活路径、统计 popularity 与 affinity、训练一个轻量 MLP 预测器; ② 在线部分则在 prefill 与 decode 两个阶段采用不同的专家调度策略——prefill 用双 CUDA 流在算非 MoE 层的同时流水化预取专家, decode 用三 CUDA 流把"预测下一层专家"与"传输权重"、"执行计算"三者并行起来.<br>① prefill 阶段所有专家激活密集, 不需要预测, 以双 CUDA 流水线, 把搬运藏进计算里, 一条 communication 流专门搬专家权重, 一条 computation 流同时跑非 MoE 层的计算. 进 MoE 层前同步一下确保权重到位, gate 算完后按专家分组 token, 每个专家只取一次权重; ② Decode 用三 CUDA 流并行, comp 流算 Layer N、pred 流预测 Layer N+1、comm 流在 Layer N 第一专家. 以轻量 MLP 预测器预取下一层专家隐藏传输延迟. 最终实现 TTFT 最高 5.34×、E2E 延迟最高 7.55× 提升.  |
+
+##### 3.2.2.2.2 DRAM 卸载到 Flash
+-------
+
+| 编号 | 时间 | 论文 | 描述 |
+|:---:|:----:|:---:|:----:|
+|  3  | 2025/09/23 | [Scaling Up On-Device LLMs via Active-Weight Swapping Between DRAM and Flash](https://arxiv.org/abs/2504.08378) | ActiveFlow 是首个支持现代非 ReLU 大模型在移动端实现自适应 DRAM 使用的推理框架, 通过跨层激活权重预加载、稀疏感知自蒸馏、DRAM-Flash 交换 Pipeline 三项技术, 在中端 Pixel 6 上首次部署 Mixtral-8x7B 4bit 模型(1.8 tokens/s @ 2.9GB), 相对原始 24.6GB 内存需求压缩 8.5×. |
 |  5  | [TurboFieldfare](https://github.com/drumih/turbo-fieldfare) | 开发者 Andrey Mikhaylov 推出的开源 macOS 专属 MoE 模型推理运行时, 7 月 29 日登顶 Hacker News 榜首. 利用 MoE 稀疏激活的天然特性, 搭配分层 LFU 缓存、Metal 异步 IO、SSD 专家权重流式加载, 仅用 2GB 常驻内存在任意 Apple Silicon Mac 本地跑通 Google Gemma 4 26B-A4B, 是端侧 MoE 推理的里程碑式工程实现; 关键技术: 通过 4-8 Bit 混合量化(权重压缩到 14.3GB), 非 Expert 权重(大概 1.68G)和共享 Expert 常驻, 然后通过共享内存池结合 SSD 实现激活权重动态换入换出. |
 |  6  | 2026/06/05 | [NeurIPS'25, FlashMoE: Fast Distributed MoE in a Single Kernel](https://arxiv.org/abs/2506.04667) | [osayamenja/FlashMoE](https://github.com/osayamenja/FlashMoE) |
 |  7  | [Flash-MoE: Streaming a 397B Parameter Mixture-of-Experts Model from NVMe at 5.7 Tokens/Second on Consumer Hardware](https://github.com/danveloper/flash-moe/blob/main/paper/flash_moe.pdf) | [Hacker News, Flash-MoE: Running a 397B Parameter Model on a Laptop](https://news.ycombinator.com/item?id=47476422), 源代码仓库 [flash-algo/flash-moe](https://github.com/flash-algo/flash-moe). 其外还有其他大佬  FORK 后优化的仓库 [anemll/flash-moe](https://github.com/anemll/flash-moe) 实现了 2-4 BIT 量化. [Anemll/anemll-flash-llama.cpp](https://github.com/Anemll/anemll-flash-llama.cpp) 是基于 Llama.cpp 实现的一套. [Anemll/Flash-iOS](https://github.com/Anemll/Flash-iOS), [Anemll/ds4-ssd](https://github.com/Anemll/ds4-ssd). [2026/03/19, @danveloper, Autoresearching Apple's "LLM in a Flash" to run Qwen 397B locally](https://x.com/danveloper/article/2034353876753592372) |
@@ -396,8 +444,50 @@ MoE(Mixed Expert Models), 即混合专家模型, 首次在 1991 年的论文 [Ad
 |  9  | [JustVugg/colibri, Run 744B to 2.8T parameters](https://github.com/JustVugg/colibri)
 | 10  | [FareedKhan-dev/kimi-k3-in-c](https://github.com/FareedKhan-dev/kimi-k3-in-c) |
 | 11  | [MiniCPM-V 4.7]() | [](https://www.qbitai.com/2026/10/503109.html) |
+| 12  | [FlashMoE: Reducing SSD I/O Bottlenecks via ML-Based Cache Replacement for Mixture-of-Experts Inference on Edge Devices](https://arxiv.org/abs/2601.17063) |
+| 13  | [betelgeuse-ai/betelgeuse](https://github.com/betelgeuse-ai/betelgeuse) |玩本地大模型的人都知道稀疏混合专家模型(MoE)有一个极度拧巴的硬件悖论: 在逐词生成的解码(Decode)阶段, 因为每个 Token 只激活极少数专家, 哪怕权重放在系统内存里也能跑得挺快; 但一旦在开头喂入几千字的长提示词进入 预填充(Prefill)阶段, 由于上下文中几乎所有专家(Experts)都会被同时唤醒, 显存装不下的权重必须跨 PCIe 总线反复搬运, 首字等待时间瞬间慢如幻灯片. [2026/11/18, lifcc @mylifcc, 这周在 r/LocalLLaMA 引发高度关注的开源推理引擎 Betelgeuse](https://x.com/mylifcc/status/2122963519448461685), 宣布正式攻克了这个困扰小显存玩家一年的 Out-of-Core MoE 预填充瓶颈. 作者展示了一套在平民级旧硬件上的实测数据: 仅用一张 RTX 3060 12GB 显卡 配合 16GB 普通系统内存, 去跑体积远超显存容量的 DeepSeek V4.1 Flash Q8_XL(1017) 高精度模型. Betelgeuse 没有沿用传统按 Token 顺序触发专家加载的笨办法, 而是通过按层批次重排专家调度与异步 DMA 流水线: 在每一层内部, 先将整批输入 Token 命中的所有专家归并去重, 流式一次性过卡算完后再进入下一层, 彻底消除了跨 PCIe 总线的重复权重抖动. 最终在这张百元级 12GB 老卡上, 硬生生跑出了 62 tok/s 的预填充速度与 19 tok/s 的解码速度！ |
+| [magnitudedev/magnitude](https://github.com/magnitudedev/magnitude) | 把 GPU、内存和 SSD 一起利用起来. 它不是简单地把模型塞进内存, 而是针对稀疏 MoE 模型, 按需从 SSD、内存加载需要的专家参数. 核心能力: 分层推理: 利用显存、内存和 SSD 运行较大的模型; 自动优化: 根据硬件调整推理配置, 支持 GGUF 模型; Agent 集成: 可连接 Codex、Claude Code、OpenCode 等工具; 项目宣称部分测试场景比 Ollama 快 2 倍以上, 但实际速度仍取决于模型、内存和 SSD 性能.  |
 
-[FlashMoE: Reducing SSD I/O Bottlenecks via ML-Based Cache Replacement for Mixture-of-Experts Inference on Edge Devices](https://arxiv.org/abs/2601.17063)
+
+如下几个仓库 Qwen3.8-Flash-Next 以及 DeepSeek-4.1-Flash
+
+[](https://x.com/uctive/status/2123250724649713861)
+
+[2026/11/19, AI Dev Cat @AIDev25, 在strata中, 将--vram-reserve-mlb(VRAM的预留空间设置)多分配一些, prefill速度大幅提升的原因如下. 速度会因是否能激活Layer-major以及额外的作业空间是否能容纳在VRAM中而变化达数十个百分点. 即使未连接显示器, 也需要大约1~1.5GB(目前正在验证中). ](https://x.com/AIDev25/status/2123377208312131640)
+
+[2026/11/26, rS_ローカルLLM×投資 @rS_alonewolf, Strata 的魅力在于, 用普通家庭的 GPU 和 RAM 就能运行 Qwen3.8-Flash-Next 或 Hy4-Flash 这样的大型 MoE 模型.
+安装安装程序并选择模型, 就能马上开始对话. ](https://x.com/rS_alonewolf/status/2125908675890204983) 正值蓬勃发展的时期, 频繁更新, 稳定性很高. 作者汇总了很多 Strata 的 fork
+
+| 编号 | 时间 | 论文 | 描述 |
+|:---:|:----:|:---:|:----:|
+| 13  | NA | [midagedev/bloomery](https://github.com/midagedev/bloomery) | bloomery 是一个用 Rust 从头实现(包括 CUDA 内核)的 MoE 大模型推理服务, 定位是“可平替 llama-server”的高性能服务器. 它主要解决模型太大、一张显卡装不下的问题: 把混合专家模型里被频繁调用的专家放在 NVIDIA GPU 上, 其余专家放到主机内存, 甚至按需从 NVMe 换入, 从而跑起 DeepSeek、Qwen、GLM 等超大 MoE 模型. 接口兼容 OpenAI / Anthropic 和 llama.cpp 的 GGUF 格式与启动参数, 现有客户端基本不用改就能接入, 还支持流式输出、工具调用和并发请求. 256GB 内存, 单卡3090跑 Qwen3.8-Flash-Next, decode ~83 tok/s. , 3090@250W. |
+| 14  | NA | HuggingFace 仓库 [jesdga/Qwen3.8-Flash-Next-Basalt](https://huggingface.co/jesdga/Qwen3.8-Flash-Next-Basalt) 而是 Qwen3.8-Flash-Next(阿里面向 Qwen4 的 MoE 架构预览版, 125B 总参、每 token 激活约 6B, 带视觉和 262K 上下文)的 Basalt 推理专用权重包. 作者 jesdga 把原始权重重打包成 .basalt 单文件格式, 内嵌 tokenizer、MTP 草稿头、视觉投影和量化表, 专门给自研的 Basalt 引擎(Linux + NVIDIA Blackwell 显卡, 如 RTX 5090)用. 它支持 NVFP4、Q8_0、GSQ-RCO、Unsloth 等多种量化, 显存放不下的专家会自动退到系统内存, 并兼容 OpenAI/Anthropic API. 简单说: 这是“让单张消费级 Blackwell 显卡也能跑超大 MoE”的打包推理发行版, 适合本地部署、追求高吞吐和长上下文的用户.
+| 15  | NA | [Niko1221/Strata](https://github.com/Niko1221/Strata) | 仅配备 8GB 显存的 GPU 可以超过 20 个令牌每秒运行 Qwen3.8-Flash-Next, 支持最高 128K 上下文. [2026/11/27, 明子206 @mingzi206, 开源社区现在直接把桌子掀了——4GB 破烂显卡、核显轻薄本, 全部当场复活, 直接在本地硬刚 26.4B 参数、支持 100 万长上下文的高智商 MoE 大模型！
+](https://x.com/mingzi206/status/2126195274704158752)  |
+| 16  | NA | [Qwen-V100-llama.cpp](https://github.com/pentaCoxian/Qwen-V100-llama.cpp) | 一套专门拯救老卡的定制版 llama.cpp 分支(Qwen-V100-llama.cpp), 把两张老旧的 V100 32G 压榨到了极致——不靠 NVLink, 就能把 125B 的多模态 MoE 巨兽 pQwen3.8-Flash-Next](https://huggingface.co/pentacoxian-dev/Qwen3.8-Flash-Next-IQ3E-Q8D-MTP-GGUF) 跑出近 190 tok/s 的断层速度！1️⃣ 放弃负收益的张量并行, 改走极致层切: 两张卡不走开销巨大的 Tensor Split, 而是通过 50 多项底层 PCIe 优化与算子融合做精细化 Layer Split, 双卡功耗锁在 200W, 连 CPU 用的是老旧的至强 E5, 照样彻底抹平跨卡通信瓶颈; 2️⃣ MTP 投机采样直接起飞: 针对代码和结构化任务配合专门定制的 64K 多语言草稿词表, 实测表现极其夸张: 3️⃣ 刀尖舔血吃满 262K 与视觉模态: 很多人以为老卡带不动多模态加长文本, 作者把视觉投影层重新量化为 Q8_0(体积从 904MB 砍到 613MB), 配合图像动态缩放, 最终让 CUDA0 显存卡在 32.26G(极限 32.77G), 硬生生把 262K 全量上下文和 4K 图像理解全塞了进去, 宿主机内存甚至只要 32GB. |
+| 17  | NA | [Niko1221/Strata](https://github.com/Niko1221/Strata) | [Blueorbit @blue0orbit, 我在我的 Windows 笔记本电脑上比较了 Strata 引擎 0.1.52 和 0.1.59, 该电脑配备 RTX 4090 笔记本 GPU(16 GB 显存)和 80 GB 内存. 最大的提升是在预填充阶段, 即模型开始生成文本前处理提示词所花费的时间. ](https://x.com/blue0orbit/status/2120204537067954585) |
+| [QuixiAI/QuixiInfer](https://github.com/QuixiAI/QuixiInfer) | [2026/11/19, Eric Hartford @QuixiAI, 我推出 QuixiInfer —— 我为在单个 GPU 上运行 DeepSeek-v4.1-Flash-1017(256k 上下文)而设计的超级优化推理引擎. ](https://x.com/QuixiAI/status/2123517538697125897)速度约 25-30 tok/s, 在 5090 上可支持多达 3 个并发请求.   从零用 Rust 实现, 灵感来源于 DeepInfer 和 Strata.   使用动态 CPU 和 NVMe 卸载.   |
+| [jesdga95/basalt](https://github.com/jesdga95/basalt) | [2026/11/20, Vik | Practical AI & Tech @uctive, 🚀 Basalt v0.5.0 发布了！今天早上, 我们发布了 Strata 与 Basalt 的基准测试. 而且它们已经过时了！😅](https://x.com/uctive/status/2123494900788277688), 此外 fork 版本 [losingle/basalt](https://github.com/losingle/basalt) [2026/11/27, losingle @losingle, 我们在 Omarchy Linux 上, 使用双卡 AMD Radeon AI PRO R9700(gfx1201, 64GB), 将 Inkling-2-Mini(NVFP4-DQ8 + DFlash 2 + Vision)的显存带宽利用率提升至约 95%——基于 Basalt v0.5.7 构建. ](https://x.com/losingle/status/2126250648492810663) |
+| [](https://github.com/DevDock-AI/Speedy) | Speedy 是一个修改版的 Strata 引擎, 并从 Qwen3.8 Flash Next 125B MoE 中榨取出了令人印象深刻的性能, 使用了一张较旧的显卡. 125B 参数在 RTX 3080 上运行, 只有 10 GB VRAM. 并且高达 152 个 token 每秒！所有结果都使用了 MTP(推测解码), 这意味着预测多个连续的 token 并一起验证它们. 作者还测试了双 RTX 3080 配置, 在 Q2_0 中达到了 187 tok/s, 在 UD-Q4_K_XL 中达到了 111 tok/s. |
+| [SyFI-ServingStudio/SSEngine-GLM5.3-Flash](https://github.com/SyFI-ServingStudio/SSEngine-GLM5.3-Flash) | 🚀 介绍 SSEngine-GLM5.3-Flash: 一个开源预填充引擎, 专为 GLM-5.3-Flash 设计, 支持四张 B200 GPU. 它结合了流水线并行、分层前缀缓存(跨越 GPU 内存、DRAM 和 SSD), 以及最短剩余预填充优先调度器. 📈 在真实硬件上, 它实现了 3.1×(AgentX)和 3.2×(TraceLab)的请求速率, 超越了我们测试过的任何 vLLM 或 SGLang 配置 |
+| [mw00/project-maya](https://github.com/mw00/project-maya) | 在你自己的 GPU 上运行 GLM-5.3 (744 B)、GLM-5.3-Flash (321 B)、DeepSeek-V4.1-Flash-1017 (748 B)、MiniMax-M3.1-Flash (428 B)、Hy4-Flash (220 B)、Ling-3.2-air (128 B) 和 Inkling 2 Mini (26 B). [2026/11/27, Alexey Fateev @superalesha, 我的 PR 刚刚在 Project Maya 中落地: 在单个 RTX 3090 上实现 114 tok/s, 针对一个 120.4 GiB 的 MoE 模型, 支持完整的 262K 上下文. ](https://x.com/superalesha/status/2126105865124302914) |
+| [StartLuxLabs/StartLux-Prism](https://github.com/StartLuxLabs/StartLux-Prism) | [2026/11/27, 福叔 @fngly343149, 4B 到 27B, int8 与 W4A8 两档量化, 单卡每秒 30.9 条读数. StartLuxLabs/StartLux-Prism 是 StartLux-Decision 模型的专用推理后端, 561 星, 主打精确推理而不是近似. ](https://x.com/fngly343149/status/2126096536128077836)
+| [](https://github.com/keinebenutzer/mini_strata) | Strata v0.2.22 是 qwen3.6 的迷你版, 可在 4GB 显存上运行
+在 52k 上下文下, 使用 q4_0 量化可达 36 token/s |
+
+如下几个仓库 Qwen3.8-35B-A3B
+
+[2026/11/10, Qwen AI Fans @QwenAIFans, 一张 12GB RTX 3060, 把 Qwen3.8-35B-A3B 跑到约 50 tok/s. 整模塞不进显存, 就把 26 层 MoE 卸到内存. 解码约 50, 预填充约 550. 温馨提示: 作者单机自测; 配到 262K, 不等于全程都是 50. ](https://x.com/QwenAIFans/status/2119961674283110774), [empero-ai/Qwen3.8-35B-A3B-Distill](https://huggingface.co/empero-ai/Qwen3.8-35B-A3B-Distill)
+
+[2026/11/27, FHILY👑, @Oluwaphilemon1, 据报道, 一位开发者在本地使用 NVIDIA RTX 3060 运行 Qwen3.8-35B-A3B 时实现了这一成绩, 使用的是 llama.cpp, 并额外占用了 16GB 系统内存. ](https://x.com/Oluwaphilemon1/status/2126159387098058824), 参见 [2026/09/17, Doğukan @DogukanUrker, 在单个 RTX 3060 上运行 Empero 的 Qwen3.8-35B-A3B. 12GB VRAM, 16GB RAM. (配置如下)](https://x.com/DogukanUrker/status/2100346050473074805)
+
+| 编号 | 时间 | 论文 | 描述 |
+|:---:|:----:|:---:|:----:|
+|  3  | 2026/10/20 | NA | MiniCPM-V 4.7 35B-A3B 通过 LES 前瞻专家调度(Lookahead Expert Scheduling), 协同优化专家加载、计算调度与权重存取, 再结合 DSpark 投机采样适配, 在 iPhone 17 Pro Max 上仅用 3GB 内存实现无损推理与 13+ token/s 的解码速度.  [前瞻专家调度(Lookahead Expert Scheduling)](https://openbmb.cn/model/minicpm-v-4-7) 让 MoE 在端侧运行只是起点, 真正的挑战是同时保留模型能力与流畅的生成速度. 将专家权重存放在 SSD 等存储中可以突破内存容量限制, 但若加载与计算无法有效并行, 频繁的加载等待就会拖慢生成; 限制专家数量、固定专家集合等方式虽能提速, 却可能以模型能力退化为代价.  配套推理引擎 [OpenBMB/llama.cpp-omni配套推理引擎](https://github.com/OpenBMB/llama.cpp-omni) APP [OpenBMB/MiniCPM-V-Apps](https://github.com/OpenBMB/MiniCPM-V-Apps), 权重 [MiniCPM-V-Apps-gguf/MiniCPM-V-4.7-35B-A3B](https://huggingface.co/tc-mb/MiniCPM-V-Apps-gguf/tree/main/MiniCPM-V-4.7-35B-A3B)
+| 18  | NA | [davide-troiani/moeshift](https://github.com/davide-troiani/moeshift) | 基于 [OpenBMB/llama.cpp-omni配套推理引擎](https://github.com/OpenBMB/llama.cpp-omni) 继续优化, 在其 LES 以及 MoE-SSD 的基础上进一步优化, 支持 Qwen 3.8 Flash Next 125B(qwen4exp) 和 Qwen3.6-35B-A3B(qwen35moe) 的低内存推理. 一台 24GB Mac上的78GB模型不再是笑话. Qwen 3.8 Flash Next : 14 tok/s 解码, 380 tok/s 预填充, 峰值内存 8.5GB; Qwen3.6-35B-A3B 短上下文 5.4 GB, 长上下文 5.6 GB. |
+| 13  | [Edge0-AI/Edge0](https://github.com/Edge0-AI/Edge0) | Edge0 是一个开源流式 MoE 推理框架. 它将经过生产验证的方案——SSD 专家卸载 + Recover-LoRA + prerouter 路由预测——推广为可扩展框架, 在消费级硬件上运行大型稀疏 MoE 模型: 内存峰值由活跃专家集合限定, 而非参数总量. 核心机制: ① SSD 专家卸载: 专家权重按需从存储流式加载; 内存峰值由活跃专家集合限定, 而非参数总量. ② [Prerouter: cross-token routing prediction](https://github.com/Edge0-AI/Edge0/blob/main/docs/prerouter.md): 类似于 MiniCPM-V 4.7 35B-A3B 的 LES. 训练后的预测头提前一步预测专家路由, 使专家加载与前向计算重叠, 而不阻塞计算; 解码吞吐量最高提升 +59%, 收益随存储延迟、模型规模及路由宽度 K 增大. ③Recover-LoRA: 冻结 int4 基座, 通过 FP 教师模型蒸馏训练 LoRA 适配器, 在 4 位下恢复大部分量化损失(见能力评测). 适配器与基座分别存储, 可随时启用或关闭. 两套架构 [edge0-infer](https://github.com/Edge0-AI/Edge0/blob/main/edge0-infer/docs/architecture.md) 和 Edge0-strata. 其中 Edge0-35B 和 Edge0-8B 使用 [edge0-infer 中的原生引擎](https://github.com/Edge0-AI/Edge0/blob/main/docs/legacy-models_zh.md#native-engine-design)(基于 GGML, 提供原生 C++ API), Edge0-145B 与 Edge0-120b 使用 Edge0-strata, 基于 Strata 实现. |
+| 14 | [](https://github.com/incoai/splash) | Mac 本地跑大模型, 速度可能比 llama.cpp 快 5 倍. 一个新的开源推理引擎来了. 专门针对 Apple Silicon 优化, GitHub 已超过 2.4K Stars. 它不是简单封装 llama.cpp, 而是结合 DFlash 2 推测解码、专用 Metal 内核和自动内存管理. 推理加速: 项目测试中, 27B 模型解码速度达到 llama.cpp 的 4.5～5.3 倍, M5 Pro 测试中, Qwen3.6-35B-A3B 解码速度达到 210 Token/s. |
+| [](https://github.com/opensetlabs/openset-llm) | [2026/11/27, 魏咕咕响 @weiwei2018831, 纯 CPU 的 LLM 推理引擎, 8GB 内存跑 27B 大模型还快 4 倍](https://x.com/weiwei2018831/status/2126142342449250324), openset-llm 是一款开源的纯 CPU LLM 推理引擎: 不用 GPU、只要 8GB 内存, 就能让一台普通机器以 17~20 tokens/s 的速度跑起 27B 参数的大模型, 并对外提供 OpenAI 兼容 API. |
 
 
 ### 3.2.3 首 Token 时延优化
@@ -457,7 +547,7 @@ MoE(Mixed Expert Models), 即混合专家模型, 首次在 1991 年的论文 [Ad
 |  3  | 2025/03/07 | [SpecServe: Efficient and SLO-Aware Large Language Model Serving with Adaptive Speculative Decoding](https://arxiv.org/abs/2503.05096) | 在本文提出了 SpecServe, 可根据实时请求负载和系统配置动态调整推测策略. SpecServe 提出了一个理论模型来理解和预测不同场景中推测解码的效率. 此外, 它还实现了智能绘图和验证算法, 以保证最佳性能, 同时实现高 SLO 实现. 在实际 LLM 跟踪上的实验结果表明, SpecServe 始终满足 SLO 并实现了实质性的性能改进, 与最先进的推测推理系统相比, 速度提高了 1.14. |
 |  4  | 2024/05/26 | [Kangaroo: Lossless Self-Speculative Decoding via Double Early Exiting](https://arxiv.org/abs/2404.18911) | [华为诺亚 | 提出自推测解码框架: Kangaroo, 降低成本, 提升大模型推理效率！](https://cloud.tencent.com/developer/article/2415194)
 |  5  | 2024/10/08 | [](https://github.com/vllm-project/speculators) |
-
+|  6  | 2026/05/16 | [Lever: Speculative LLM Inference on Smartphones](https://arxiv.org/abs/2605.16786) |  本文研究在智能手机上以 DRAM–Flash 混合层级部署十亿参数级 LLM 的解码加速问题. 手机 DRAM 容量(约 10 GB)不足以容纳高质量 LLM 权重, 而容量充足的闪存(约 100 GB)随机读带宽仅约 DRAM 的 1/100. 传统的 flash-backed 自回归解码因此受限于每 token 一次完整权重扫描, 端到端延迟由 I/O 支配(实测 I/O 占比 78.3%–93.3%). 作者的观察是: 投机解码(speculative decoding)的"小模型起草 + 大模型成批验证"结构与手机"DRAM 快而小、Flash 大而慢"的层级恰好同构, 可将逐 token 的搬运摊薄为逐轮次的搬运. 然而现有投机解码方法均基于服务器级加速器假设, 未处理移动端的三个问题: 延长的 I/O 延迟、受限的计算并行度、不规则投机执行. Lever 对投机解码的 drafting / verification / execution 三阶段做联合优化: (i) 以 I/O 与计算感知的增益–代价目标构建 token 树, 树规模由边际收益的停止条件内生决定; (ii) 在目标模型中间层插入轻量预测器, 对低价值枝做带多重保护的早期剪枝; (iii) 在 CPU–NPU 上按阶段与批次特征做异构映射. 在三款手机、四个模型、四个数据集共 48 个配置上, Lever 相对 flash-offloaded 自回归基线几何平均提速 2.93×, 相对链式投机解码提速 1.50×, 相对已有移动端方案 EdgeLLM 提速 1.27×. |
 
 #### 3.2.4.2 MTP/Multi-Token Prediction(多 token 预测)
 -------
@@ -467,6 +557,15 @@ MoE(Mixed Expert Models), 即混合专家模型, 首次在 1991 年的论文 [Ad
 |  1  | 2025/07/16 | [Your LLM Knows the Future: Uncovering Its Multi-Token Prediction Potential](https://www.alphaxiv.org/abs/2507.11851) | 实现 MTP 框架, 使预训练的自回归大型语言模型能够执行多 token 预测, 在保持生成质量的同时, 为代码和数学任务提供高达 5.35 倍的推理加速, 以及为一般任务提供约 2.5 倍的推理加速.<br>研究者们评估了自回归模型在语言模型有监督微调阶段对多 token 预测任务的适应能力. 未来值得探索的一个方向, 是在预训练阶段或下游任务自适应阶段引入该方法, 以进一步检验其适用性与效果. 另一个具有前景的研究方向是将基于扩散的生成方法应用于多 token 预测任务. 研究者们认为, 多 token 预测位于完全自回归生成与完全扩散生成之间, 能够在两者之间取得优势的平衡, 兼具效率与质量的潜力. 参见 [机器之心 -- 五倍推理加速, 激发自回归潜能, 苹果新工作让 LLM 预测未来](https://www.jiqizhixin.com/articles/2025-07-24-9) |
 |  2  | 2025/06/13 | [Improving Large Language Models with Concept-Aware Fine-Tuning](https://arxiv.org/abs/2506.07833) | 当前主流 LLM 都依赖 next-token prediction 进行训练,, 但它却让 AI 很难真正理解跨越多 token 的完整概念. 于是南洋理工大学最近提出了一项新技术——概念感知微调 (CAFT), 首次实现将 multi-token prediction(多 token 预测) 引入微调阶段, 让模型能够像人类一样理解和学习完整概念. 原来 LLM 只能碎片化理解每个 token, 现在 CAFT 可以为模型添加额外的辅助头, 在主模型学习下一个词的同时, 帮助学习后续 token, 并通过动态调整权重, 确保模型始终优先优化主要任务的损失. 最终 LLM 可以兼顾多 token 概念学习, 形成更为完整的认知, 在推理和生成能力增强的同时, 既不会影响模型本身, 也不会额外增加多余成本. 参见量子位报道 [知乎 - 量子位 - 突破单 token 预测局限！南洋理工首次将多 token 预测引入微调](https://zhuanlan.zhihu.com/p/1931778341473616685), [项目地址](https://github.com/michaelchen-lab/caft-llm). |
 |  3  | 2025/09/13 | [FastMTP: Accelerating LLM Inference with Enhanced Multi-Token Prediction](https://github.com/Tencent-BAC/FastMTP/blob/main/FastMTP_technical_report.pdf) | 腾讯开源 LLM 推理加速项目: FastMTP, 主要在推理阶段通过增强多词元预测来改进投机解码, 比传统的逐词生成方式, 在保持输出质量无损的同时, 实现平均2.03倍的加速. 其核心是微调一个共享权重的单 MTP 头, 使其在多个因果草稿步中复用, 从而捕捉更长距离的依赖关系, 提高投机解码的接受率. 同时, 在 MTP 头内引入语言感知的词表压缩, 来进一步降低草稿生成的计算开销.<br>1. 投机解码(Speculative Decoding): 借鉴"草稿+验证"的策略, 由一个快速的草稿模型生成多个候选标记, 用主模型进行批量验证, 实现并行处理, 提高推理效率.<br>2. 共享权重的单 MTP 头: 摒弃传统 MTP 的多独立模块设计, 改用共享权重的 MTP 头递归生成多个标记, 减少内存占用, 迫使模型学习更长距离的依赖关系, 提高草稿质量.<br>3. 自蒸馏训练: 使用主模型生成的数据对 MTP 头进行训练, 通过指数衰减的加权交叉熵损失函数, 让 MTP 头优先学习生成与主模型风格和逻辑一致的草稿, 提高草稿的接受率.<br>4. 语言感知词汇压缩: 在草稿生成阶段, 根据输入语境判断语言, 仅计算高频词汇的 logits, 减少计算量, 验证阶段用全量词汇, 确保输出质量不受影响. 参见 [FastMTP – 腾讯开源的大语言模型推理加速技术](https://ai-bot.cn/fastmtp) 和 [【LLM】大模型投机采样Speculative Sampling推理加速](https://blog.csdn.net/qq_35812205/article/details/149914702) |
+
+
+#### 3.2.4.2 MoE Spec
+-------
+
+| 编号 | 时间 | 论文 | 描述 |
+|:----:|:---:|:---:|:----:|
+|  3  | 2025/09/13 | [BigMoMo: Efficient Inference of Large-Scale MoE with Speculative Decoding on Mobile Devices](https://arxiv.org/abs/2609.14643) | BigMoMo 提出用投机解码方案, 整体架构分为"生成流"与"系统支撑"两条带. 生成流是: 快速自回归起草 → 专家准入(草稿剪枝 + 专家剪枝)→ 逐层目标 MoE 验证 → 专家搬运(NPU buffer / DRAM LPDDR5X / Flash UFS)→ 专家执行 → 输出聚合与接受反馈. 系统支撑则由 Flash 组织(布局重组、连续性检测、共访问相关性分析)与执行调度(共享 DRAM 缓存专家、地址重映射、DMA/HVX/HMX 双缓冲)构成. 拆开是三件事: 准入决定搬哪些专家——剪掉不会被接受的草稿分支和低价值专家; 组织决定搬得连不连续——按最近三轮的共载入把专家在 Flash 上排成连续块; 调度决定搬运时顺便算什么——用刚好能覆盖等待时长的计算组填住流水线气泡. 在 4 个 MoE 模型 × 5 个 benchmark × 2 个骁龙平台上相对按需自回归卸载平均加速 4.83×, 相对最佳投机感知基线 1.76×, 并将可支持模型规模推进到 80B. |
+|  4  | 2026/10/28 | [NeurIPS 2026, Why Speculative Decoding Works Better Than Predicted on Sparse MoE Models](https://arxiv.org/abs/2610.38981) |
 
 
 ### 3.2.5 并行解码
@@ -488,7 +587,7 @@ MoE(Mixed Expert Models), 即混合专家模型, 首次在 1991 年的论文 [Ad
 |:---:|:-------:|:---:|:---:|
 |  1  | [b4rtaz/distributed-llama](https://github.com/b4rtaz/distributed-llama) | Bart Tadych(b4rtaz) | Distributed Llama 是一个开源项目, 旨在通过张量并行化技术在多台设备上分布式运行大型语言模型 (LLM). 它可以在普通的 CPU 设备上运行 LLM, 通过分布工作负载来提高推理速度, 并将 RAM 使用量分散到多个节点上, 以加速大型语言模型(LLM) 的推理. 该项目支持 Linux、macOS 和 Windows 操作系统, 并针对 ARM 和 x86_64 AVX2 CPU 进行了优化.<br> 主要功能点:<br>1. 支持多个设备组成集群, 利用张量并行和高速以太网同步, 提高推理性能 <br>2. 支持多种 Llama 模型, 包括 Llama 3.1 405B、Llama 3.3 70B 等 <br>3. 提供简单的命令行工具, 可以快速启动根节点和工作节点 <br>4. 支持 API 服务器, 方便集成到其他应用程序中 |
 |  2  | [exo-explore/exo](https://github.com/exo-explore/exo) | exo 实验室 | exo 是一个可以在家中使用普通设备运行自己的 AI 集群的项目 <br> 主要功能点:<br>1. 支持多种模型, 包括 LLaMA、Mistral、LlaVA、Qwen 和 Deepseek 等 <br>2. 动态模型分区, 可根据当前网络拓扑和设备资源自动优化模型分布 <br>3. 自动发现设备, 无需手动配置 <br>4. 提供与 ChatGPT 兼容的 API<br>5. 采用对等连接架构, 设备之间地位平等. |
-|  3  | [NVIDIA Dynamo](https://developer.nvidia.cn/dynamo) | NVIDIA | NVIDIA Dynamo 是一个开源、低延迟的模块化推理框架, 用于在分布式环境中服务生成式 AI 模型. 它通过智能资源调度和请求路由、优化的内存管理和无缝的数据传输, 实现跨大型 GPU 集群的推理工作负载无缝扩展. NVIDIA Dynamo 支持所有主要的 AI 推理后端, 并提供专门针对大语言模型 (LLM) 的优化, 例如分解服务. |
+|  3  | [NVIDIA Dynamo](https://developer.nvidia.cn/dynamo) | NVIDIA | NVIDIA Dynamo 是一个开源、低延迟的模块化推理框架, 用于在分布式环境中服务生成式 AI 模型. 它通过智能资源调度和请求路由、优化的内存管理和无缝的数据传输, 实现跨大型 GPU 集群的推理工作负载无缝扩展. NVIDIA Dynamo 支持所有主要的 AI 推理后端, 并提供专门针对大语言模型 (LLM) 的优化, 例如分解服务. [2026/11/27, 𝐲𝐮𝐫𝐨 @yur_o_0, 明白了它的运作原理](https://x.com/yur_o_0/status/2126069019262452125) |
 |  4  | [prima.cpp](https://github.com/Lizonghang/prima.cpp) | NA | `prima.cpp` 是 `llama.cpp`(一个性能优异的大模型推理框架)的分布式实现, 它允许您在日常设备上运行 70B 级 LLM--💻 笔记本电脑, 🖥️ 台式机, 📱 手机和平板电脑(GPU 或没有 GPU), 都很好. 参见论文 [PRIMA.CPP: Speeding Up 70B-Scale LLM Inference on Low-Resource Everyday Home Clusters](https://arxiv.org/pdf/2504.08791) |
 |  5  | [cake](https://github.com/evilsocket/cake) | evilsocket | 旨在将消费级硬件组合成异构集群, 其中消费级硬件采用多种操作系统, 包括: iOS、Android、macOS、Linux 和 Windows, 从而使 AI 更易于访问. 主要思路是将 transformer 块分片到多个设备, 以便能够让通常不适合单个设备 GPU 内存的模型运行推理. 对同一工作线程上的连续 transformer 块的推理是分批进行的, 以便最大限度地减少数据传输造成的延迟. |
 
@@ -520,43 +619,63 @@ MoE(Mixed Expert Models), 即混合专家模型, 首次在 1991 年的论文 [Ad
 
 
 
-### 3.2.8 低内存
--------
 
-
-| 日期 | 概要 | 论文 / 链接 | 团队 | 描述 |
-|:---:|:----:|----------:|:----:|:----:|
-| 2025/03 | 通过灵活的内存管理和异步预加载技术提升设备端推理性能 | [FlexInfer: Breaking Memory Constraint via Flexible and Efficient Offloading for On-Device LLM Inference, EuroMLSys '25](https://arxiv.org/abs/2503.03777) | NA | FlexInfer 通过灵活的内存管理和异步预加载技术提升设备端推理性能. 其核心优化策略包括异步预取、平衡内存锁定和灵活的张量保存机制, 能在限定资源下显著提升吞吐率. 核心优化技术:<br>1. 异步预取: 通过提前加载模型参数和中间数据, 减少推理过程中的 I/O 延迟.<br>2. 平衡内存锁定: 动态调整内存分配策略, 避免单一任务占用过多内存导致性能瓶颈.<br>3. 灵活的张量保存机制: 根据计算需求动态调整张量存储方式, 平衡计算效率与内存占用.<br>性能表现: FlexInfer 在端侧推理任务中, 相比传统方法可提升 2~4 倍的吞吐率, 适用于分类、语义分割等场景. |
-
-### 3.2.9 端云协同
+### 3.2.8 端云协同
 -------
 
 两端各有一个互补的瓶颈: prefill 是算力密集, 端侧 NPU 跑 32K prompt 要几十秒, 云侧只需几百毫秒; decode 是带宽密集, 云端 GPU 被一个长回复锁死几十秒, 并发上不去. 云擅长"起头", 端侧单用户 decode 速度其实跟云差不多——所以让云只做 prefill 然后立刻撤退, 是笔划算买卖.
 
 | 日期 | 概要 | 论文 / 链接 | 团队 | 描述 |
 |:---:|:----:|----------:|:----:|:----:|
-| 2025/08 | [P/D-Device: Disaggregated Large Language Model between Cloud and Devices](https://arxiv.org/abs/2508.09035) | 云端大模型只负责 prefill 并立刻把首个 token、一份压缩后的"精简提示"掩码和一小段续写 token 发回, 端侧小模型一边匀速播放这些 token 一边在后台完成自己的 prefill, 随后无缝接管全部 decode——全程不传 KV cache, 就把 TTFT 砍掉 60% 以上、云端吞吐提升最高 15 倍. 传的是首 token + prompt 掩码(bitmask)+ 一小段 token, 刻意绕开 KV cache; 要求端云模型同分布/同家族. 对应 PCT 专利 [WO2026157262A1「Inference method and apparatus」](https://eureka.patsnap.com/patent/WO2026157262A1) |
-| 2026/09 | 模型每生成一个 token, 内部要构建约一百万个数值(~2MB)的隐藏状态, 最后只从 15 万词表里挑一个 token 输出——离开模型的只有约 17 bit, 2MB 被当场丢弃. 而今天所有多模型协作(子智能体、模型委员会、路由调度)全都建立在这 17 bit 上. 做法是训练一个小型"桥"(bridge), 把发送方模型的 hidden states 直接映射到接收方能吃的表示. 关键点: 两端模型权重完全冻结, 桥是系统里唯一被训练的部分. 大模型只做 prefill, 一个 token 都不生成——读完题就停, 全部生成交给小模型. 演示组合: GLM-5.2(753B)→Qwen-3.5(4B). 参见 [2026/09/09, 知乎-绝密伏击, 让 753B 模型闭嘴, 让 4B 模型回答: Mostik 重构大小模型协作](https://zhuanlan.zhihu.com/p/2081085802336072655)
+| 2025/08 | NA | [P/D-Device: Disaggregated Large Language Model between Cloud and Devices](https://arxiv.org/abs/2508.09035) | 云端大模型只负责 prefill 并立刻把首个 token、一份压缩后的"精简提示"掩码和一小段续写 token 发回, 端侧小模型一边匀速播放这些 token 一边在后台完成自己的 prefill, 随后无缝接管全部 decode——全程不传 KV cache, 就把 TTFT 砍掉 60% 以上、云端吞吐提升最高 15 倍. 传的是首 token + prompt 掩码(bitmask)+ 一小段 token, 刻意绕开 KV cache; 要求端云模型同分布/同家族. 对应 PCT 专利 [WO2026157262A1「Inference method and apparatus」](https://eureka.patsnap.com/patent/WO2026157262A1) |
+| 2026/09 | NA | 模型每生成一个 token, 内部要构建约一百万个数值(~2MB)的隐藏状态, 最后只从 15 万词表里挑一个 token 输出——离开模型的只有约 17 bit, 2MB 被当场丢弃. 而今天所有多模型协作(子智能体、模型委员会、路由调度)全都建立在这 17 bit 上. 做法是训练一个小型"桥"(bridge), 把发送方模型的 hidden states 直接映射到接收方能吃的表示. 关键点: 两端模型权重完全冻结, 桥是系统里唯一被训练的部分. 大模型只做 prefill, 一个 token 都不生成——读完题就停, 全部生成交给小模型. 演示组合: GLM-5.2(753B)→Qwen-3.5(4B). 参见 [2026/09/09, 知乎-绝密伏击, 让 753B 模型闭嘴, 让 4B 模型回答: Mostik 重构大小模型协作](https://zhuanlan.zhihu.com/p/2081085802336072655)
+| 2026/11 | NA | [zhenyi4/platour](https://github.com/zhenyi4/platour) | [2026/11/05, 青稞社区 @qingke_ai, 大模型只负责 prefill、小模型自己 decode, 35B→4B 的成绩超过了 753B→4B 的闭源方案](https://x.com/qingke_ai/status/2118162703768592714) | . 但真正值得看的是他们自己泼的那盆冷水. PLatour 的做法很轻: 收发两端全部冻结, 只训练零初始化的线性桥, 把发送方若干层的隐状态按相对深度投影进接收方的残差流, 之后 decode 完全不碰大模型; 只用一个 GRPO 优化桥参数, 不做对齐、不做蒸馏预热. 支持混合注意力、16K 生成预算, 参数比能拉到 100:1 以上. 数字上, 35B→4B 在公开的数学和代码 benchmark 上超过了 Mostik 报告的 753B→4B; 也扩到了 235B→1.7B 和 397B→4B 这种极端尺寸差. 但这篇最有价值的不是成绩, 是 PACT-Check 这套对照: Dummy Transfer(发送方换成固定模板特征)、Irrelevant Transfer(换成无关问题的表示)、Self-Communication(让接收方自己当发送方)、Trained Receiver(直接对接收方做 LoRA 或全参微调), 再加一个 PACT-Score, 衡量相对最强对照的准确率余量. 结论不客气. 一部分任务上, 把发送方信号换掉、甚至直接训接收方, 也能复现大部分提升; 只有化学推理这类任务, PLatour 的增益超出所有对照. 换句话说, 光看 benchmark 涨分, 证明不了「信息真的传过去了」. 这类跨模型协作最容易被自欺, 他们把「增益到底来自哪」做成了可复现的评估协议, 这比刷榜值钱.  |
 
 
-## 3.3 算子库
+### 3.2.9 推理优化 Skill
+-------
+
+[](https://github.com/alesha-pro/inference-optimization-playbook)
+[](https://github.com/sybil-solutions/inference-optimisation-skill)
+
+
+
+
+## 3.3 高性能算子
 -------
 
 
+
+### 3.3.1 算子库
+-------
+
 PaddlePaddle/Anakin
-
 Tencent/ncnn
-
 Tencent/FeatherCNN
-
 dmlc/tvm
-
 ARM-software/ComputeLibrary
 
+
+[](https://x.com/anshulcreates/status/2117763374352040149)
 
 | 日期 | 概要 | 论文 / 链接 | 团队 | 描述 |
 |:---:|:----:|----------:|:----:|:----:|
 | 2025/10 | 通过分块量化和查找表等技术, 动态分配推理计算资源, 提升推理性能 |[Scaling LLM Test-Time Compute with Mobile NPU on Smartphones](https://arxiv.org/abs/2509.23324) | NA | 本文指出, NPU 在典型的 LLM 推理过程中, 其计算资源(尤其是矩阵乘法单元)未被充分利用. 为了利用这部分被浪费的计算能力, 论文提出在移动 NPU 上应用并行测试时计算扩展(指在模型推理阶段通过增加计算量来提升性能的技术)技术, 以提升小模型的性能. 然而, 该方法面临着 NPU 固有的挑战, 包括对细粒度量化(分组更小、更精细)的硬件支持不足, 以及通用计算(指不针对特定 AI 任务的常规计算, 如 Softmax 激活函数计算, NPU 在这类计算上效率通常低于专用矩阵计算)效率低下. 为解决这些问题, 论文引入了两项关键技术: 一是硬件感知的分块量化方案, 该方案将分组量化与 NPU 的内存访问模式对齐;<br>二是基于查找表的高效替代方案, 用于处理 Softmax 和反量化等复杂操作. [微信公众号--NerualTalk--端侧 NPU 的 LLM 测试时计算扩展: 硬件感知块量化与 LUT 优化实现 19.0×GEMM与 2.2×Softmax 加速](https://mp.weixin.qq.com/s/QZNb1IZMN8M-X3VW7ZCndQ), [主仓库](https://github.com/haozixu/llama.cpp-npu), [算子库](https://github.com/haozixu/htp-ops-lib) |
+
+### 3.3.2 AI 自动生成算子
+-------
+
+
+| 日期 | 概要 | 论文 / 链接 | 团队 | 描述 |
+|:---:|:----:|----------:|:----:|:----:|
+| 2026/11 | AI 生成算子 | [ForgeKernel: Self-Evolving Kernels Catching and Surpassing Experts and Agents](https://arxiv.org/abs/2611.04998) | OpenBMB | [2026/10/27, 微信公众号--让你更懂 AI 的 PaperWeekly, 华为三张算子榜被AI「屠」了！](https://mp.weixin.qq.com/s/jpknDSz9hhhniNs8U0uJjg), ForgeKernel 还登顶了两大公开算子榜单: NVIDIA SOL-ExecBench 的 FlashInfer-Bench B200 合集, 以及昇腾 CANNBench 的 A3、950DT、950PR 硬件榜.  |
+
+### 3.3.4
+
+| 日期 | 概要 | 论文 / 链接 | 团队 | 描述 |
+|:---:|:----:|----------:|:----:|:----:|
+| [](https://github.com/flashinfer-ai/flashinfer) | FlashInfer 是面向大语言模型推理服务的 CUDA GPU 内核库 + 内核生成器, 不是聊天服务器, 也不是完整推理框架; 它给 vLLM、SGLang、TensorRT-LLM 这类引擎提供底层算子的“可组装零件”.
+它解决什么问题: LLM 推理里最吃性能的几块——Attention、GEMM、MoE、采样、通信——如果每个框架都手写 CUDA, 重复且难跨架构调优. FlashInfer 用统一 Python API + 多后端 + JIT 生成的方式, 把 Turing 到 Blackwell 的 NVIDIA GPU 都罩住, 按硬件和负载自动挑 FlashAttention-2/3、cuDNN、CUTLASS、TensorRT-LLM 里最合适的后端.
 
 
 ## 3.4 KVCache 与长上下文
@@ -611,6 +730,9 @@ ARM-software/ComputeLibrary
 
 [2026/09/12, SCR @SCR01111, 17 visual resources that make AI concepts MUCH easier to understand 📌](https://x.com/SCR01111/status/2098796099980914725)
 
+### 4.2.1 推理可视化
+-------
+
 | 编号 | 工具 | 团队 | 详情 |
 |:---:|:----:|:---:|:---:|
 |  1  | [Gemma Scope](https://www.163.com/dy/article/J8GVD23005566WT8.html) | Google DeepMind | [Google DeepMind 发布大模型可视化工具 Gemma Scope](https://www.163.com/dy/article/J8GVD23005566WT8.html) |
@@ -660,7 +782,16 @@ ARM-software/ComputeLibrary
 |  46 | [Embedding Atlas: Low-Friction, Interactive Embedding Visualization](https://machinelearning.apple.com/research/embedding-atlas) |
 |  47 | [Diffusion Explainer](https://poloclub.github.io/diffusion-explainer) |
 |  48 | [Neuronpedia](https://www.neuronpedia.org) | 探索模型内部结构、特征、激活函数和可解释性. |
-|  50 | []()
+|  49 | [lyramakesmusic/neuron-explorer](https://github.com/lyramakesmusic/neuron-explorer) | [2026/11/28, lifcc @mylifcc, 每天都在调大模型, 但它在回答问题时, 内部每一层神经元到底在激活什么特征？如果手动把某几个神经元拉高或清零会发生什么？开源项目 neuron-explorer 把 Qwen3.5-4B 放在了显微镜下](https://x.com/mylifcc/status/2126436403055595959). 它的三个核心能力设计得很直接: • 全层神经元激活实时热力透视: 直观看到每个 Token 触发的内部通路; • 干预优先(Steering-First)设计: 直接在 UI 滑块上对特定神经元施加正负干预, 当场对比输出变化; • 4B 尺寸单机流畅运行: 无需庞大的算力集群即可在本地做可解释性实验. 想直观理解大模型内部特征表征、测试提示词之外的特征引导(Activation Steering), 亲手拨动几个神经元比看十篇综述都直接. |
+
+### 4.2.1 训练可视化
+-------
+
+| 编号 | 工具 | 团队 | 详情 |
+|:---:|:----:|:---:|:---:|
+|  50 | [ninetyhe-90/training-explore](https://github.com/ninetyhe-90/training-explore) | 把大模型训练过程变成可以播放、单步和逐项核对的学习实验. 不是术语卡片, 也不是让图标沿连线移动. 直接观察 Token、矩阵、注意力权重、残差、FFN、Logits 和损失怎样变化.  [2026/11/05, ninety是九零 @_ninetyhe, 兄弟们, 自费100万 Token 做了个可以动画学大模型训练的网站！](https://x.com/_ninetyhe/status/2118146282703241534). 告别传统Transformer看书学习方式, 现在Token怎么进模型、注意力怎么算、Loss怎么出来, 直接点播放就能看. 每一步的矩阵和概率也能展开核对.  |
+|  51 | [](https://github.com/levmanovich/manovich-interactive) | Lev Manovich 的「交互式文化可视化工具 + 视觉论文」集合, 核心定位: 把文化研究、媒体理论、文本/图像分析, 做成直接在浏览器里跑、不用装环境、不传服务器的可视化工具. 仓库里有什么: ① ImagePlot 2: 上传一堆图片 → 自动提取视觉特征(亮度、饱和度、色调、对比度等)→ 用散点图 + PCA / t-SNE / UMAP 看图像集合的结构、聚类、演变. ② Text Time-lapse: 导入你写文章时的多个版本(.txt/.md/.docx)→ 可视化“文本是怎么一点点改出来的”, 可逐版看增删改, 还能 3D 堆叠+动画播放. 文件只在本地读取. ③ MoMA Artist Networks: 基于 MoMA 1929–1990 展览数据, 看艺术家共现网络, 按年代/地区/性别筛选. ④ How Photography Was Reinvented 43 Times: 摄影史交互时间线: 从 1820s 到 AI 生成时代的关键技术节点. |
+
 
 ## 4.3 评测平台
 -------
@@ -708,7 +839,8 @@ ARM-software/ComputeLibrary
 | [深度学习论文精读](https://github.com/mli/paper-reading) | 沐神逐段精读深度学习经典和新论文, 录成视频讲解, 已更新 3 年多. 项目收录了 GPT-4、Llama 3.1、Sora、DALL·E 2、Instruct GPT、Whisper、Chain of Thought 等重磅论文的精读视频, 每个视频都是 1 小时左右的深度讲解, 逐段拆解论文内容. 视频同步更新在 B 站和 YouTube, 还包括多模态论文串讲、CLIP 改进工作串讲等系列内容. 除了论文精读, 还有大模型时代下做科研的思路分享、研究方法论等内容. 适合想深入理解经典论文、跟进前沿进展的 AI 研究者和开发者. |
 | [duoan/TorchCode](https://github.com/duoan/TorchCode) | 开源题库 TorchCode: 把"手写深度学习算子"做成 LeetCode 式训练. 基于 Jupyter, 精选 40 题: 从基础算子 → Attention → 完整 Transformer → 训练优化. ⚡ 自动评测: 实时核对输出、梯度流、数值稳定性. 💡 卡住看提示, 做完看参考实现. 🚀 Docker 一键起 / Hugging Face 在线跑 / Google Colab 直接开刷. |
 | [v9ai/ai-engineer-roadmap](https://github.com/v9ai/ai-engineer-roadmap) | 学 AI 工程的资料散落在各处, 缺乏一条从基础到生产的清晰路径. 这个项目整理了 108 节课、15 个主题, 做成了一个带搜索、知识图谱和 AI 辅导的在线学习平台. 这套 AI 工程课程体系, 内容从 Transformer 底层一直讲到怎么在生产环境部署 RAG 和 Agent. 课程本身用语义搜索和全文搜索双引擎做检索, 知识图谱把概念按前置/后续关系连起来. |
-| [AI Engineering from Scratch](https://aiengineeringfromscratch.com) | [Learn it. Build it. Ship it for others.](https://github.com/rohitg00/ai-engineering-from-scratch) |
+| [AI Engineering from Scratch](https://aiengineeringfromscratch.com) | [Learn it. Build it. Ship it for others.](https://github.com/rohitg00/ai-engineering-from-scratch), [2026/11/21, umxss @bkdgiffug,  想系统学习 AI 工程？这个开源课程从底层带你动手实现.  提供了 start-learning 等 skill](https://x.com/bkdgiffug/status/2123970151477547216) , 即可生成个人学习计划 LEARNING.md.
+适合想从原理到实践, 系统补齐 AI 工程能力的开发者.  |
 | [500 artificial intelligence project list with code](https://github.com/ashishpatel26/500-AI-Machine-learning-Deep-learning-Computer-vision-NLP-Projects-with-code) | 把 500 多个 AI/机器学习项目全部汇总到了一起, 最关键的是: 全部附带源码. 无论你是想丰富简历, 还是单纯想通过实战进阶, 这一个仓库就够了: ① 覆盖面极广: 从时间序列预测、情感分析, 到目标检测、生成对抗网络(GAN), 几乎涵盖了所有主流方向; ② 实战导向: 每一个项目都不是空谈理论, 是直接给代码, 上手就能跑. ③ 新手友好: 包含了 30 个 Python 实战练习和大量的深度学习入门案例; ④ 进阶必备: 还有专门针对生产环境的 ML 系统构建指南, 含金量非常高. |
 | [图解大模型算法](https://github.com/changyeyu/LLM-RL-Visualized) | 🌟100+ 原创 LLM / RL 原理图📚, 《大模型算法》作者巨献！ |
 | [人工智能基础设施工程师——学习路径](https://github.com/ai-infra-curriculum/ai-infra-engineer-learning) | 该仓库包含了成为人工智能基础设施工程师的完整 、生产准备学习路径. 通过全面的模块、真实项目以及带有教育性待办事项注释的生产级代码小作品, 你将培养大规模构建、部署和维护机器学习基础设施所需的技能. |
@@ -745,9 +877,28 @@ ARM-software/ComputeLibrary
 | [《AI Infra 大话西游之水滴石穿》——从基础设施到智能未来的工程哲学与实战指南](https://github.com/lilinji/ai-infra-odyssey) | 本专栏历时沉淀, 构建了从底层物理硅基、编译算子到万卡超算调度中枢的完整 8 层工业级技术栈. |
 | [2026/05/22, LLMs 101: A Practical Guide (2026 Edition)](https://x.com/TheAhmadOsman/status/2057590224729911346) |
 | [NVIDIA Model Optimizer](https://github.com/NVIDIA/Model-Optimizer)
-| [](https://github.com/chiphuyen/aie-book) | Chip Huyen 的 AI 工程伴侣仓库. |
-| [大模型学习路线图](https://nano-ai.tech) | [纳米 AI](https://x.com/antiAIvo) 搭建的 Transformer/agent 的理解和学习的网站, [2026/09/04, 纳米 AI, 以"我 跑"→"I run"为例,完整流程是这样的:](https://x.com/antiAIvo/status/2095740082032636215), [2026/09/04, 用"猫吃鱼"这个例子, 理解Transformer-Attention: 注意力机制](https://x.com/antiAIvo/status/2095840337831121183), 注意这里更好理解, [但是有一些错误的认识](https://x.com/gatieme1024/status/2096167289154593084), [通过 GPT2 来学习 Transformer 的注意力机制, 有一些新的感悟, 感觉理解了"注意力"背后的设计思路](https://x.com/antiAIvo/status/2096079171000979581)
-
+| [Resources for AI engineers](https://github.com/chiphuyen/aie-book) | Chip Huyen 的 AI 工程伴侣仓库. 基础模型的普及使人工智能从一门专业学科转变为人人可用的强大开发工具. 本书涵盖了将基础模型从端到端调整以解决现实问题的过程, 涵盖了其他工程领域的经典技术以及基础模型中出现的技术. |
+| [Build A Reasoning Model (From Scratch)](https://github.com/rasbt/reasoning-from-scratch) | 从零开始构建推理模型, 视频合集 [Building Reasoning Models from the Ground Up: A Full Video Course](https://magazine.sebastianraschka.com/p/building-reasoning-models) |
+| [大模型学习路线图](https://nano-ai.tech) | [纳米 AI](https://x.com/antiAIvo) 搭建的 Transformer/agent 的理解和学习的网站, [2026/09/04, 纳米 AI, 以"我 跑"→"I run"为例,完整流程是这样的:](https://x.com/antiAIvo/status/2095740082032636215), [2026/09/04, 用"猫吃鱼"这个例子, 理解Transformer-Attention: 注意力机制](https://x.com/antiAIvo/status/2095840337831121183), 注意这里更好理解, [但是有一些错误的认识](https://x.com/gatieme1024/status/2096167289154593084), [通过 GPT2 来学习 Transformer 的注意力机制, 有一些新的感悟, 感觉理解了"注意力"背后的设计思路](https://x.com/antiAIvo/status/2096079171000979581) |
+| [AI Coding Dictionary](https://www.aicodingdictionary.com/) | Matt Pocock 做的的一个网站 AI Coding Dictionary. 用大白话解释 AI coding 术语的词典, 并且做成了可交互的关系图. AI coding 领域现在术语爆炸 很多词被用得模糊 好多营销话术 这个站点把核心概念拆成短小和非常准确的解释 而且这些词还是非常新的 里面好多词我都没有听说过. 比如我视频中搜索的 software factory / dark factory / 以及 AFK (away from keyboard).  都非常长知识 |
+| [LLM Learning](https://jonathanding.github.io/llm-learning/zh) | [jonathanding/llm-learning](https://github.com/jonathanding/llm-learning), 基于 Astro + MDX + React 构建的 LLM 技术知识库网站, 以交互式可视化的方式讲解大语言模型核心概念. 本项目的所有内容(文章、交互组件、可视化)均由 AI 生成. |
+| [Jason2Brownlee/awesome-llm-books](https://github.com/Jason2Brownlee/awesome-llm-books) | Awesome LLM Books 做了份精选书单, 不是把书简单堆一块儿——每本都要过六道筛选才进榜. 目前收了 24 本, 入门原理、模型构建与训练、应用开发、Prompt 工程、部署这些方向都能找到对口的. 每本还标了作者、出版社、评分和阅读链接, 挑书前先扫一眼就行. |
+| [skyzh/tiny-llm](https://github.com/skyzh/tiny-llm) | 一个开源课程, 用于围绕 Qwen3 构建一个小型 vLLM 风格的推理引擎. |
+| [NVIDIA/Model-Optimizer](https://github.com/NVIDIA/Model-Optimizer) | 一个统一的库, 包含了最先进的模型优化技术, 如量化、蒸馏、剪枝、神经架构搜索、推测解码等. |
+| [inference-engineering](https://www.baseten.co/inference-engineering) | 这是绝对最佳的机器学习入门博客. 训练教会模型它所知道的一切. 推理是指之后发生的一切, 每次有人使用它时, 账单才是真正落在这儿的地方. 要好好服务生成模型, 意味着要跨越技术栈的奇特范围工作: 一端是注意力核心, 另一端是跨三端云端的 GPU 采购.  [learn-inference](https://learn-inference.com) 是 Philip Kiely 的《Inference Engineering》 的互动指南. 它遵循原著的结构, 涵盖同样的主题. 我重写了解释, 并为那些你通过转动旋钮比读一段落更快掌握的部分搭建了模拟器. |
+| [All the Transformer Math You Need to Know](https://jax-ml.github.io/scaling-book/transformers) | 扩展模型所需的所有 Transformer 数学知识, 浓缩在一章中: ① 矩阵乘法占主导地位. 计算量随 N³ 增长, 但内存流量仅随 N² 增长, 因此更大的矩阵乘法更容易饱和; ② 训练 ≈ 6 × 参数 × 标记 FLOPs: 2 次前向 + 4 次后向, 因此是推理的 3 倍; ③ 注意力机制仅在序列长度 > 8× d_model 时才会超过 MLP. 在 d=8K 时约为 64K 标记; 较小的模型会更早达到这一阈值; ④ 完整激活检查点技术可将 6× 提升至约 8×; ⑤ KV 缓存 ≈ 2·S·L·K·H 每个序列, 这就是 GQA 存在的原因. 还涵盖了 MoE 以及 FlashAttention 如何规避二次内存开销.  |
+| [](https://skyzh.github.io/tiny-llm/) |
+| [](https://github.com/datawhalechina/zero-to-sglang/blob/main/README_zh.md) |
+| [](https://github.com/zhuangzhaoyeye/llm_course) | 写给算法工程师的大模型课程: 34 课, 每课从一个问题出发, 用具体数字把机制从头算一遍 |
+| [](https://github.com/TensorTonic/llm-optimization-handbook) | 想在 AI 推理领域工作？从这里开始. 48 个主题, 涵盖量化、KV 缓存、GPU 内核、批处理与服务, 附带动手编码问题. 前 3 个阶段涵盖了大多数面试问题.  |
+| [从 Transformer 的矩阵流转到现代优化器推导(SGD → AdamW → Muon)](https://mizore.blog/posts/from-transformer-matrices-to-muon) | [2026/11/26, 雨夹雪❄️ @mizorewww, 最近在学习llm的基础,我写了一篇博客,里面有各种我自己的学习上的问题和解释,大家可以看一下,参考一下我的困惑](https://x.com/mizorewww/status/2125480111332061423) |
+| [](https://github.com/patchy631/time-to-first-token) | 想在 LLM 推理上死磕到底的, 这份东西得当成硬骨头啃. 一位老哥张罗出一本 LLM 工程师实战手册, 名叫 time-to-first-token, 每天挤出半小时, 磨上 10 周, 凑齐 50 堂课. 一路从头垒起, 直到搭出整套能在生产环境跑的栈: 1️⃣ 先建认知模型, 吃透 Decode 为什么撑爆显存、Prefill 为什么吃满算力; 2️⃣ 硬啃 vLLM 源码, PagedAttention 和调度器核心逻辑一个不跳; 3️⃣ 上 Prometheus、Grafana, 把 TTFT 和队列状态盯死; 4️⃣ 直接怼 1000+ 并发压测, FP8、INT4 量化怎么取舍讲得明明白白. |
+| [](https://cme295.stanford.edu/cheatsheet) | 斯坦福的 LLM/Transformers 速查表, 把现代 AI 的大部分内容浓缩到了短短 6 页里. 这是其中一页的示例. 非常适合用来确保你掌握了所有基础知识, 把它当作机器学习的学习路线图 |
+| [](https://github.com/logitcai/tinybrain) | tinybrain 把一个中文小模型从数据集、分词器一路做到强化学习, 代码和数据全部开源. tinybrain 的作者在 GitHub 简介里写着自己是一名中学生, 11 月 19 日刚在 ModelScope 放出 Small 和 Medium 两个对话研究权重. 学大模型的人大多卡在同一个地方: 教程要么只讲原理, 要么直接甩一个训好的权重, 中间数据怎么攒、分词器怎么训、预训练和对齐怎么接起来, 全是黑箱. tinybrain 把这条链路整个摊开了: 数据集来自 26 个公开来源, 按 nano、mini、base、full 分四档, 最大一档约 600 亿 token; 分词器、模型结构、SFT、多老师蒸馏, 到 GRPO 一类的强化学习, 全在一个仓库里. 按 README 的实测速度, 一张 RTX 5070 Ti 16GB 预训练最小一档约 4 小时, mini 档约 20 小时, 普通玩家也够得着. 别指望拿它当聊天助手, README 写得很实在: 90 道开发题每题答两次, Small 可用回答 13/180, Medium 29/180, 定位就是研究权重. 想看懂大模型是怎么从零长出来的, 这个仓库比十篇科普都管用. |
+| [](https://github.com/samir-sarwar/samir-vllm) |
+| [](https://github.com/jingyaogong/minimind) | 此开源项目旨在完全从 0 开始, 仅用 3 块钱成本与 2 小时训练时间, 即可训练出规模约为 64M 的超小语言模型 MiniMind.  |
+| [](https://huggingface.co/learn/llm-course) |
+| [cme295.stanford](https://cme295.stanford.edu/cheatsheet/) | [斯坦福大学 CME 295 课程: Transformer 与大语言模型速查表](https://github.com/afshinea/stanford-cme-295-transformers-large-language-models/tree/main/zh)
 
 ## 5.2 Survey
 -------
