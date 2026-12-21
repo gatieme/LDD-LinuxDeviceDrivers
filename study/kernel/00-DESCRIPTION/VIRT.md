@@ -201,11 +201,14 @@ jeremy 很早就写了一个 pv ticketlock, 原理大概就是 vcpu 在拿锁了
 
 
 
-# 7 ANDROID
+# 7 X 系统支持
+-------
+
+## 7.1 ANDROID 系统
 -------
 
 
-## 7.1 AnBox
+### 7.1.1 AnBox
 -------
 
 
@@ -215,11 +218,35 @@ Anbox 使用 Linux 命名空间 (user, pid, uts, net, mount, ipc) 在容器中�
 
 容器内的 Android 无法直接访问任何硬件. 所有硬件访问都经过主机上的 anbox 进程. 我们正在重用 Android 中实现的基于 QEMU 的模拟器, 用于 Open GL ES 加速渲染, 容器内的 Android 系统使用不同的管道与主机系统进行通信, 并通过这些管道发送所有硬件访问命令.
 
-## 7.2 Waydroid
+### 7.1.2 wasmdroid
 -------
 
-[Android apps on Linux with Waydroid](https://lwn.net/Articles/901459)
 
+| 时间 | 作者 | 特性 | 描述 | 是否合入主线 | 链接 |
+|:---:|:----:|:---:|:----:|:---------:|:----:|
+| [Android apps on Linux with Waydroid](https://lwn.net/Articles/901459)
+| [Aditya1404Sal/wasmdroid](https://github.com/Aditya1404Sal/wasmdroid) 不用安装安卓模拟器, 不用购买云手机！打开浏览器, 就能运行 Android 17 系统, 拖入 APK 即可运行应用. 通过 WebAssembly 实现浏览器端安卓系统. 本地运行: 基于 LineageOS 24, 无需云端虚拟机. 图形加速: WebGL2 硬件渲染. 系统缓存: 二次访问无需重复下载镜像. 支持 Chrome、Edge, 运行约占用 3GB 内存, 目前仅支持 ARM64 应用.
+| [](https://github.com/mthli/appine) | 
+
+
+
+
+## 7.2 Mac/XNU 系统
+-------
+
+
+
+| 时间 | 作者 | 特性 | 描述 | 是否合入主线 | 链接 |
+|:---:|:----:|:---:|:----:|:---------:|:----:|
+| [](https://github.com/AFK-surf/xnulinux) | AFK | xnulinux 把苹果开源的 XNU 内核编译成 Linux 可加载模块 xnu.ko, 配合 fki.ko 借用 Linux 的内存、网络、GPU 等资源, 不经过虚拟机层, 让 macOS 与 Linux 进程同机原生运行. 已在 ARM64 Linux 上拉起 macOS 27 桌面, Safari、Finder 可用. 目前仅支持 ARM64、需自备 macOS 镜像与 Xcode 环境, 仍属实验性项目. |
+| [](https://github.com/Long0823-1/Linux-Subsystem-for-macOS) | 它是 mxhm11cr/WSM(Windows Subsystem for macOS)的 fork. WSM 的思路是「WSL 之于 Linux, WSM 之于 macOS」: 后台跑一套真 macOS, 把每个 Mac 应用的窗口单独抽出来贴到 Windows 桌面, 配有独立任务栏图标、剪贴板互通、磁盘互访. LSM 做的事是把这套架构从 Windows 整体搬到 Linux: 宿主换成 Linux x86_64 + KVM, 虚拟化用 QEMU, 图形走 reims-vgpu, 引导用 OpenCore + OVMF, 管理界面换成 Qt6. 项目与 Apple、Microsoft 均无关联, macOS 安装时直接从 Apple 下载, 不随项目分发. |
+| [](https://github.com/Long0823-1/Linux-Subsystem-for-macOS-ARM-Support) | 可在 Linux 上无缝运行 macOS 的
+Linux Subsystem for macOS Golden Gate(支持 ARM). |
+| [](https://github.com/tiann/iDroid) | 在一个普通 Android App 里, 原生跑起未经修改的 iOS 用户空间——launchd、约 200 个守护进程、backboardd、SpringBoard, 一路启动到主屏幕. 不刷机、不 root、不解锁 BL、不用 CPU 模拟、不用虚拟机, iOS 的 arm64 代码直接跑在安卓手机的 CPU 上. |
+| [](https://github.com/mxhm11cr/WSM) | WSM(Windows Subsystem for macOS)的仓库, 自称是 macOS 版本的 WSL. Mac 软件能够像普通 Windows 程序那样单独启动运行！支持安装 DMG、PKG、APP 格式的文件, 装完后应用会直接显示在 Windows 任务栏上 |
+| [](https://github.com/anshpay/simbox) | 开源项目 simbox 让 Linux 与 Windows 用户摆脱对 Mac 的依赖: 无需安装 macOS 虚拟机, 就能以接近原生的速度运行未经修改的 iOS 27.2 模拟器, 演示中一台 AMD 锐龙笔记本跑出了 iPhone 18 Pro Max 的 60 帧 Metal 画面, Face ID 与触控交互都正常. 项目把 iOS、iPadOS、watchOS、tvOS 与 visionOS 27.2 模拟器统一收进一个命令行工具, 基于 KVM 与自研图形加速层, 内存占用远小于整机虚拟机, 连 Apple Watch Ultra 4 的表冠与手势都能模拟. |
+| [](https://silike.app/zh) | 不需要 iPhone, 也不需要 Apple 账号. 现在在电脑浏览器里打开就能用, Android 版即将推出.  |
+| [Simbox](https://github.com/anshpay/simbox) | 一个在 Linux 上编排 Apple 模拟器与 macOS 虚拟机的开源 Python CLI, 主打“不用 Mac 也能跑 iOS/iPadOS/watchOS/tvOS/visionOS 模拟器和做 Apple 应用开发”. 它本身不分发 Apple 二进制, 而是把几个底层项目串成一条命令链. 它解决什么痛点传统在 Linux/Windows 上做 Apple 开发, 通常要: 买 Mac 或租云 Mac、装 40+ GiB Xcode、跑嵌套虚拟机、冷启动分钟级. simbox 试图把这条链路压成“Linux 主机 + 一个 CLI”. |
 
 # 8 vCPU scheduling
 -------
@@ -287,14 +314,20 @@ Anbox 使用 Linux 命名空间 (user, pid, uts, net, mount, ipc) 在容器中�
 
 2025 年, Multikernel Technologies Inc 向社区提交了 [Multikernel Goes Open Source: Community-First Innovation](https://multikernel.io/2025/09/18/multikernel-goes-open-source) 方案, 几天后, 字节立即公布了 [parker: PARtitioned KERnel](https://lore.kernel.org/all/20250923153146.365015-1-fam.zheng@bytedance.com) 方案. 两者相比较, Parker 更倾向于静态分区方案, 启动时旧分配好了 CPU/内存/设备, 运行中不再变化. 这样简化了实现和隔离, 但是可能导致资源利用率不高.
 
+[2026/12/03, Embedded Systems · Embedsys Weekly @embedsys,
+同一台机器上运行多个 Linux 内核, 无需虚拟机监控器, 现在还支持 RISC-V. ](https://x.com/embedsys/status/2128101724669850007), [2026/12/02, Linux Multikernel Effort Now Works On RISC-V, AMD IOMMU Integration](https://www.phoronix.com/news/Linux-Multikernel-RISC-V)
+
+[2026/12/12, Cong Wang @c0ngwang, 开发团队成功将 Zephyr RTOS 作为 Multikernel Linux 的派生内核运行, 这是首次通过多内核方式启动非 Linux 内核](https://x.com/c0ngwang/status/2131586552560222656) 在此架构中, Linux 负责为主机分配一个 CPU 和部分内存, 加载 Zephyr 镜像并启动它. 随后两个内核并行运行, 各自使用独立的核心. Linux master 内核可以读取 Zephyr 的控制台输出, 并对其进行停止和重启操作, 且首次启动时无需修改 Zephyr 源码. 
+目前该项目仍处于早期阶段: 仅支持单核 CPU, 运行于 QEMU 模拟器上, 尚未实现共享 I/O 功能. 团队计划下一步在真实硬件上进行测试, 以验证其实用性和性能. 这一进展为异构多内核系统提供了新的可能性. 
+
+[multikernel/kerf](https://github.com/multikernel/kerf) 你的 RISC-V 开发板有 16 个核心. Linux 只用了其中 8 个. SpacemiT K3 有 8 个 X100 核心和 8 个 A100 核心. 一个内核只能运行在其中一种核心上, 因此 A100 一侧一直闲置. 我们把它唤醒了: 在一块开发板上运行三个 Linux 内核, 其中一个运行在主机从未启动的 8 个 A100 核心上. 没有虚拟机监控器, 也没有模拟. 
 
 
 | 时间 | 作者 | 特性 | 描述 | 是否合入主线 | 链接 |
 |:---:|:----:|:---:|:----:|:---------:|:----:|
-| 2020/04/29 | Javier Malave <javier.malave@narfindustries.com> | [Popcorn Linux Distributed Thread Execution](https://lore.kernel.org/all/cover.1588127445.git.javier.malave@narfindustries.com) | 在 Linux 内核中引入 **Popcorn Linux 分布式线程执行** 支持. Popcorn Linux 是由 Virginia Tech 的研究团队开发, 基于 David Katz 的原始论文 [2013, Popcorn: a replicated-kernel OS based on Linux](https://www.kernel.org/doc/ols/2014/ols2014-barbalace.pdf) 和 [2013/05/31, Popcorn Linux: enabling efficient inter-core communication in a Linux-based multikernel operating system](https://vtechworks.lib.vt.edu/items/3c7e76a9-7be5-463c-8a86-79db7e900a63), 支持应用程序在多个主机上运行并动态迁移线程, 具备跨节点共享一致虚拟内存的能力.<br>补丁集基于 Linux 5.2 版本, 目前仅支持 x86 架构, 实现了一个软件级的分布式共享内存系统, 采用读复制/写失效机制维护内存一致性. 当前版本暂时关闭了 L1TF 缓解机制, 后续将予以支持. 同时, 补丁包含新的系统调用、消息层(基于 TCP 的 socket 实现) 、页面与虚拟内存管理服务等. 参见 [phoronix, 2020/04/19, Virginia Tech's "Popcorn Linux" For Distributed Thread Execution Seeking Feedback, Possible Upstreaming](https://phoronix.com/news/Popcorn-Linux-2020-RFC), LWN 报道 [LWN：引人眼球的Popcorn Linux能合入kernel吗？](https://blog.csdn.net/Linux_Everything/article/details/106247623), 仓库地址 [ssrg-vt/popcorn-kernel](https://github.com/ssrg-vt/popcorn-kernel) | v1 ☐☑✓ | [2020/04/29, LORE v1, 0/9](https://lore.kernel.org/all/cover.1588127445.git.javier.malave@narfindustries.com) |
+| 2020/04/29 | Javier Malave <javier.malave@narfindustries.com> | [Popcorn Linux Distributed Thread Execution](https://lore.kernel.org/all/cover.1588127445.git.javier.malave@narfindustries.com) | 在 Linux 内核中引入 **Popcorn Linux 分布式线程执行** 支持. Popcorn Linux 是由 Virginia Tech 的研究团队开发, 基于 David Katz 的原始论文 [2013, Popcorn: a replicated-kernel OS based on Linux](https://www.kernel.org/doc/ols/2014/ols2014-barbalace.pdf) 和 [2013/05/31, Popcorn Linux: enabling efficient inter-core communication in a Linux-based multikernel operating system](https://vtechworks.lib.vt.edu/items/3c7e76a9-7be5-463c-8a86-79db7e900a63), 支持应用程序在多个主机上运行并动态迁移线程, 具备跨节点共享一致虚拟内存的能力.<br>补丁集基于 Linux 5.2 版本, 目前仅支持 x86 架构, 实现了一个软件级的分布式共享内存系统, 采用读复制/写失效机制维护内存一致性. 当前版本暂时关闭了 L1TF 缓解机制, 后续将予以支持. 同时, 补丁包含新的系统调用、消息层(基于 TCP 的 socket 实现) 、页面与虚拟内存管理服务等. 参见 [phoronix, 2020/04/19, Virginia Tech's "Popcorn Linux" For Distributed Thread Execution Seeking Feedback, Possible Upstreaming](https://phoronix.com/news/Popcorn-Linux-2020-RFC), LWN 报道 [LWN: 引人眼球的Popcorn Linux能合入kernel吗？](https://blog.csdn.net/Linux_Everything/article/details/106247623), 仓库地址 [ssrg-vt/popcorn-kernel](https://github.com/ssrg-vt/popcorn-kernel) | v1 ☐☑✓ | [2020/04/29, LORE v1, 0/9](https://lore.kernel.org/all/cover.1588127445.git.javier.malave@narfindustries.com) |
 | 2025/09/18 | Cong Wang <xiyou.wangcong@gmail.com><br>Multikernel Technologies Inc  | [kernel: Introduce multikernel architecture support](https://lore.kernel.org/all/20250918222607.186488-1-xiyou.wangcong@gmail.com) | 引入"多内核架构(multikernel architecture)"支持的补丁集, 旨在使多个独立内核实例能够在同一台物理机上共存并通信. 每个多内核实例可绑定至特定 CPU 核心, 共享硬件资源, 通过增强的 kexec 子系统加载和管理.<br>主要特性包括: 改进工作负载间的故障隔离、增强安全性、比传统虚拟机更优的资源利用率, 以及支持通过 KHO 实现无宕机内核更新. 补丁集核心内容涵盖 kexec 支持多内核加载、x86 引导机制、通用 IPI 通信框架、物理 CPU ID 获取、动态 kimage 追踪及 `/proc` 接口. 参见 [phoronix, 2025/09/21, Multi-Kernel Architecture Proposed For The Linux Kernel](https://www.phoronix.com/news/Linux-Multi-Kernel-Patches) 和 [LWN, 20250923, Multiple kernels on a single system](https://lwn.net/Articles/1038847), [Multikernel Goes Open Source: Community-First Innovation](https://multikernel.io/2025/09/18/multikernel-goes-open-source), [phoronix, 2025/10/19, Multi-Kernel Architecture Patches Updated For The Linux Kernel](https://www.phoronix.com/news/Multi-Kernel-Linux-v2) | v1 ☐☑✓ | [2025/09/18, LORE v1, 0/7](https://lore.kernel.org/all/20250918222607.186488-1-xiyou.wangcong@gmail.com) |
 | 2025/09/23 | Fam Zheng <fam.zheng@bytedance.com> | [parker: PARtitioned KERnel](https://lore.kernel.org/all/20250923153146.365015-1-fam.zheng@bytedance.com) | 字节提出了一项名为 **Parker( Partitioned Kernel)** 的新特性, 旨在支持在单一机器上同时运行多个 Linux 内核实例, 无需传统 KVM 虚拟化. 通过将 CPU、内存和设备资源分区, 由一个"启动内核"( Boot Kernel) 分配资源, 其他"应用内核"(Application Kernel) 各自使用专属资源, 彼此无共享、无通信, 提升可扩展性.<br>主要特点包括:<br>1. 使用 **kexec** 加载内核镜像至预留内存;<br>2. 通过 **kernfs** 提供配置接口;<br>3. 各内核可独立配置优化, 适配不同工作负载; <br>4. 目前缺乏硬件级隔离, 存在安全与容错风险. <br>Parker 适用于高核心数机器, 解决扩展性问题. 参见 [phoronix, 2025/09/23, Bytedance Proposes "Parker" For Linux: Multiple Kernels Running Simultaneously](https://www.phoronix.com/news/Linux-Parker-Proposal). | v1 ☐☑✓ | [2025/09/23, LORE v1, 0/5](https://lore.kernel.org/all/20250923153146.365015-1-fam.zheng@bytedance.com) |
-
 
 
 

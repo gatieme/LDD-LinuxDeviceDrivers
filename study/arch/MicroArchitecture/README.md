@@ -89,6 +89,7 @@ Apple [专利号-WO2021US19353-Apple-ON-DEMAND MEMORY ALLOCATION](https://xueshu
 
 
 关于 flow computing,
+
 [知乎 - 三姨君 - 号称提升 100 倍的 CPU 设计，真相究竟是什么](https://zhuanlan.zhihu.com/p/703697115)
 [知乎 - 毕杰 EETOP 创始人 - 初创公司爆炸性声明：可将任何 CPU 架构性能提升 100 倍！自称 CPU 2.0 时代即将到来！](https://zhuanlan.zhihu.com/p/703140692)
 [知乎 - 降伏其芯 - 解密初创公司 flow computing CPU 架构性能提升 100 倍背后的技术原理](https://zhuanlan.zhihu.com/p/703736037)
@@ -98,6 +99,8 @@ Apple [专利号-WO2021US19353-Apple-ON-DEMAND MEMORY ALLOCATION](https://xueshu
 -------
 
 [pipeline visualizer](https://shioyadan.github.io/sonata), 参见 [2026/09/06, CPU 流水线的可视化, 手头做的东西让 Astra 大大地改得花哨了, 结果出来了个相当不错的. x86-64 上在 gem5 上运行 Coremark 时的样子](https://x.com/r_shioya/status/2096624501018816948)
+
+[Ripes (Qt for WebAssembly)](https://ripes.dk) 可视化所有的 RISC-V 处理器 - 单周期、多周期、5 级、6 级，都有 32 位和 64 位架构. 开源代码 [mortbopet/Ripes](https://github.com/mortbopet/Ripes)
 
 # 5 业界比赛/会议
 -------
@@ -132,7 +135,10 @@ Apple [专利号-WO2021US19353-Apple-ON-DEMAND MEMORY ALLOCATION](https://xueshu
 | IEEE Micro Magzine (IEEE Micro) | NA |
 
 
+# 学习资料
+-------
 
+[2026/12/02, Building z86: Lessons from Implementing an Out-of-Order x86 CPU on FPGA](https://nand2mario.github.io/posts/2026/z86/) 新文章：构建 z86 的经验——一款基于 FPGA 的开源超标量乱序执行 x86 CPU
 
 
 

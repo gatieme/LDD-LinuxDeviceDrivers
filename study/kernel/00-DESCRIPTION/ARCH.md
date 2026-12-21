@@ -1250,7 +1250,13 @@ Loongson 二进制翻译(LBT) 旨在通帮助加速和更高效地处理 LoongAr
 |:-----:|:----:|:----:|:----:|:------------:|:----:|
 | 2024/11/09 |  Qi Hu <huqi@loongson.cn> | [LoongArch: Add Loongson Binary Translation (LBT) extension support](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=bd3c5798484aa9a08302a844d7a75a2ee3b53d05)| 参见 [phoronix, 2023/07/25, Loongson Binary Translation Slated For Linux 6.6 - Helping MIPS / x86 / ARM On LoongArch](https://www.phoronix.com/news/LoongArch-LBT-Linux-6.6) 以及 [phoronix, 2024/09/13, LoongArch KVM To Speed-Up ARM/x86 Binary Translation](https://www.phoronix.com/news/Linux-6.12-LoongArch-KVM). | v ☐☑✓ | [LORE](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=bd3c5798484aa9a08302a844d7a75a2ee3b53d05)|
 
+### 6.7.5 其他
+-------
 
+[2026/11/28, uda @AlAssaf_H, emp3r0r RVVM — Linux BOF、RV32IMA 仿真、跨架构执行、访客到主机的系统调用转换。](https://x.com/AlAssaf_H/status/2126345681430315214), 参见 [Linux C2 from Scratch 0x01: Virtualising Your Malware](https://jm33.me/linux-c2-from-scratch-0x01-virtualising-your-malware.html)
+
+[](https://github.com/mrexodia/RiscyWorkshop)
+[RISC-Y Business: Raging against the reduced machine](https://secret.club/2023/12/24/riscy-business.html)
 
 ## 6.8 原子操作
 -------

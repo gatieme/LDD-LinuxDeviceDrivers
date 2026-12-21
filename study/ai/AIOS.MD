@@ -117,7 +117,8 @@ blogexcerpt: 虚拟化 & KVM 子系统
 ## 1.5 统一内存
 -------
 
-[](https://github.com/Cinderella-Man/drmshare), [2026/11/27, Kamil Skowron @kamilskowron, 小型 DRMShare 项目更新 - 它现在支持 Maxwell🦖](https://x.com/kamilskowron/status/2126253117482107091), [2026/11/27, Kamil Skowron @kamilskowron, NCCL不让你为同一机箱里的两个GPU添加一种新方式来通信，所以我fork了它并添加了一个。现在大块数据直接从一张卡的VRAM通过PCIe进入另一张卡，没有东西停在系统RAM里。用我的DRMShare项目（从“Hidden Gem”改名）加载后，你只需替换一个.so文件，无需修改你的应用。](https://x.com/kamilskowron/status/2126091888851865689)
+[](https://github.com/Cinderella-Man/vramshare), [2026/11/27, Kamil Skowron @kamilskowron, 小型 DRMShare 项目更新 - 它现在支持 Maxwell🦖](https://x.com/kamilskowron/status/2126253117482107091), [2026/11/27, Kamil Skowron @kamilskowron, NCCL不让你为同一机箱里的两个GPU添加一种新方式来通信, 所以我fork了它并添加了一个. 现在大块数据直接从一张卡的VRAM通过PCIe进入另一张卡, 没有东西停在系统RAM里. 用我的DRMShare项目(从“Hidden Gem”改名)加载后, 你只需替换一个.so文件, 无需修改你的应用. ](https://x.com/kamilskowron/status/2126091888851865689), [Kamil Skowron
+@kamilskowron, VRAMShare(没错, 我又改名了😅)的 NCCL 分支 v3 发布了 🎉](https://x.com/kamilskowron/status/2128415472559210728)
 
 
 <br>

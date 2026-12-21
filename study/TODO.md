@@ -1091,6 +1091,8 @@ diagrams 下存储了架构图的素材信息
 当前仓库还有未提交的代码, 最后使用 @git-commit 提交这个提交一个 COMMIT, 要求 COMMIT 描述为纯英文
 1. 注意请将我 git add 的代码提交, 没有 add 的请不要 COMMIT
 
+我更新了 cann-local-lm 的代码到最新版本, 请基于最新的代码, 继续分析下整体架构, 并更新 docs 下的分析文档
+
 
 [AI开发】—— OpenCode双插件协同开发指南](https://blog.csdn.net/Lvyizhuo/article/details/157686197)
 [[Question]: How to get the status of background agents? #917](https://github.com/code-yeongyu/oh-my-opencode/issues/917)
@@ -1231,7 +1233,6 @@ https://github.com/tickflow-org/tickflow
 https://github.com/x1xhlol/system-prompts-and-models-of-ai-tools
 https://github.com/IsHexx/system-prompts-and-models-of-ai-tools-chinese
 https://github.com/tangshimin/MuJing
-https://github.com/JOYCEQL/magic-resume
 https://github.com/decksters-lab/fastfetch/tree/main
 https://github.com/mayukh4/linux-android
 https://github.com/HKUDS/RAG-Anything
@@ -1266,7 +1267,10 @@ https://docu.md
 https://github.com/rockorager/comview
 https://diffshub.com
 https://github.com/nkzw-tech/codiff
-
+https://github.com/baberjaved/marko-md
+https://github.com/oil-oil/oil-diff
+https://github.com/amalucelli/dffy
+https://github.com/jihe520/agent-graph
 
 ===GIT===
 https://github.com/affromero/gitpane
@@ -1284,10 +1288,13 @@ https://github.com/github/github-mcp-server
 https://github.com/AmintaCCCP/GithubStarsManager
 [2026/06/08, 陈成 @chenchengpro, AI 写代码比人审代码快太多, 瓶颈早就从「produce diff」挪到了「validate diff」. no-mistakes 这个 Go 工具的思路很巧: 在你的仓库和真实远端之间塞一个本地裸仓库当「闸门」, 你 push 到 no-mistakes 这个 remote 而不是 origin(origin 永不被劫持, 普通 push 照常), 它就在一个一次性 worktree 里跑一条固定九步流水线 intent→rebase→review→test→document→lint→push→pr→ci, 全过了才转发上游并自动开干净 PR. ](https://x.com/chenchengpro/status/2063991395543859443)
 https://github.com/521xueweihan/HelloGitHub
-https://gh.jiayouvibe.com, 阿喵给你推荐这个工具: GitHub Open Data. 它做了一件很反常识的事: 把 GitHub 变成了一个“项目信息流”. 不再是搜索仓库, 而是直接刷开源项目. 
-https://github.com/Younesfdj/gitfut, 有点意思, 只要把 github 改为 gitfut 就可以把你的 GitHub 个人资料统计数据做成 FIFA 球员卡的样子, 谁看了都想点一下. 
+https://gh.jiayouvibe.com, 阿喵给你推荐这个工具: GitHub Open Data. 它做了一件很反常识的事: 把 GitHub 变成了一个“项目信息流”. 不再是搜索仓库, 而是直接刷开源项目.
+https://github.com/Younesfdj/gitfut, 有点意思, 只要把 github 改为 gitfut 就可以把你的 GitHub 个人资料统计数据做成 FIFA 球员卡的样子, 谁看了都想点一下.
 https://gitfut.com/gatieme
 https://zaowujuzhen.com/maker/radar/github
+https://ghfind.com/discover
+https://xinrui-z.github.io, 感觉有很多朋友喜欢我的个人主页, 现已开源. 1-bit 黑白像素风, 除了一些个人介绍, 还在主页增加了动态天气效果.
+
 
 ===REPO 分析===
 https://github.com/lirantal/repolyze [2026/04/20, Geek Lite @QingQ77, 在阅读代码之前, 用 git 命令快速摸底一个仓库的健康状况. ](https://x.com/QingQ77/status/2046048707284791322)
@@ -1341,12 +1348,15 @@ https://github.com/Z4nzu/hackingtool
 https://github.com/cuixueshe/earthworm
 julebu.ai
 https://github.com/UlionTse/translators
-https://github.com/zyronon/TypeWords, 结合背单词 + 打字练习📘 内置20+词库（CET4/6、雅思、托福…）🧾 自动生成生词本和错词本👨‍💻 程序员专属API词库
+https://github.com/zyronon/TypeWords, 结合背单词 + 打字练习📘 内置20+词库(CET4/6、雅思、托福…)🧾 自动生成生词本和错词本👨‍💻 程序员专属API词库
 🎧 支持英美音发音 + 音标显示
 https://github.com/xiaochong/hi-kid
 https://engoo.com/app/materials/en
+https://github.com/byoungd/English,
 https://github.com/byoungd/English-level-up-tips
-https://github.com/nicejade/gpt-wordbook
+https://github.com/nicejade/gpt-wordbook, GitHub 上发现一个宝藏项目「智析单词书」, 收录了 11960+ 英语核心词汇, 利用 GPT 深度解析每一个单词. 除了常规的音标、词义、例句, 还会拆解词根词缀、讲解历史文化背景、关联同义词和反义词, 甚至生成有趣的助记故事, 帮助你理解并记住单词. 支持手机、电脑在线学习, 采用 MIT 协议开源, 也可以自行部署.
+
+正在备考四六级、考研、雅思、托福的朋友, 建议收藏！
 https://github.com/mengxi-ream/read-frog
 https://github.com/Cuimao777/cuimao-translator
 https://keybr.com
@@ -1356,8 +1366,9 @@ https://github.com/Cookee24/PairTranslate 配对翻译插件
 https://julebu.co/
 https://github.com/fishjar/kiss-translator
 https://en.kyrgk.com
-https://github.com/RealKai42/qwerty-learner, 一个练英语的硬核工具：Qwerty Learner。把背单词直接塞进打字练习里，一边敲一边记，效率拉满。
-https://github.com/echo-loop/Echo-Loop
+https://github.com/RealKai42/qwerty-learner, 一个练英语的硬核工具: Qwerty Learner. 把背单词直接塞进打字练习里, 一边敲一边记, 效率拉满.
+https://github.com/echo-loop/Echo-Loop, 找到一款学英语的开源神器: Echo Loop
+一款科学、高效的 AI 英语听说训练 App, 通过精听、跟读、盲听、复述和间隔复习, 自动驱动学习者把每一段音频真正练懂、练熟、练到会说. 可以导入音频和字幕, 支持安卓和苹果移动端, 桌面和AI功能后续也在规划中
 https://readto.ai/
 @midudev
 从零开始 → http://curso-ingles.com
@@ -1366,52 +1377,78 @@ https://readto.ai/
 通过电影 → http://playphrase.me
 剑桥 → http://cambridgeenglish.org
 听力 → http://bbc.co.uk/learningenglish
+https://www.bbc.co.uk/programmes/p02pc9s1/episodes/player?page=1, 听英语时, 总觉得完整的长播客啃起来太吃力? 想找个过渡, BBC Learning English 的 Classic Stories 栏目挺对路. 《1984》《小妇人》《双城记》《罗密欧与朱丽叶》这些文学经典, 被它统统压成短篇音频故事, 还顺手揪出高频词和花样用法拆给你听. 一集都不长, 语速也提着走, 故事瘾先过足, 听力、词汇、语感顺道补上, 初中级水平的人拿它练, 简直太贴心了.
 https://github.com/HoraceLuBFA/en-zh-translation-polish
 @tinyfool
 https://github.com/forestai123456/hear-me-out, 听我解释
-Chrome / Edge 浏览器扩展 — 为网页视频生成实时 AI 字幕, 支持网页翻译和划词翻译. 
+Chrome / Edge 浏览器扩展 — 为网页视频生成实时 AI 字幕, 支持网页翻译和划词翻译.
 https://engoo.com/app/materials/en
-https://github.com/tangshimin/MuJing, 幕境是一款通过电影、美剧或文档中的真实语境学习英语单词的应用，让您在原汁原味的情境中记忆词汇，提升学习效率。
-https://github.com/byoungd/up, 这篇爆火的英语学习指南，核心只有一句话：你以前学英语的方式，从根本上就错了。传统的死记硬背路线，几乎全踩雷。真正高效的路径完全不同
+https://github.com/tangshimin/MuJing, 幕境是一款通过电影、美剧或文档中的真实语境学习英语单词的应用, 让您在原汁原味的情境中记忆词汇, 提升学习效率.
+https://github.com/byoungd/up, 这篇爆火的英语学习指南, 核心只有一句话: 你以前学英语的方式, 从根本上就错了. 传统的死记硬背路线, 几乎全踩雷. 真正高效的路径完全不同
 
 1」Trancy  官网 http://trancy.org
-除了沉浸翻译, 还有 YouTube 双语字幕功能, UI 更好看, 目前搭配DeepSeek 主力在用. 免费, 高级功能付费, 闭源. 
+除了沉浸翻译, 还有 YouTube 双语字幕功能, UI 更好看, 目前搭配DeepSeek 主力在用. 免费, 高级功能付费, 闭源.
 2」FluentRead 流畅阅读 ,免费开源 https://github.com/Bistutu/FluentRead
 3」KISS Translator 简约翻译 , 免费开源 https://github.com/fishjar/kiss-translator
 4」Read Frog 陪读蛙 免费开源 https://github.com/mengxi-ream/read-frog
 http://github.com/tangshimin/MuJing, GitHub 上的开源工具 MuJing(幕境), 把电影、美剧、字幕和文档里的真实表达变成你的词汇课堂: 在情境中理解, 在反复出现中巩固, 再通过练习把记忆“锁死”. 在线地址: https://mujingx.com
 [2026/07/01, 墓碑科技 @mubeitech, 学外语最省钱、也最粗暴的办法: 边快走, 边像疯子一样自言自语. 这套方法有个正经的名字, 叫“影子跟读法”(Shadowing). ](https://x.com/mubeitech/status/2072007624770424995)
-https://github.com/deusyu/translate-book/tree/main Claude Code Skill, 使用并行 subagent 将整本书(PDF/DOCX/EPUB)翻译成任意语言. 
+https://github.com/deusyu/translate-book/tree/main Claude Code Skill, 使用并行 subagent 将整本书(PDF/DOCX/EPUB)翻译成任意语言.
 [2026/07/08, Rey判断位｜英语自由 @ReynoldDai, 英语接入世界是判断位的第1块积木,  打开人生选项集的起点](https://x.com/ReynoldDai/status/2074814728376135913)
 [2026/07/08, 董币哥 @NextBullReady, 个人认为目前实现全英交流最快的方式之一, 最快7天见效](https://x.com/NextBullReady/status/2074705283570602292)
 [2026/07/07, 孤桜ETH @GYLQ520, 2017年, 有位朋友向他请教“高效学英语的路径”, 他当场梳理了一份实操指南. ](https://x.com/GYLQ520/status/2074487666389991700)
 [Huan @Huanusa, 会英语-能用其实只需要这850个单词！](https://x.com/Huanusa/status/2075222778207162464), 我写了一个iOS的应用: 词骨英语850, http://lei-lei.org/850s, 有对应的单词游戏网站, 大家可以自由学习, 😂 巧了我这也有一个对应的网站: https://ogden-basic-english-7s7.pages.dev
 ENGSENCE, 韩国人学英语
 https://english.modengsir.com, 英语点读
-learn.kugua.cn, 这个我做的儿童英语口语学习的，可以交流下，免费的，需要注册，因为需要token
-https://github.com/RealKai42/qwerty-learner, 这软件qwerty-learner专治键盘工作者：一边背单词一边练打字，打错必须重来，把正确拼写焊进肌肉记忆。四六级、考研、GRE、程序员词库全有，还有 VSCode 摸鱼插件。
-https://waiyuka.cc/zh-CN, 轻松背单词, AI 配图 + 标准发音 + 英语音素级发音分析，让单词学习更高效. 覆盖西班牙语、法语、德语、英语、日语，共 3 万+ 词库.
-《床头灯英语》1到5级打包，号称用3000词读遍世界名著，文本、音频、PDF都齐。
-https://parroto.app/id#google_vignette, 怎么可能功能这么齐全——有英语短视频、词汇游戏、听写练习、跟读练习，甚至还有 TOEIC 和 IELTS 模拟测试。而且大部分功能都是免费的
-https://fluentdictation.com/zh, 发现一个挺好用的免费英语听写在线网站：FluentDictation。
-Book Dash, 是一个提供英文绘本的公益网站：词汇量较小、句子结构简单、配图丰富，适合英语入门，也适合家长陪孩子共读。部分绘本还配有真人朗读和视频，能同时练阅读与听力。
+learn.kugua.cn, 这个我做的儿童英语口语学习的, 可以交流下, 免费的, 需要注册, 因为需要token
+https://github.com/RealKai42/qwerty-learner, 这软件qwerty-learner专治键盘工作者: 一边背单词一边练打字, 打错必须重来, 把正确拼写焊进肌肉记忆. 四六级、考研、GRE、程序员词库全有, 还有 VSCode 摸鱼插件.
+https://waiyuka.cc/zh-CN, 轻松背单词, AI 配图 + 标准发音 + 英语音素级发音分析, 让单词学习更高效. 覆盖西班牙语、法语、德语、英语、日语, 共 3 万+ 词库.
+《床头灯英语》1到5级打包, 号称用3000词读遍世界名著, 文本、音频、PDF都齐.
+https://parroto.app/id#google_vignette, 怎么可能功能这么齐全——有英语短视频、词汇游戏、听写练习、跟读练习, 甚至还有 TOEIC 和 IELTS 模拟测试. 而且大部分功能都是免费的
+https://fluentdictation.com/zh, 发现一个挺好用的免费英语听写在线网站: FluentDictation.
+Book Dash, 是一个提供英文绘本的公益网站: 词汇量较小、句子结构简单、配图丰富, 适合英语入门, 也适合家长陪孩子共读. 部分绘本还配有真人朗读和视频, 能同时练阅读与听力.
 我觉得 CapWords 挺好的啊
-火遍海淀妈妈圈的清华附小英语动画片，1-6年级覆盖小学全部英语知
-免费英语听力网站：ELLLO。
+火遍海淀妈妈圈的清华附小英语动画片, 1-6年级覆盖小学全部英语知
+免费英语听力网站: ELLLO.
 https://www.bbc.co.uk/learningenglish/, BC Learning English
-有简单，普通和难度的分级，可以根据自己的水平选择，甚至从基础学起都可以。视频可以看，音频可以听，视频和音频的台本-对话台词-都可以免费下载。非常适合学习。
+有简单, 普通和难度的分级, 可以根据自己的水平选择, 甚至从基础学起都可以. 视频可以看, 音频可以听, 视频和音频的台本-对话台词-都可以免费下载. 非常适合学习.
 每天分享一个宝藏网站第三十七期
 今天要讲的是http://ameponline.homeaffairs.gov.au
 跟着迪士尼电影学习英语
-https://simple.wikipedia.org/wiki/Main_Page, 它是维基百科的「简单英语版」，把复杂词汇和长句改写成更易懂的表达。读百科的同时，把英语阅读也练起来。
-练习英语口语的app，名字是Unscript （脱稿）， https://x.com/wulianwen1/status/2100065447785935253
+https://simple.wikipedia.org/wiki/Main_Page, 它是维基百科的「简单英语版」, 把复杂词汇和长句改写成更易懂的表达. 读百科的同时, 把英语阅读也练起来.
+练习英语口语的app, 名字是Unscript (脱稿),  https://x.com/wulianwen1/status/2100065447785935253
 开口鸭, https://apps.apple.com/cn/app/%E5%BC%80%E5%8F%A3%E9%B8%AD-%E4%BB%8E%E4%B8%8D%E6%95%A2%E8%AF%B4%E5%88%B0%E4%BC%9A%E8%A1%A8%E8%BE%BE/id6761402209
-https://github.com/knowledgefxg/learning-english, 精选优质英语学习资源合集，专注于听说读写等核心技能的提升。包含语法、词汇和媒体资源，助您更好地学习英语。
-https://github.com/kkkoaoa/biscuit-studio, 小饼干英语视频工坊：从英语知识点到 30 秒竖屏教学视频的一站式 AI 创作工具。 已上线，网址可见：
-https://github.com/gtiipoi/ielts-practice, 备考雅思听力，这个开源项目可以直接上手刷题。IELTS Listening Practice 把雅思听力题搬到网页上：不用装软件，打开就能练。适合用电脑做精听、熟题型：音频、题目、答案一页搞定，做完立刻对照解析，不用再到处找音频和 PDF、来回切换。
+https://github.com/knowledgefxg/learning-english, 精选优质英语学习资源合集, 专注于听说读写等核心技能的提升. 包含语法、词汇和媒体资源, 助您更好地学习英语.
+https://github.com/kkkoaoa/biscuit-studio, 小饼干英语视频工坊: 从英语知识点到 30 秒竖屏教学视频的一站式 AI 创作工具.  已上线, 网址可见:
+https://github.com/gtiipoi/ielts-practice, 备考雅思听力, 这个开源项目可以直接上手刷题. IELTS Listening Practice 把雅思听力题搬到网页上: 不用装软件, 打开就能练. 适合用电脑做精听、熟题型: 音频、题目、答案一页搞定, 做完立刻对照解析, 不用再到处找音频和 PDF、来回切换.
 https://github.com/lilinji/English,  全网最全英语单词词库 (Anki/Quizlet 等背词工具兼容)
-https://www.ncego.com, 发现一个适合系统学英语的网站：夸克英语笔记. 从《新概念英语》第一册到第四册，再到《走遍美国》，按难度整理了完整的教材、课文、语法、词汇和听力口语材料，适合从零基础一路学到中高级。
-[2026/10/08, VIVI @VIVISTAYGOLD, 我是如何在2个月内自学考到雅思7.5，口语7分的？](https://x.com/VIVISTAYGOLD/status/2108186854214471888)
+https://www.ncego.com, https://github.com/iChochy/NCE, 发现一个适合系统学英语的网站: 夸克英语笔记. 从《新概念英语》第一册到第四册, 再到《走遍美国》, 按难度整理了完整的教材、课文、语法、词汇和听力口语材料, 适合从零基础一路学到中高级.
+[2026/10/08, VIVI @VIVISTAYGOLD, 我是如何在2个月内自学考到雅思7.5, 口语7分的? ](https://x.com/VIVISTAYGOLD/status/2108186854214471888)
+https://github.com/designfuchen/word-atlas, 词光 · Word Atlas. 一词一画, 点亮雅思.
+https://github.com/jesselau76/cigen, 搜索背单词, 找到一本词根pdf, 马上想起一个idea, 可以整个交互式来辅助记忆. codex整开源项目还是不错的, 10来分钟直接编好并上传github部署好了.
+https://github.com/zhaoolee/piclex-web, 用照片学英语. 无需登录的开源 Web 学习器, 支持 PicLex 卡组.
+https://github.com/pyang5166/gbro-series-vocab, 追剧学英语: 报一个剧名 + 集数, agent 自动找到该集字幕, 提取 50 个值得学的词汇短语(短语动词、习语、俚语、B2-C1 实用词), 生成可以直接导入 Anki 的闪卡文件 + 一份 Markdown 词汇笔记. 先花 10 分钟过一遍词, 再看这集, 生词全在语境里.
+https://x.com/vista8/status/2123095504024437155, 好的海外播客动辄两三个小时, 英文听着累, 又没有中文字幕. SubCast 帮你解决播客学习痛点, 边听、边问、边学.
+https://developers.google.com/tech-writing/one, 谷歌内部工程师上岗必修的英文文档写作课, 其实官方一直对外完全免费公开, 甚至连账号都不用登就能直接学.  它就是 Google Technical Writing One, 一套专为工程师打磨的“技术英文除杂指南”. 对于想要学习英文写作的同学也很推荐！
+https://github.com/wssfk12138/android-english-multiple-choice-practice-machine, 推荐一个开源项目「英语刷题机 Android」, 内置考研英语一、英语二历年题库, 支持完形填空、阅读理解、听力练习, 还能随机组卷、打乱选项, 避免反复刷题只记住答案. 最实用的是自带错题本、单词收藏和 AI 学习助手, 支持接入自己的大模型, 分析错题、翻译生词. 题库和学习记录保存在本地, 核心刷题功能离线也能用！ 还支持导入 Word、PDF 题库, Windows 与 Android 可同步学习记录.
+https://github.com/xckevin/magic-english-buddy, 发现一个适合孩子的 AI 英语学习神器: Magic English Buddy！内置 7 个等级、90 篇分级课程, 把英语阅读、跟读、练习和单词复习做成闯关游戏, 还能通过听音辨图、单词拼装等小游戏巩固知识. 全程像玩魔法冒险一样学英语, 而且完全开源免费
+https://github.com/SteveSuv/remix-words-funny, WordsFunny 是一个简单、免费、开源的英语单词学习网站, 围绕单词书、单词详情、学习进度和评论互动组织学习流程. 帮你轻松学单词！开始学习！
+https://github.com/yvoronoy/awesome-english, 在 GitHub 上发现了一个宝藏项目: Awesome English; 英语学习资源从此不必再零散地到处搜罗——
+在线工具、网站、课程、书籍, 作者已经统统归拢进同一个仓库. 开发者、学生, 以及想把英语重新捡起来的人, 直接取用即可.
+https://worldmags.net, 有人说短视频时代早就没人看长篇杂志了, 但做设计、搞研究或练外语的人都清楚, 很多扎实的一手报道和排版参考依然藏在海外原版刊物里. 问题在于, 单本外刊订阅动辄十几美元, 想跨领域多翻几本, 试错成本实在太高. 如果你常为找外刊发愁, 可以看看 WorldMags --- 一个全球电子报刊的“索引目录”, 专门按类别聚合各国杂志、报纸以及 True PDF(原生电子版)的条目信息.
+https://github.com/gtiipoi/ielts-practice, 准备考雅思听力的, 可以收藏这个网站: IELTS Listening Practice. 打开浏览器能直接刷题, 不用装软件, 也不用凑音频、PDF和答案. 在线练精听, 熟悉题型, 做完马上对答案, 用电脑练顺手. 项目完全开源, 部署到自己服务器上也行.
+https://github.com/joeseesun/subcast, 海外播客与 YouTube 的双语字幕、精读和 AI 问答桌面 App. 把两三小时的海外播客和 YouTube 节目变成中文双语字幕, 边听边对照, 不懂就点时间戳问 AI.
+https://github.com/wssfk12138/android-english-multiple-choice-practice-machine, 内置考研英语一/英语二题库的本地客观题刷题应用: 错题复习、单词记忆、AI 学习辅助与 GitHub/镜像自动更新
+《单词的历史: 英语词源漫谈》
+https://github.com/ZuodaoTech/everyone-can-use-english, 英语学多年开口还是发怵, 不怪背得少, 是用得太少. 李笑来 2010 年那本《人人都能用英语》, 一共就八章, 口语、语音、朗读、词典、语法、精读轮着讲, 几个钟头就能翻完. 它没打算再塞一套厚教材给你, 而是把学习方法捋清楚: 英语不光靠学会, 更得靠反复用. 同一个仓库里还收着 2024 年的《一千小时》, 以及能借 AI 练英语的 Enjoy, 网页版叫 Enjoybot.
+https://winklingo.com/zh/ext, 把电影级英文精听与原声查词, 直接装进 YouTube 和每一篇英文网页. 看 YouTube 时自动加载零延迟卡拉 OK 双语字幕, 点词即看权威词典释义与真实电影切片, 网页划词生词本自动云端同步, 并衔接官网智能间隔复习.
+https://github.com/yujiangshui/A-Programmers-Guide-to-English, 专为程序员编写的英语学习指南.
+[分享一个能让娃主动背单词的网站 😋](https://finderchangchang.github.io/word-arena-2/)
+https://howtolearn.app/english, 如果你想免费自学任何一门外语. 你绝对需要这个
+https://github.com/baturyilmaz/wordpecker-app, 学外语, 最磨人的地方常常不在语法, 而在词汇: 一碰到生词就得停下来查、记笔记, 回头还得专门腾时间复习, 整条流程又碎又累. GitHub 上有个开源项目挺有意思, 叫 WordPecker. 它把个人词汇管理和 Duolingo(多邻国)式练习并到了一起, 让"背单词"从机械记忆回到真实语境里. 它的路子是先让 AI 帮你把不会的词揪出来, 再用语音对话、图像描述这些方式反复用, 词就不只是“记住了”, 而是真“会用”.
+https://en.knowledgefxg.com, 英语学习资源导航站
+https://github.com/andylee1890/NewConceptEnglish, English Anchor, 学习资料库. 这是一个以《新概念英语》为主线的个人学习资料库, 记录课文笔记、词汇整理和 Anki 卡片. 资料主要从第二册开始整理.
+https://github.com/byoungd/up, 人生进阶指南 韩先凯的人生进阶指南 AI时代中英双语终身学习指南: 学习 、创业、财富、爱情、人生与AI.  江苏卷出过一位英语状元, 九年前随手给朋友写了篇心得; 它不刷题, 也不堆词海. 核心就一句: 英语是“用”出来的, 不是“背”出来的. 翻出 Anki 里那些自我安慰的刷词记录, 再对照书里的词汇策略摆一摆——高下立现. 听力、口语、读写整条链, 它都拆开揉碎, 从根上理顺. 2026 年补的 AI 篇, 不是教你拿 AI 糊弄当翻译, 而是搭了一整条流水线: Gemini 当主引擎, Live 陪开口, Canvas 拆长难句, flashcards 管记, ChatGPT 拆语法, Perplexity 扒真实语境, DeepL Write 再把写出来的打磨一遍.
 
 
 ===理财===
@@ -1436,8 +1473,8 @@ https://github.com/zgwl/chinese-buy-us-stock-guide
 https://github.com/TNT-Likely/PanWatch, https://x.com/eastweb3eth/status/2068157453251080498
 https://wise-etf.com
 [Finviz](https://x.com/AYi_AInotes/status/2067904860486349263) https://x.com/YaelC_03/status/2067495682093764817
-https://aichainmap.com/serenity, 白毛速报: 有人根据白毛股神的推文做了一个产品. 你看这种产品都是 AI slop, 但没人在乎, 能获取到有用的信息就行. 拿别人的内容包装一下, 还可以做成盈利产品, 需要付费才能解锁全部内容. 
-https://www.ainvest.com/terminal/真诚推荐一个自用的美股交易工具 AInvest terminal mac 版本. 好用在哪里呢？一句话可以建设你自己的交易界面, 你想看什么, 想怎么调整就怎么调整, 很舒服. 最关键的是, 可以直接通过AI对话来帮助你在实时图表上画K线, 这个在其他的大模型上是很难做到的. 
+https://aichainmap.com/serenity, 白毛速报: 有人根据白毛股神的推文做了一个产品. 你看这种产品都是 AI slop, 但没人在乎, 能获取到有用的信息就行. 拿别人的内容包装一下, 还可以做成盈利产品, 需要付费才能解锁全部内容.
+https://www.ainvest.com/terminal/真诚推荐一个自用的美股交易工具 AInvest terminal mac 版本. 好用在哪里呢? 一句话可以建设你自己的交易界面, 你想看什么, 想怎么调整就怎么调整, 很舒服. 最关键的是, 可以直接通过AI对话来帮助你在实时图表上画K线, 这个在其他的大模型上是很难做到的.
 Machine Learning for Trading
 Vibe-Research
 [研究美股最应该关注的 10 个网站](https://x.com/spicycandy00/status/2074727556511838292)
@@ -1445,20 +1482,60 @@ Vibe-Research
 [鸟哥 | 蓝鸟会🕊️ @NFTCPS, 如果你连这10个网站都不知道就不要去炒美股了！](https://x.com/NFTCPS/status/2074380392195399942)
 https://github.com/LLMQuant/quant-wiki
 https://github.com/xuchonglang/investing-for-beginners  投资入门指南
-https://chatgpt.com/apps?q=longbridge, 长桥 Longbridge 已经在 ChatGPT 发布上线了. 超过 140 个 MCP tools, 涵盖: 全面的股票/期权行情、资讯、财报、分红派息、分析师预测、股东信息、机构持仓变动、经营回顾、完整的历史 K 线, 还有你的持仓订单 -- 你需要的都有. 让它帮你分析持仓、发现投资机会. 
+https://chatgpt.com/apps?q=longbridge, 长桥 Longbridge 已经在 ChatGPT 发布上线了. 超过 140 个 MCP tools, 涵盖: 全面的股票/期权行情、资讯、财报、分红派息、分析师预测、股东信息、机构持仓变动、经营回顾、完整的历史 K 线, 还有你的持仓订单 -- 你需要的都有. 让它帮你分析持仓、发现投资机会.
 https://www.starterstory.com, 发现一个网站, 专门收集 starter idea 并公开收入. 里面有不少 idea 还挺有意思的
 https://invest.howlifeusa.com/zh, 美国投资指南, HowLifeUSA推出的《投资百科》
 [华尔街观察 Xtrader @cnfinancewatch, 十个短线客喜欢的A股 APP](https://x.com/cnfinancewatch/status/2074645568492904818)
 stock-sdk
-https://github.com/calesthio/BreakoutAnalysis, 研究股票的朋友多少有这个困扰, 平时不可能一直盯盘, 但又生怕错过突然放量拉升的票. BreakoutAnalysis 干的就是盯盘这个活, 开市期间每 15 分钟扫一遍全美股市场, 揪出放量大涨的股票. 
-https://www.quiverquant.com, 它可以追踪：1、美国国会议员股票交易 2、特朗普相关持仓 3、Jim Cramer 股票观点 4、公司高管内幕交易; 还有机构持仓、政府合同、游说数据等。
-https://touzid.com, 炒股与投资过程中到底去哪里查看各类数据？
-https://www.languagereactor.com, 别再死背单词了. Language Reactor 能把你本来就在看的东西，变成英语输入. 看剧、刷 YouTube、听播客，顺手把英语学了装个 Chrome 插件，Netflix  YouTube 直接出双语字幕. 鼠标点单词：释义、语境、用法都出来，还能存进笔记. 站点上还有 TED、BBC、播客、公版书. 不止英语，日语韩语法语等 40 多种语言都能用. 免费功能已经够用
-https://learnenglish.britishcouncil.org, 学语言不用瞎找，这几个网站真该收好！英语
-https://github.com/wquguru/dasheng, 英语流利说那一套，已经能够被 Jev + 网易有道的实时 ASR 模型 Confucius4-R2T2 平替了，更关键的是，R2T2 和项目仓库都是开源的！！
+https://github.com/calesthio/BreakoutAnalysis, 研究股票的朋友多少有这个困扰, 平时不可能一直盯盘, 但又生怕错过突然放量拉升的票. BreakoutAnalysis 干的就是盯盘这个活, 开市期间每 15 分钟扫一遍全美股市场, 揪出放量大涨的股票.
+https://www.quiverquant.com, 它可以追踪: 1、美国国会议员股票交易 2、特朗普相关持仓 3、Jim Cramer 股票观点 4、公司高管内幕交易; 还有机构持仓、政府合同、游说数据等.
+https://touzid.com, 炒股与投资过程中到底去哪里查看各类数据?
+https://www.languagereactor.com, 别再死背单词了. Language Reactor 能把你本来就在看的东西, 变成英语输入. 看剧、刷 YouTube、听播客, 顺手把英语学了装个 Chrome 插件, Netflix  YouTube 直接出双语字幕. 鼠标点单词: 释义、语境、用法都出来, 还能存进笔记. 站点上还有 TED、BBC、播客、公版书. 不止英语, 日语韩语法语等 40 多种语言都能用. 免费功能已经够用
+https://learnenglish.britishcouncil.org, 学语言不用瞎找, 这几个网站真该收好！英语
+https://github.com/wquguru/dasheng, 英语流利说那一套, 已经能够被 Jev + 网易有道的实时 ASR 模型 Confucius4-R2T2 平替了, 更关键的是, R2T2 和项目仓库都是开源的！！
 https://github.com/wenyuanw/a-share-heatmap, A 股热力图
-https://suoha888.github.io/Trader-Archives, Trader-Archives, 推特上 90% 的内容都是噪音，但剩下的 10% 绝对是无价的干货。我用CodeX+X的API+JEV 把二级、宏观、链上的全能高手麦总 @Michael_Liu93  的推文全收录了！现在Trader-Archives 已经收录两位实战交易员: 第一期，套利/LP 高手 CJ 老师 
-@gch_enbsbxbs 第二期，全能交易员/麦总 @Michael_Liu93
+https://suoha888.github.io/Trader-Archives, Trader-Archives, 推特上 90% 的内容都是噪音, 但剩下的 10% 绝对是无价的干货. 我用CodeX+X的API+JEV 把二级、宏观、链上的全能高手麦总 @Michael_Liu93  的推文全收录了！现在Trader-Archives 已经收录两位实战交易员: 第一期, 套利/LP 高手 CJ 老师
+@gch_enbsbxbs 第二期, 全能交易员/麦总 @Michael_Liu93
+https://hft.md/ind, 该死的每一个交易指标, 带有精确的数学计算.
+https://unitytool.app,P哥的监控网站做好了 可以看下 免费的
+https://vip.biaogecaijing.com, 股票量化工具, 35个策略供您参考. 包含个股分析, 量价预演, 午间研判等实用功能.
+https://quantbot-math.netlify.app, 这太他妈不公平了. 量化分析师花了好几年才学会这个. 你就按一个按钮, 然后粘贴到 grok 里.
+https://github.com/simonlin1212/vibe-astock, 以前每天收盘, 翻涨停池、查龙虎榜、看板块资金, 再手动整理复盘, 累的根本不是分析, 是找数据. 这项目基于OpenAI Codex Harness, 把盯盘、复盘、个股研究和交易记录全塞进了同一个本地网页.
+[2026/11/18, Ruier @Ruierauoe, 别再等大跌了！12年数据告诉你: 无脑定投完胜“抄底”](https://x.com/Ruierauoe/status/2122884367790076388)
+[2026/11/18, Liyana @Liyana_Coder, 50个免费展示亿万富翁购买和阅读内容的网站🤯](https://x.com/Liyana_Coder/status/2122751590125977631)
+https://github.com/airhunter/OnlyTranslate, 只译是一款支持 Chrome、Edge 和 Firefox 的开源双语阅读浏览器扩展: 支持网页正文、视频字幕、本地 EPUB 电子书, 以及本地和在线 PDF 文档的翻译, 并尽量保留原内容的结构与阅读节奏. 无需注册只译账号, 也不绑定订阅; 翻译服务由你自己选择
+https://openmarket.xyz, 通往全球市场的全新界面. 股票、加密货币、期货、期权、外汇和预测市场, 尽在一块实时画布上. 我这边换成 OpenMarket 了, 浏览器打开就能用, 不用装软件, 也不用先充会员. 股票、加密、期货、外汇都能看, 盘口热力图、成交足迹、爆仓这些也有. 比较丝滑, 还可以自定义指标
+https://github.com/Hithink-Tech-Org/Financial-API, 同花顺官方 A股金融数据服务, 提供股票实时行情、历史行情、财务报表、指数、板块、涨停等数据, 适用于 AI Agent、量化研究和应用开发, 支持 API、MCP、CLI 和 Python.
+https://hft.md/quant-books, 妈的量化分析师书架
+https://github.com/myhhub/stock, 研究 A 股、玩量化交易的, GitHub 上这套开源股票系统值得折腾, 已经 15000+ Star 了. 项目叫 InStock, 专门针对 A 股和 ETF, 行情数据、技术指标、形态识别、智能选股、策略回测全整合在一起. 最厉害的是 200 多个选股条件能自由组合, 基本面、技术面、资金流向、股吧人气都能筛. 停机坪、回踩年线、海龟交易法则这些经典策略也内置了, 历史数据可以直接拿来验证选股思路. 喜欢研究 A 股、量化交易的, 这套免费开源系统值得折腾.
+[2026/11/22, Karl @Karl4456, 发现一个免费的数据工具站, 四个工具全免费: 看聪明钱买了什么、组合回测优化、宏观每日看板、AI 产业数据. ](https://x.com/Karl4456/status/2124353655931592719)
+https://github.com/we-promise/sure, 以前理财 App 一关站数据就成孤儿, 现在 17,193 星把它整锅端了回来！Sure(we-promise/sure)是社区接盘 Maybe Finance 的 fork, Ruby + Rails 写的自托管个人财务台, AGPL-3.0. 原团队开发上砸了近 100 万美元, 2023 年中停掉业务, 代码整仓开源. · 账户、现金流、净资产、消费分类全齐, Docker 部署一条命令起服务, 浏览器、手机、macOS 三端读同一个库· Render 一键模板分 No AI / Simple AI / External AI 三档, 不想烧 token 选 No AI, 账本数据全程不出自家服务器· 留了 API 与 LLM agent 入口, 接进 Claude Code 能直接问这个月外卖到底花了多少对比 YNAB 年费 109 美元, 自己架 Sure 只亏一台小主机的电费. 判断: 往后半年这种公司弃坑、社区接盘的财务工具会越来越多, 盯提交频率再上架, 比挑牌子划算.
+[2026/12/03, yinjw🔸 @yinjw0,  适合收藏！之前帖子分享过追踪 A 股国家队资金的网站, 现在再增加几个](https://x.com/yinjw0/status/2128418500402348475)
+https://dog.etftrack.cc.cd, 汪汪队 ETF 跟踪器
+https://etf-turnover-tracker.app.workbuddy.host/?sharecode=2V35TELSL4, 汪汪队ETF跟踪器
+https://trade1469.com, [2026/12/01, XtradingTime讲交易 @0xSnow338, 涵盖交易心理, 交易心法, 交易学习视频](https://x.com/0xSnow338/status/2127582697493336327)
+https://quantleak.zip/open-hf, 所有免费交易系统
+https://youtiaocelue.com/event-radar, 事件驱动的左侧潜伏机会
+https://www.dace.com.cn, 您的私人量化终端
+https://youtiaocelue.com/sentiment-cycle, 情绪周期实时观察. 看今天盘中的温度与市场涨跌, 再对照近 10 个交易日的收盘阶段.
+https://github.com/MarchesiQuant/Quantitative-Finance-Course, 想自学量化金融的朋友, 我分享一下我在 GitHub 上的一个仓库, 里面有几份 PDF, 讲解了一些基本概念.
+https://www.gstars.dev/repo/bbfamily/abu, 阿布量化 abu: 把套利拆成了 18496 种买卖信号. 套利这件事, 被一个开源项目拆成了 18496 种买卖信号. 项目叫 abu(阿布量化), GitHub 上约 1.9 万星(检索快照), 2016 年就开做, 它覆盖股票、期权、期货和比特币, 内置上百种子量化模型——缠论、波浪、谐波、头肩、三角、旗形, 再到金融时间序列损耗模型、多巴胺生物模型组、量化形态模型组.
+https://github.com/jundizhou/easy-stock, 炒 A 股还在到处翻行情、追消息? 有人已经把这些活交给 AI Agent 了. 连大 V 的观点都能自动追踪, A 股行情、K 线、资金流、涨停题材和市场情绪, 也能在一个桌面客户端里集中查看
+[梭哈.AI @SUOHA_AI, 把paulwei  @coolish 的推文档案 + 实盘 K 线系统全部整理完了——正式收录进 Trader-Archives, 依然完全免费、全量开源🫡](https://x.com/SUOHA_AI/status/2128118422290440222), 👉 [Wei Paul 推文档案 + AI 问答](https://suoha888.github.io/Trader-Archives/coolish), [6 年实盘 K 线 & Hyperliquid 实时盘口](https://suoha888.github.io/Trader-Archives/coolish/trades), [GitHub 开源仓库](https://github.com/suoha888/Trader-Archives/tree/main/coolish)
+[2026/12/03, Only @OnlyCS01, 都快 2027 年了, 谁再告诉你在GitHub上赚不到钱, 直接把这几个仓库甩他脸上！！](https://x.com/OnlyCS01/status/2128179891690434900)
+https://github.com/Folgerjun/stock-tui, 在终端(PowerShell / Windows Terminal / Linux Shell)中查看 A 股 K 线图、市盈率、成交量等基本信息的小工具.
+https://github.com/vnpy/vnpy, A 股量化平台里, 星数最高的那个, 在 4.0 里塞进了多因子模块. 项目叫 vnpy(VeighNa), 检索时约 4.66 万星, Python 编写, 是国内量化圈绕不开的开源框架. 它走的是"从研究到实盘一条龙"的路线: 数据、策略、回测、交易接口都打通, 国内券商和期货公司的接口生态最全. 4.0 新增的 vnpy.alpha 模块, 专门做多因子机器学习——正好补上过去"研究归研究、下单归下单"的断层.
+[2026/12/04, pepper 花椒 (中产版)@off_thetarget, 简单说一下我自己的工作流吧(全部搭建完成的)](https://x.com/off_thetarget/status/2128807652159623353) |
+[2026/12/08, 投机实验室 @LabSpeculation, 真正有用的指标只有10个了. ](https://x.com/LabSpeculation/status/2130156092969918580)
+[2026/12/11, 蛋黄堡 @Hamburgerai, [译] 为什么大多数人投资都在亏钱? 我靠看透人性赚了数千万](https://x.com/Hamburgerai/status/2131390291244634203) 作者指出, 投资者亏损的根源是情绪与认知偏差, 并给出四条对策: 暴跌前写好买卖计划、少看盘、用"空仓还会按此价买吗"审视持仓、忘掉历史高点. 同时利用他人恐慌买入.
+[2026/12/10, 炼金叔叔 @AirdropAlchemis, 如何掌握金钱这门游戏](https://x.com/AirdropAlchemis/status/2130934581901787580)
+[Nico投资有道 @tychozzz, 大陆普通人, 必做 3 件事｜破局摆脱 996](https://x.com/tychozzz/status/2129139385597661226)
+https://github.com/Allencake/quant-trading-math, [最近研究量化交易机器人背后的数学, 直接公开吧, 我做了一个免费工具直接开源！Jane Street、Citadel 那边的量化, 看见了别骂我](https://x.com/waveking1314/status/2130952404325851186)
+
+===赚钱点子===
+https://github.com/XiaomingX/ai-money-maker-handbook, 兼职赚钱方案博物馆, 这是一个关于AI副业赚钱方法、工具和平台的合集, 希望帮助大家在AI时代利用智能技术赚取工作之余的额外收入.
+https://newsiteradar.app/zh, 每天都有新网站上线. 每日为你呈现在新注册域名上刚刚上线的网站. 发现新的 SaaS 产品、初创公司和业余项目, 关注 AI 或视频等细分领域, 看看其他人在打造什么.
+
 
 ===可视化===
 https://github.com/drasimwagan/mdv
@@ -1474,7 +1551,6 @@ https://github.com/pranshuparmar/witr
 https://github.com/HarleyCoops/Math-To-Manim
 https://github.com/HugeCatLab/ChatTutor
 https://langsagne.vercel.app/
-https://visualgo.net/en
 https://seeing-theory.brown.edu/cn.html
 https://www.napkin.ai/  可视化图表
 https://github.com/asciidraw/asciidraw.github.io
@@ -1483,6 +1559,8 @@ https://github.com/HugeCatLab/ChatTutor
 https://github.com/andyhuo520/aetherviz-master
 https://github.com/charmbracelet/freeze
 https://github.com/Makisuo/maple
+https://pythontutor.com, 可视化 C/C++, Python, JAVA 代码执行
+
 
 ===Office===
 https://github.com/manpoai/AgentOfficeSuite
@@ -1502,7 +1580,6 @@ https://github.com/scriptscat/scriptcat
 https://github.com/SuperManito/LinuxMirrors
 https://github.com/kimlimjustin/xplorer
 https://github.com/ricocc/rico-md
-https://github.com/bannedbook/fanqiang
 https://github.com/appergb/openless
 | [](https://github.com/karinushka/paneru) | 1,442 | 窗口管理器
 | [](https://github.com/niri-wm/niri) | 24,028 | 窗口管理器
@@ -1525,7 +1602,6 @@ https://github.com/zakirullin/files.md
 https://github.com/LOWERTOP/Shadowrocket-First#shadowrocket-%E9%85%8D%E8%89%B2%E6%96%87%E4%BB%B6
 https://github.com/superloglabs/superlog
 https://github.com/hydropix/TranslateBooksWithLLMs
-https://github.com/bannedbook/fanqiang
 https://github.com/mikf/gallery-dl
 https://github.com/ShadowArcanist/netviz
 https://github.com/colinvkim/Radix
@@ -1535,18 +1611,18 @@ https://v.bxkp.org/
 https://mineru.net/
 https://github.com/stardustai/dataset-viewer
 https://github.com/opendataloader-project/opendataloader-pdf
-[2026/06/04, 歸藏(guizang.ai) @op7418, 即览: 手机上看 Markdown 和 HTML, 怎么就这么难？](https://x.com/op7418/status/2062361524367401461)
+[2026/06/04, 歸藏(guizang.ai) @op7418, 即览: 手机上看 Markdown 和 HTML, 怎么就这么难? ](https://x.com/op7418/status/2062361524367401461)
 https://github.com/MrsEWE44/musicDownload
 https://github.com/code2rich/jpage, 拖入 HTML 或 Markdown 文件即得一个可分享的在线页面, 零配置、无需部署. 即页是个零配置的上传即预览工具. 把 HTML 或 Markdown 文件拖进去, 秒级生成在线页面, 自动给你一个短链接. 支持代码高亮、数学公式、流程图渲染, 还有版本历史、标签分类、多用户权限这些功能.
 https://appstoreprice.org/zh/apps
 https://fmhy.net [2026/06/19, Amto @XAMTO_AI, 听说了没, 闲鱼上那些卖家好多都跑这儿来进货！](https://x.com/XAMTO_AI/status/2067803303791260086)
 https://github.com/rccyx/thyx Linux 登录管理器
-https://github.com/Milktang0128/Dob, 在 macOS 上选中文本后快速用 AI 朗读、解释、翻译、审校并留档的菜单栏工具. 一个安静的 macOS 菜单栏工具. 选中一段文字, 它就弹出工具条——朗读、翻译、解释、提炼、审校, 点一下就好. 支持拿当前页面的上下文一起发给 AI, 也能用多个模型比较结果. 看完觉得有用就留档, 存成本地 Markdown. 兼容 DeepSeek、OpenAI 和各种国产模型. 
-https://search-sharp.com, 闲鱼搜不到某件东西，很多时候不是没有货，而是搜索词没对上卖家的表达。Search Sharp 可以把“想找的物品”转换成更适合闲鱼检索的关键词。输入目标，它会给出可用的搜索说法，淘二手、小众物件和冷门商品时尤其方便。换一个词，可能就能打开完全不同的结果页。
+https://github.com/Milktang0128/Dob, 在 macOS 上选中文本后快速用 AI 朗读、解释、翻译、审校并留档的菜单栏工具. 一个安静的 macOS 菜单栏工具. 选中一段文字, 它就弹出工具条——朗读、翻译、解释、提炼、审校, 点一下就好. 支持拿当前页面的上下文一起发给 AI, 也能用多个模型比较结果. 看完觉得有用就留档, 存成本地 Markdown. 兼容 DeepSeek、OpenAI 和各种国产模型.
+https://search-sharp.com, 闲鱼搜不到某件东西, 很多时候不是没有货, 而是搜索词没对上卖家的表达. Search Sharp 可以把“想找的物品”转换成更适合闲鱼检索的关键词. 输入目标, 它会给出可用的搜索说法, 淘二手、小众物件和冷门商品时尤其方便. 换一个词, 可能就能打开完全不同的结果页.
 https://github.com/chess99/tab-out
 [2026/06/30, 唐清乐 @tangqingyue, 刷知乎看到知乎开放AI接口了](https://x.com/tangqingyue/status/2071877502189138353)
 https://github.com/ricocc/rico-bookmark-manager,  做了一个书签 SKill 来管理我乱糟糟的 3000 多条浏览器书签
-🔗 https://github.com/ricocc/rico-bookmark-manager, 支持生成一个内置的书签导航站, 可以在导航站上进行书签的管理和修改, 然后导出书签数据. 
+🔗 https://github.com/ricocc/rico-bookmark-manager, 支持生成一个内置的书签导航站, 可以在导航站上进行书签的管理和修改, 然后导出书签数据.
 领哥LingGe, @shangdu2005 的个人网站; 卧槽！终于让我搞成了！https://lingge66.pages.dev/
 https://github.com/Ebullioscopic/Atoll, 苹果灵动岛
 最近开发了一个类似slideshare的 PPT共享网站:  https://ppt.qiaomu.ai 大家可以注册上传 keynote、pdf、pptx、html ppt 成为全屏演示PPT, 以后出去分享可以不用带电脑, 哈哈哈. Demo: 动漫解读哲学是什么  https://ppt.qiaomu.ai/decks/zhexue-shishenme
@@ -1555,29 +1631,95 @@ https://github.com/elebumm/RedditVideoMakerBot
 https://github.com/NanmiCoder/MediaCrawler,  MediaCrawler - 自媒体平台爬虫 🕷️
 [2026/07/08, Ren @Ryrenz, 用好这 6 个工具, 机票、路线、酒店全给你省一大笔](https://x.com/Ryrenz/status/2074705035389456863)
 https://github.com/larlarua/AutoCVE
-https://github.com/lzh-phd/topic-feasibility-screener 手头有个数据集但不知道该往哪个方向做？它直接帮你发散出多个选题. 然后自动去扒文献, 能搜出直接证据还是只有桥接文献——这种区分很实用. 还会拿你的数据跑个初步回归, 验证实证可行性. 最后给每个候选选题打0-100的分, 包含理论支持、证据缺口、创新价值. 等于把“选题–查文献–试回归”这一套前期试错流程自动走了一遍. 
+https://github.com/lzh-phd/topic-feasibility-screener 手头有个数据集但不知道该往哪个方向做? 它直接帮你发散出多个选题. 然后自动去扒文献, 能搜出直接证据还是只有桥接文献——这种区分很实用. 还会拿你的数据跑个初步回归, 验证实证可行性. 最后给每个候选选题打0-100的分, 包含理论支持、证据缺口、创新价值. 等于把“选题–查文献–试回归”这一套前期试错流程自动走了一遍.
 https://github.com/fmhy/edit GitHub 上的 FMHY 是一份把全网免费资源打包整理好的宝藏合集, 强烈建议直接收藏. 电影、动漫、音乐、书籍、下载、游戏、去广告等常用资源一应俱全, 找资源不再东翻西找. 不止资源, 它还汇总了系统、文件管理、网络、
-https://github.com/wickenico/WailBrew, WailBrew 就是为此而来: 一款开源的 Homebrew 可视化工具, 把 Homebrew 变成“App Store 式”操作——浏览、搜索、安装、管理, 一目了然、上手即用. 
+https://github.com/wickenico/WailBrew, WailBrew 就是为此而来: 一款开源的 Homebrew 可视化工具, 把 Homebrew 变成“App Store 式”操作——浏览、搜索、安装、管理, 一目了然、上手即用.
 https://github.com/kalcaddle/kodbox, 直接把浏览器魔改成了一个完整的电脑桌面系统. GitHub 上挖出的 3.2k 星开源神器 kodbox, 名义上是个 Web 文件管理器, 实际上是个随身的云端 OS + 在线 IDE. 不管你人在哪, 用谁的电脑, 只要打开浏览器, 立马接管你的所有云盘和本地文件, 还能直接写代码建网站, 白嫖党狂喜！
 https://sobrief.com, 不再错过任何好书
-https://github.com/nilbuild/developer-roadmap, 一个由社区驱动的交互式开发者成长路线平台, 目前在GitHub上已狂揽360k+星标, 全球排名高居第7位. 
-https://web.archive.org, 给网页留个永久备份，页面被删、网站倒闭，你手里还攥着底牌。
+https://github.com/nilbuild/developer-roadmap, 一个由社区驱动的交互式开发者成长路线平台, 目前在GitHub上已狂揽360k+星标, 全球排名高居第7位.
+https://web.archive.org, 给网页留个永久备份, 页面被删、网站倒闭, 你手里还攥着底牌.
 https://github.com/siknet/FreePEP
 https://github.com/ikevss/wechat-ai-memory
-https://12306.cjh0613.com/zh/free-refund, 12306免费退票助手; 一个用于避免火车票退票手续费的网站。通过提供晚点列车实时监控信息和详细的免费退票操作指南，帮助用户在列车晚点时顺利退票，从而节省费用。无需输入12306账号密码，所有购票和退票操作仍在官方APP内完成。功能完全免费，无需付费或登录任何账号，只需完成人机验证即可查看晚点列车信息。
-https://t.urongda.com, 高考真题大全. 历年全国高考真题与答案解析，一键下载，助力备考。
-https://github.com/SteveSuv/remix-words-funny, WordsFunny 是一个简单、免费、开源的英语单词学习网站，围绕单词书、单词详情、学习进度和评论互动组织学习流程。
-https://huarun.win, 想查科学上网工具底细，以前得在 GitHub 里翻到手指发酸，现在一个站就给你兜住了，它叫华润赢。
-https://zoo.ink/tvbox.html, 有位大佬把 TvBox 全家桶归置妥了，一条龙摆齐，白嫖党看了直呼过瘾
-https://bjarneo.github.io/ferroprint, 蓝图绘制工具Bjarne Øverli @iamdothash, 这将取代我的 Excalidraw。Ferroprint。Ferroprint，源自制造首批蓝图的铁氰化铁工艺
+https://12306.cjh0613.com/zh/free-refund, 12306免费退票助手; 一个用于避免火车票退票手续费的网站. 通过提供晚点列车实时监控信息和详细的免费退票操作指南, 帮助用户在列车晚点时顺利退票, 从而节省费用. 无需输入12306账号密码, 所有购票和退票操作仍在官方APP内完成. 功能完全免费, 无需付费或登录任何账号, 只需完成人机验证即可查看晚点列车信息.
+https://t.urongda.com, 高考真题大全. 历年全国高考真题与答案解析, 一键下载, 助力备考.
+https://zoo.ink/tvbox.html, 有位大佬把 TvBox 全家桶归置妥了, 一条龙摆齐, 白嫖党看了直呼过瘾
+https://bjarneo.github.io/ferroprint, 蓝图绘制工具Bjarne Øverli @iamdothash, 这将取代我的 Excalidraw. Ferroprint. Ferroprint, 源自制造首批蓝图的铁氰化铁工艺
 https://github.com/KingKongRobotics/jumper, Jumper — an crab robot.
-https://github.com/qingjian-team/qingjian, 青简 Qingjian：用 Rust 写的拼音输入法，候选词旁多一条正在学的语言的译词
+https://github.com/qingjian-team/qingjian, 青简 Qingjian: 用 Rust 写的拼音输入法, 候选词旁多一条正在学的语言的译词
+https://drxie.github.io/OSFCC, 中文开源字体集 Open Source Fonts Collection for Chinese
+https://github.com/peach-mitao/peach, 开源项目 Peach 蜜桃, 专收私人珍藏的成人影片, 番号自动识得, 封面跟女优也自动对上, 本地硬盘连同多种网盘一并归置, 中文字幕搜得到, 新作还能订上. JavDB、MissAV、Jable 一键塞进媒体库也不在话下.想把私人片库拾掇得清清爽爽的, 直奔这个项目瞧便是
+https://github.com/maciekzygmunt/excaliself, Excaliself - 基于 Excalidraw 的自托管团队白板. 支持单点登录和实时协作, 可作为 Excalidraw+ 的替代方案
+https://yinghezhinan.com/, 一大堆人把全网翻了个底朝天都找不着的资源, 居然有网站直接给你归置好了? 这大概是眼下最被低估的互联网资源入口之一. 追剧、动漫、音乐、电子书、游戏、直播、AI 工具、办公软件, 几乎一股脑全塞进了一个网站. 安卓、iOS、Windows、电视端都能筛, 连画质和下载方式都替你分好了类.
+「网易叭哥说」, [2026/11/16, huangserva @servasyy_ai, 这是我用过最好用的AI口喷工具！写脚本、写 prompt、跟 Claude 吵架: 我现在全靠嘴](https://x.com/servasyy_ai/status/2122158658142539827)
+https://github.com/sqlpxc/airhand, 高性能、低延迟的远程桌面
+https://cleanip.io/who-am-i, 网站眼里的你. 查看本次浏览器和网络可提供的读数, 以及它们能支持哪些有限判断. 本页不请求精确定位; 未知和推测会明确区分.
+https://stringers.io/appdb, 上架不到 90 天、估算月收入已经过 1 万美元的 App,我们今天数了一下:536 个. 三个月前它们还不存在,现在都在收钱. 我们找点子就盯着这批看:1、打开 http://stringers.io/appdb; 2、筛「上架 90 天内」加「月收入 1 万美元以上」; 3、去掉游戏和大公司,剩下的挨个点开:卖什么、卖给谁、量从哪来; 4、挑一个你能做的,换个国家或者换个人群再做一遍; 库里一共 51 万个 App,每个都有估算月收入、月下载和各国榜单名次. 每天更新,免费查.
+https://github.com/chuspeeism/xiaozao-os, 「大师的AI小灶」官网: 一个模拟桌面操作系统的个人主页, 分电脑版和手机版, 访客可以像用电脑一样打开窗口、看视频作品和案例, 并能实时看到其他在线访客的光标.
+https://fileosmac.com, 当你的 Mac 使用 FileOS 后, 就很难再回去了
+https://github.com/rddmwmddr/android-ad-cleaner, 关掉国产安卓手机系统里的广告、热搜、资讯推荐和营销推送. 不 root, 可还原, 支持 AI 智能体一键执行.
+https://software.qiaomu.ai, 2026 Kett 推荐的 Mac 软件
+https://refto.one, Collect anything on your Mac. Find it by what’s in it.
+https://github.com/sol1560/Captae, macOS、Windows、Linux 上的本地媒体下载和管理工具. 粘贴一个链接, 或者在浏览器里点视频旁边的「下载」, Captae 挑好清晰度、下载、存成好用的文件, 放进能搜字幕的素材库;  Claude、Cursor 这些 AI 助手也能通过 MCP 让它下载、找素材、转文字. 所有文件、素材和登录状态都只在你自己的电脑上
+https://software.sjtu.edu.cn/List/rjlb, 上海交通大学正版软件授权中心 【交大校园网可以下一些正版软件包, Windows, Office, WPS等都有. 】
+[2026/11/29, 山景城小路 @Zen_with_AI, 把歌单当句子、把歌当词: 用 Word2Vec 手搓一个歌曲推荐 Embedding 模型](https://x.com/Zen_with_AI/status/2126871747567993106)
+https://github.com/stepn1k/CapyBar,  macOS 菜单栏图标管理工具, 专门用来隐藏和整理菜单栏图标.  如果 Mac 顶部菜单栏图标太多, 尤其是被刘海(Notch)遮挡, CapyBar 可以帮你隐藏不常用的图标, 需要时再快速找到并打开.
+https://github.com/ramdolphlim/Lumark, Lumark — 轻量的 macOS Markdown / HTML 阅读器(原生 Swift + WKWebView)
+https://github.com/xszn/xszn.github.io,
+https://build-your-own.org/compiler, 从零开始编译器吧
+https://github.com/16159910/dongqing-os, 一个把个人主页做成「操作系统」的网站: 电脑上打开是 macOS 桌面, 手机上打开是 iPhone 主屏, 同一个网址自动适配. 文章、软件下载、网址导航、作品集、视频、名片……全部做成桌面上的应用和窗口, 所有内容都能在后台修改, 不用改代码.
+[2026/11/30, 马佳彬 @majiabin, 教你用WorkBuddy设计一套个人专属字体](https://x.com/majiabin/status/2127202847003701349)
+https://nav.edumails.cn, 教育优惠资源福利汇总导航
+https://fontsinuse.com, 挑字体别再干盯着字母表看了, 直接翻这个
+https://www.couleurapp.com, 发现好用的软件. 软鉴收录应用、机器人、浏览器插件、用户脚本和 AI 技能, 每个条目都写明功能、平台、授权和来源, 方便你比较后再决定装哪个
+https://github.com/alztrk/opentaskbar, OpenTaskbar 把 Windows 10 和 11 原生任务栏换成类似 macOS 的悬浮图标栏. 鼠标滑过图标会平滑放大, 最高可调到 200%, 支持底、左、右三侧停靠, 多显示器各自独立显示, 全屏看视频或打游戏会自动隐藏. 右键保留了 Windows 跳转列表, 悬停能预览或关闭单个窗口, 支持应用分组、文件夹堆叠, 内置 6 套配色主题.
+https://github.com/govijr/fix-storage, 硬盘眼看就要爆红, 打开存储管理只看到一行「系统数据 86 GB」, 到底是谁占了地方、哪些删了不翻车, 根本看不出来. 开源命令行工具 fix-storage 专门查 macOS 和 Linux 的磁盘占用, 会顺着大目录一层层往下追, 直接标出占大头的子目录, 按一下键就能跳进去. 每个目录和文件都会标上可删垃圾、长期未用或系统管理三类标签, 还会结合系统记录标出上次打开时间, 两三年没点过的应用一眼就能认出来.
+https://music.egoist.dev/zh/plugins, 更多的音乐, 来自插件. 由作者发布在 GitHub 上的插件. 在这里安装, 或在应用侧边栏的「插件」中安装, 那里也列出了所有插件; 也可以点 +, 填入它的仓库. 插件访问任何东西前都会先征得你的同意, 也可以从它的 ⋯ 菜单中移除.
+https://github.com/serhii-londar/open-source-mac-os-apps
+
+===FQ===
+https://huarun.win, 想查科学上网工具底细, 以前得在 GitHub 里翻到手指发酸, 现在一个站就给你兜住了, 它叫华润赢.
+https://github.com/bannedbook/fanqiang
+
+
+===文档解析===
+https://github.com/CatchTheTornado/text-extract-api, 将任何图片、PDF 或 Office 文档以超高精度转换为 Markdown 文本或 JSON 结构化文档 , 包括表格数据 、数字或数学公式 .
+https://github.com/opendataloader-project/opendataloader-pdf, 解析 PDF 文档
+https://github.com/deepdoctection/deepdoctection, 经常处理 PDF 的人应该懂: 直接复制里面的表格, 格式经常乱成一团, 整理起来比重新做还费劲. 最近发现一个开源文档处理工具: deepdoctection. 它不只是 OCR, 还能识别 PDF 和扫描件中的多种内容:
+
+
+===自媒体===
+https://github.com/CzzzzzzJ/mdldm-maitian
+[2026/11/20, 老杨啊 | AI产品商业化 @yhslgg, 牛皮！老杨仅用两句话, 让 Hy4 flash 把同行的闲鱼品复刻了一整套: 3 套标题、2 套主图、10 张副图. 上周我开源的「上架宝」, 今天直接把它装进 WorkBuddy, 直接用腾讯混元 Hy4 flash. 三步就搞定全流](https://x.com/yhslgg/status/2123659765184393510)
+
+
+===育儿===
+https://github.com/xiaoyang111222/cn-math-taxonomy, 中小学·高中知识图谱(数学 + 语文 + 科学 + 英语 + 物理 + 历史 + 地理 + 生物 + 化学)
+https://wedulab.com, 挖到一个宝藏网站: 物理、化学、生物、数学、地理实验室, 全被人搬进浏览器里了！电路实验、3D 等高线、大气环流、水循环、地球运动……课本上以前看不懂的知识, 如今都能直接动手模拟. 软件不用装, 打开网页就能做实验. 课本看十遍, 也顶不上亲手做一次实验！
+https://github.com/xiaolai/the-craft-of-selfteaching, 自学是门手艺, 没有自学能力的人没有未来
+https://csdiy.wiki, CS自学指南
+https://github.com/HKUDS/DeepTutor, 能当一辈子的个性化家教: 聊天、测验、研究、掌握路径全串起来, 还会记住你学到哪儿、哪儿薄弱. 最新桌面版已经推出, Mac 和 Windows 都能直接上手.
+https://github.com/virgiliojr94/book-to-skill, 技术书或 PDF 一键就能转成 Agent Skill, 框架和章节按需加载, token 大概能省 24 到 51 倍.
+适合一边上班一边翻书查、一边学一边用.
+https://github.com/THU-MAIC/OpenMAIC, 输入一个主题或一份文档, 就能搭出完整的互动教室: AI 老师讲课、AI 同学一起讨论、随堂测验安排上, 还有模拟实验.
+能导出 PPT, 一键开课真不是说说.
+https://github.com/linjiejim/ohmwork, Ohmwork - 交互式电子电路学习平台, 帮助零基础用户通过动手实验理解电路知识. 它不是传统的电子书, 也不是专业电路仿真软件, 而是把每个知识点做成可以拖动、调整参数并实时观察结果的小实验.
+https://github.com/andyhuo520/aetherviz-master, AetherViz Master 是一个基于 AI 的互动教育可视化工具, 专注于将抽象的教学概念转化为生动、直观的 3D 交互式网页. 无论你是教师、学生还是教育内容创作者, 只需输入一个主题, 它就能为你生成一个完整的、可交互的教学页面.
+https://github.com/ZeKaiNie/universal-examprep-skill, 期末快到了, 把课件、作业、往年卷一股脑丢给 AI 让它出份总结, 可考试考的往往是把作业题改一个条件再算一遍. Exam Cram Coach 是一个开源的备考 Skill, Claude Code、Codex、Cursor、Gemini CLI 都能装, 按考试给分的方式带着复习. 把课件、作业和答案、往年卷、公式表放进一个文件夹, 告诉它哪天考试, 它就从第一章开始, 一道题一道题带着做. 每道题都从公式表或课件里的定义起步, 标明出自哪个文件第几页, AI 自己补充的内容会单独打标记. 做完一题, 它会把条件改一个再出一道, 比如均匀改成不均匀、实心改成空心, 往年卷的题留到最后用来测验. 作者说这些规则来自一个学生一整个学期的考试反馈, 有次小测丢了 17.5 分, 16.5 分都栽在改了条件还硬套记住的公式上. 这个我看着挺真实. 整个 Skill 才 160 KB 左右, 不用 API Key, 读完一门 1000 页的课程大约 9 秒. 正在期末周的同学可以拿来试试.
+https://github.com/siknet/FreePEP, 人教社中小学电子教材批量下载器
+https://github.com/132465798a/zx-study, 🎓 正贤学习平台｜小学 1-6 年级语文 · 数学 · 英语｜✏️ 离线练习 · 📝 模拟考试 · 📕 错题本 · 📊 学习统计 · 🈶 汉字笔顺 · 🎧 英语听力 · 🖨️ 线下组卷与 PDF 打印｜Electron + Vue 3 + SQLite
+https://github.com/cubewhy/skid-homework. [2026/12/03, Man ting @Manorgw,
+辅导作业这事, 能不能让开源 AI 来搭把手? 而且它一上来不会直接甩答案给你. ](https://x.com/Manorgw/status/2128105651813728582)符合人体工程学设计、人工智能驱动的作业助手 | 平庸者的苦工到此为止, 这是来自外星的效率补丁 (by Gemini)
+https://github.com/SSShooter/ebook-to-mindmap, 电子书转思维导图, 有了它, 你就能迅速把握一本书的核心要点. 该工具兼容 EPUB 与 PDF 两种格式, 会自动略过前言之类的无关章节, 同时还接入了 Google Gemini 和 OpenAI 的 AI 能力.
+https://github.com/tjsky/pinyin-annotator, 汉语拼音注音小助手 (Pinyin Annotator), 一键给中文文章加上拼音或注音(九种写法任意切换, 另有独立的粤语版), 生成适合幼儿园至小学低年级儿童与海外汉语学习用户的注音读物. 一键给中文文章加上拼音或注音(九种写法任意切换, 另有独立的粤语版), 生成适合幼儿园至小学低年级儿童与海外汉语学习用户的注音读物.
+labex.io, 翻到一个练 Linux, Docker, 网络安全这些本事的网站, 叫 LabEx.
+[2026/12/12, 龙海 @longhaiqwe123, 万字长文, 讲透培养孩子自驱力的第一性原理](https://x.com/longhaiqwe123/status/2130945041426444700)
+
+
 ===网站复刻===
 https://github.com/uxKero/anydesign
 https://github.com/JCodesMore/ai-website-cloner-template
-
-
-ourse-marketing.html)
+https://electronics-101-six.vercel.app, 把枯燥的原理, 用动画甚至交互的方式, 教给零基础的小白, 一直是老师们的痛. 为此很多专业贼溜的教授, 出来用自媒体授课, 就是不如张牙舞爪的黄毛做的好. 有 AI 加持后, 世界完全不一样了. 专业可以讲很深, 皮肤交给 AI 做. GrokBot 昨天帮我找到 Dilum Sanjaya 这位极客, 他的产品带来的触动太大了. 很多老师, 甚至包括小初的老师, 都想通过这样的工具, 来增强授课效率
+https://dilum.dev/zh-Hans, 把 Duban/读伴 变成学习乐园了, 英语/数学/科学. 从零开始学习新知识的交互式应用. 动手实践, 免费, 直接在浏览器中运行.
 
 ===CLI===
 https://github.com/iOfficeAI/OfficeCLI
@@ -1592,8 +1734,8 @@ https://github.com/lawrencewzen/imgen
 https://github.com/ntrospect0/glint
 https://github.com/microsoft/intelligent-terminal
 https://github.com/ruvnet/agent-harness-generator
-https://github.com/langchain-ai/openwiki OpenWiki —— 让你的 AI Agent 拥有最新代码文档的工具 OpenWiki 是 LangChain 团队出品的 CLI 工具, 专为 AI Agent 设计, 能自动为代码库生成并持续维护高质量的 agent 文档. 
-https://tikhub.io, 面向具身智能的社交推理与情感智能数据集——以及驱动量化交易、政府与国防、营销广告领域 AI 智能体的实时社媒数据 API. 
+https://github.com/langchain-ai/openwiki OpenWiki —— 让你的 AI Agent 拥有最新代码文档的工具 OpenWiki 是 LangChain 团队出品的 CLI 工具, 专为 AI Agent 设计, 能自动为代码库生成并持续维护高质量的 agent 文档.
+https://tikhub.io, 面向具身智能的社交推理与情感智能数据集——以及驱动量化交易、政府与国防、营销广告领域 AI 智能体的实时社媒数据 API.
 
 ===WeChat===
 https://github.com/wechat-article/wechat-article-exporter
@@ -1619,13 +1761,23 @@ https://down.mptext.top
 https://github.com/zjp1997720/wechat-article-search
 https://github.com/wuchubuzai2018/expert-skills-hub
 https://github.com/wuchubuzai2018/expert-skills-hub/blob/main/skills/wechat-article-search/SKILL.md
-https://www.md2wechat.cn/features 内容表达系统, Agent 公众号创作与发布 CLI, 把 Markdown 排版成公众号草稿. md2wechat 覆盖微信 Markdown 编辑器、公众号排版、主题模块、封面配图、标题建议、API 转换和 md2wechat Skill, 帮助人和 Agent 稳定完成公众号发布流程. 
+https://www.md2wechat.cn/features 内容表达系统, Agent 公众号创作与发布 CLI, 把 Markdown 排版成公众号草稿. md2wechat 覆盖微信 Markdown 编辑器、公众号排版、主题模块、封面配图、标题建议、API 转换和 md2wechat Skill, 帮助人和 Agent 稳定完成公众号发布流程.
 https://mpbook.geekeditor.com, 公号书 MPBOOK, 把关注的公众号, 装进一座私人书房.
 https://studio.yituohub.com, 给各位安利一个自用的公众号排版工具
-叭哥说官方网站：https://bug.youdao.com
-https://github.com/sennkuwu/wechat-style-extractor, 从公众号文章中统计颜色、字号、行高、间距和内容组件，预览并复制文章排版。样式统计是启发式识别；未识别项不显示，预览使用默认值。内联样式不能保证公众号编辑器完整保留原始排版。
+叭哥说官方网站: https://bug.youdao.com
+https://github.com/sennkuwu/wechat-style-extractor, 从公众号文章中统计颜色、字号、行高、间距和内容组件, 预览并复制文章排版. 样式统计是启发式识别; 未识别项不显示, 预览使用默认值. 内联样式不能保证公众号编辑器完整保留原始排版.
 https://github.com/freestylefly/WeChatBridge, 微信聊天记录一键转发到 AI Agent 与 Obsidian 的原生 macOS 工具
 https://github.com/yqxie1991/WxCleaner, WxCleaner - 微信重复文件清理工具. WxCleaner 是一款专为清理微信接收文件而设计的轻量级、跨平台桌面工具. 它能够高效扫描指定目录, 通过智能哈希算法快速识别重复文件, 并提供可视化的清理界面, 帮助用户安全释放磁盘空间.
+https://github.com/ln-dev7/circle, 开源模板, 用于您的管理项目
+[2026/11/18, zhouluobo @zhouluobo, 我自己的公众号排版工具, 开源了. ](https://x.com/zhouluobo/status/2123018626127327708)
+https://svg.xiaoeromia.com, 让公众号文章. 自己动起来. 纯 SVG 动效长图: 往下拉, 一屏屏长出来. 线稿自己画、数字滚动、3D 小场景一块块拼好. 没有视频、没有 GIF、没有一行代码在跑, 公众号原生支持.
+[2026/11/24, 超级峰 @Mileson07, 😭. . 可怕, 卖 Skill 真是太赚钱了 ](https://x.com/Mileson07/status/2125235032122073458, )
+https://github.com/ops120/wechat-local-viewer, WeChat Local Viewer, 专门用来本地查看微信聊天记录. 支持查看好友会话、群聊和公众号内容, 还能按时间筛选. 更有意思的是, 可以接入 DeepSeek、OpenAI、Ollama 等模型, 让 AI 帮你总结聊天记录.
+https://github.com/jackwener/wx-cli-again, wx-cli, 从命令行查询本地微信数据, 会话 · 聊天记录 · 搜索 · 联系人 · 群成员 · 群昵称 · 收藏 · 统计 · 导出
+[2026/11/27, 马佳彬 @majiabin, WechatBuddy: 微信公众号历史文章采集和流量监控](https://x.com/majiabin/status/2126133333507924377)
+https://github.com/mofan6/Moect, Moect 是一个在 Windows 上读取、整理与导出微信聊天记录的桌面工具. 把好友和群聊、朋友圈、表情包与微信收藏留在自己的电脑里, 随可用的头像、图片、视频和表情一起归档. 导出的 HTML 可以离线阅读、搜索、按时间筛选, 也可以展开合并转发. 八种可记忆的主题色、深浅色外观与鸿蒙字体, 以及熟悉的会话与任务布局. 一次选择一个会话, 或把多个会话一起保存下来.
+注册入口放这: https://link.glasser.ai/yhslgg2, 兄弟们！公众账号对标库重大更新, 继续开源！开源！还是tmd开源. 上次开源的对标库, 只能看到账号: 名字、赛道、发文量. 号在写什么、哪篇爆了, 看不到. 这次老杨找到了一个第三方的数据平台 @Glasserai , 公众号的文章、阅读、点赞、选题原文, 上面都有接口.
+
 
 
 ====雷达===
@@ -1666,53 +1818,80 @@ https://mkdollar.com/news
 https://github.com/YD4223/aihub
 https://aihot.virxact.com/   数字生命卡兹克 @Khazix0918 的作品
 https://news.stormzhang.ai/
-https://liziran.com/zh/column/ 博客标题鼠标悬浮上去, 有封面, 挺好玩的. 
+https://liziran.com/zh/column/ 博客标题鼠标悬浮上去, 有封面, 挺好玩的.
 https://best.xiaohu.ai/ AI 圈最新的东西, 用大白话讲透
 https://github.com/JaredYe04/news-bot
 https://youtube.qiaomu.ai/
-https://hype.replicate.dev, [别再刷推特了，这个网站才是真正的 AI 情报站！1. GitHub, 2. Replicate, 3. HuggingFace, 4. Reddit](https://x.com/0xCheshire/status/2097662818455900245)
-https://github.com/ohmyangboy/PaperRss, PaperRss: 现代纸感 RSS 阅读器原生 macOS 应用. 界面简约沉浸，支持双语翻译与克制的 AI 功能, 一切以阅读为先.
-https://qingkeai.online/blog, 
+https://hype.replicate.dev, [别再刷推特了, 这个网站才是真正的 AI 情报站！1. GitHub, 2. Replicate, 3. HuggingFace, 4. Reddit](https://x.com/0xCheshire/status/2097662818455900245)
+https://github.com/ohmyangboy/PaperRss, PaperRss: 现代纸感 RSS 阅读器原生 macOS 应用. 界面简约沉浸, 支持双语翻译与克制的 AI 功能, 一切以阅读为先.
+https://qingkeai.online/blog,
 https://github.com/fuxiaoai/tidings-rss
+https://aitimeline.news, 我把自己维护的X新闻站改了一个域名. 单纯作为一个新闻站, 我觉得不够有趣. 我想做的是, 用标签把历史的新闻和热点话题都组织起来. 这样可以看到一个标签的整个timeline, 每个时间点发生的事情串起来的时间线. 日积月累, 它就会像一个wiki一样, 非常有趣. 只可惜我流感了, 下周还要考试, 只能先放放了.
+https://xbangdan.com/articles/?c=ai_code, X 榜单
+https://bluev.fun/analysis, ✅ 爆款推文雷达 持续监控大量优质账号, 按爆发速度排序, 新鲜的、正在爆的直接推到前面. 按领域、图文/视频筛选, 还能一键下载视频; ✅ AI改写, 不是简单同义词替换, 保留核心观点, 按选的风格和字数重新组织. 可以单篇改, 也可以多篇融合. ✅ 蓝V海报
+把推文做成带原作者头像和名字的好看海报, 多种配色, 可加水印标题, 适合二次传播. ✅ 定时发布 + 账号分析, 写好直接定时发出去, 还能看自己账号粉丝增长曲线.
+https://circle.catsuki.cc/zh
+https://eqn.news, 安利一下方程式新闻 @bwenews  做的新网站. 我觉得非常简洁美观, 挺好用的, 最近一直挂着, 而且还开放 API 给大家接来用, 复制 Prompt 发给 Agent 就直接可以用了, 免费, 无需任何 Key, 挺良心的.
+https://yuzoudiyigongzuotai.cn, 宇宙第一工作台
+https://stringers.io/start.html, 代码 AI 帮你写了, 做什么赚钱, 让数据告诉你. 用大白话问, 你的 AI 去查真实数据, 回你一张选品清单或一份拆解报告.
+https://github.com/mu-zi-lee/Tangentry, 沿着好奇心继续发现 —— 本地优先的多平台内容聚合、阅读与笔记工具
+https://hot.cardboomx.com, 之前发过一条「每天用 6 个网站看热点」, 现在我把这个流程做成了一个网页, 叫「今天写啥」. AI、开源项目、中文热榜和游戏动态, 打开一页就能扫一遍. 遇到想写的选题, 可以直接点原文, 也能一键复制标题. 今天开放试用. 你平时找选题, 最常看哪个榜?
+[1️⃣ Linux DO](https://linux.do) 现在中文互联网技术含量最高的地方, 没有之一. AI、开源、羊毛、技术干货全在这先冒头, 很多爆款帖的源头都是它
+[2️⃣ V2EX](https://v2ex.com), 老牌程序员社区, 十几年了还活跃. 技术讨论、职场、创业、酷工作, 氛围克制, 没那么多杠精
+[3️⃣ NodeSeek](https://nodeseek.com), 玩 VPS、服务器、建站的人的大本营, 商家测评、线路讨论、避坑帖全是实测, 买服务器之前先去搜一圈
+[4️⃣ Hacker News](https://news.ycombinator.com), 全球技术圈的源头活水, YC 办的. 国外有什么新工具、新公司、新观点, 先在这炸开, 英文的, 配翻译看
+[5️⃣ HostLoc](https://hostloc.com), 主机论坛的老炮聚集地, VPS 圈的江湖在这, 各种线路、商家、黑历史都查得到
+[6️⃣ Product Hunt](https://producthunt.com), 每天全球新产品首发榜, 做产品、找工具、看趋势的人每天必刷, 新东西比媒体报道早好几天
+https://allnet.hot, 做自媒体的, 这跟把“选题弹药库”搬到你面前有什么区别? 全网热点信息源都集中在了这一个网站👇
+[2026/12/11, huangserva @servasyy_ai, 免费的 YouTube、TikTok、Reddit 数据接口? ！我用 Claude 搭了套0元爆款选题雷达(附规则和提示词)](https://x.com/servasyy_ai/status/2131223946481762569) 这篇文章介绍了如何用免费社媒接口 + Claude 搭建一套「爆款选题雷达」, 核心是放弃“总量榜”、只认“增速榜”来抓真起势的选题. 作者以 Monid 聚合网关为例: 一个 Key 覆盖 4400+ 接口, 其中 YouTube、TikTok、Reddit 的搜索、字幕、评论完全免费(每小时 50 次、每天 200 次). 整套结构极简——Claude 当“判断+写稿的大脑”, 免费接口当“数据底座”.
+搭建分六步: 先一句话把接口说明接进 Claude; 再建 topics.md(只填 3–5 个真要拍的话题)和写死的 radar-rules.md(48 小时时效红线、只认增速、看收藏率、硬拦广告水帖、固定输出格式); 接着扫一遍存 T0 基线, 隔 2 小时复扫算 Δviews/h 得增速榜, 最后拆前 3 秒字幕钩子 + 扒 Reddit 高赞痛点, 合成选题、3 版开头和 3 分钟口播大纲. 实跑 Nano Banana 3: 40 次调用全程 $0, 靠增速翻转揪出被官号淹没的实测选题; 规则换到 Claude Code 话题同样有效. 避坑要点: 错开小时别撞 50 次/小时限流、Reddit 评论须传完整 URL、抖音以点赞藏赞比替代播放量. 长期每天 5 话题纯免费跑, 补抖音和 X 也不到 7 美分.
+
 
 ===论坛===
 https://x.com/wsl8297/status/2061001992752034140
 https://x.com/cxjwin/status/2056028025721090538
 [2026/06/16, Ren @FakeMaidenMaker, AI 内容创作的地基: 信息源(以 AI、投资、设计三个领域为例)](https://x.com/Ryrenz/status/2066724310929088601)
-https://startup-radar-site.vercel.app/ 分享一个创业阅读网站, 是我做来消耗碎片时间的. 本来也没期望自己会常看, 一阵子后我发现自己还挺爱读的, 经常会打开看一看. 挺有助于创业者随机地去了解一下新的或热门的创业方向, 或了解下现在市场上有什么有意思的初创公司. 它选的文章也挺经典的. 
+https://startup-radar-site.vercel.app/ 分享一个创业阅读网站, 是我做来消耗碎片时间的. 本来也没期望自己会常看, 一阵子后我发现自己还挺爱读的, 经常会打开看一看. 挺有助于创业者随机地去了解一下新的或热门的创业方向, 或了解下现在市场上有什么有意思的初创公司. 它选的文章也挺经典的.
 
 ===科研===
 https://github.com/dw-dengwei/daily-arXiv-ai-enhanced
-https://github.com/JOYCEQL/magic-resume
 Palantir
 https://github.com/hxdflying/paperbanana
 https://totoro-jam.github.io/battle-tested-patterns/zh/
 [2026/06/14, paperpaper @paperpaper886, 最近在带入组的本科实习生, 发现怎么读论文其实是科研训练里最容易被忽略的一步. ](https://x.com/paperpaper886/status/2066148829439861016)
 https://web.stanford.edu/class/ee384m/Handouts/HowtoReadPaper.pdf
 [2026/06/19, 黄小木 @ai_xiaomu, 写论文用这个工具: zgpaper, 省掉80%的废话时间: ](https://x.com/ai_xiaomu/status/2067926365412774011)
-arXiv 生态系统里有一批非常好用的第三方工具, 每个解决一个特定痛点. 
-Semantic Scholar, 地址: http://semanticscholar.org, Semantic Scholar 对 arXiv 论文做了语义索引, 它的"Related Papers"功能比 arXiv 原生的好用得多. 输入一篇你觉得重要的论文, 它能找到内容真正相关(而不只是关键词匹配)的其他论文. 它还提供影响力指标——"Highly Influential Citations"只统计那些实质性引用了这篇论文的后续工作, 过滤掉了"Related Work 里随手一提"的水引用. 
-Connected Papers, 地址: http://connectedpapers.com, 输入一篇论文, 它会生成一张可视化的关联图谱. 节点是论文, 边表示相似度. 你能一眼看出一个研究方向的脉络——哪些是开创性工作, 哪些是最新进展, 哪些是连接不同方向的桥梁论文. 最适合的场景:  你刚进入一个新领域, 需要快速建立全景认知. 
-Papers With Code, 地址: http://paperswithcode.com, 这个工具的核心价值是把论文和代码实现对应起来. 看到一篇论文, 直接跳到它的 GitHub 仓库看实现. 它还维护了各个 benchmark 的排行榜(State-of-the-Art), 你能看到每个任务上当前最好的方法是什么. 
-ar5iv, 地址: http://ar5iv.labs.arxiv.org, 把 arXiv 论文的 LaTeX 源码渲染成 HTML 页面. 阅读体验比 PDF 好很多, 尤其在手机上. 用法很简单——把论文 URL 里的 http://arxiv.org 换成 http://ar5iv.labs.arxiv.org 就行. 
-Hugging Face Daily Papers, 地址: http://huggingface.co/papers, Hugging Face 社区每天投票选出最值得关注的 AI 论文. 如果你不想自己筛选, 这是一个高质量的"人肉过滤器". 
-
+arXiv 生态系统里有一批非常好用的第三方工具, 每个解决一个特定痛点.
+Semantic Scholar, 地址: http://semanticscholar.org, Semantic Scholar 对 arXiv 论文做了语义索引, 它的"Related Papers"功能比 arXiv 原生的好用得多. 输入一篇你觉得重要的论文, 它能找到内容真正相关(而不只是关键词匹配)的其他论文. 它还提供影响力指标——"Highly Influential Citations"只统计那些实质性引用了这篇论文的后续工作, 过滤掉了"Related Work 里随手一提"的水引用.
+Connected Papers, 地址: http://connectedpapers.com, 输入一篇论文, 它会生成一张可视化的关联图谱. 节点是论文, 边表示相似度. 你能一眼看出一个研究方向的脉络——哪些是开创性工作, 哪些是最新进展, 哪些是连接不同方向的桥梁论文. 最适合的场景:  你刚进入一个新领域, 需要快速建立全景认知.
+Papers With Code, 地址: http://paperswithcode.com, 这个工具的核心价值是把论文和代码实现对应起来. 看到一篇论文, 直接跳到它的 GitHub 仓库看实现. 它还维护了各个 benchmark 的排行榜(State-of-the-Art), 你能看到每个任务上当前最好的方法是什么.
+ar5iv, 地址: http://ar5iv.labs.arxiv.org, 把 arXiv 论文的 LaTeX 源码渲染成 HTML 页面. 阅读体验比 PDF 好很多, 尤其在手机上. 用法很简单——把论文 URL 里的 http://arxiv.org 换成 http://ar5iv.labs.arxiv.org 就行.
+Hugging Face Daily Papers, 地址: http://huggingface.co/papers, Hugging Face 社区每天投票选出最值得关注的 AI 论文. 如果你不想自己筛选, 这是一个高质量的"人肉过滤器".
+https://github.com/ayaka-notes/ayakaleaf-pro,  集成全部 Pro 功能的 Overleaf Community Edition 增强版(开源、免费使用、可自托管).
+https://github.com/tone-row/flowchart-fun, 而Flowchart Fun采用的办法是直接输入文字. 每行写一个步骤, 缩进一行就表示它是上一步的下一环节, 冒号前写上连线标注的文字, 右侧会实时生成图形, 右键点击节点还能调整形状与颜色.
 
 ===配色===
 https://github.com/nevertoday/zhongguo-traditional-colors
 https://colorhunt.co
-https://javii.tools, 它的功能很简单: 上传一张图片或一段视频, 输出由ASCII字符组成的画面. 每个像素点被替换成一个字符, 字符的密度和形状模拟原图的明暗和轮廓. 
-
+https://javii.tools, 它的功能很简单: 上传一张图片或一段视频, 输出由ASCII字符组成的画面. 每个像素点被替换成一个字符, 字符的密度和形状模拟原图的明暗和轮廓.
+https://github.com/Konata9/inkstone, 墨观 Inkstone. 一套从 526 个中国传统颜色 里长出来的代码配色.
 
 ===求职===
 https://github.com/yuanzhongqiao/ai-interview-platform
 https://github.com/vasu-devs/JustHireMe
-https://github.com/goodseafly/how-to-make-work-pay, 教你把工资、加班费和没休完的年假一分不少地要回来，社保断了怎么接、工伤生育怎么办；被针对、被调岗、被裁时知道怎么走、怎么不留尾巴。576 条建议，每条写明花掉什么、换回什么、证据有多硬，来源只引官方文件原文和研究文献。
+https://github.com/goodseafly/how-to-make-work-pay, 教你把工资、加班费和没休完的年假一分不少地要回来, 社保断了怎么接、工伤生育怎么办; 被针对、被调岗、被裁时知道怎么走、怎么不留尾巴. 576 条建议, 每条写明花掉什么、换回什么、证据有多硬, 来源只引官方文件原文和研究文献.
+https://techinterviewhandbook.org/grind75, 别再随便刷力扣题了 😭
+https://knowlib.site, 资源共享, 自学自强. 聚合各类技能、职场、考证与兴趣资源, 支持检索和一键直达, 随取随学
+https://github.com/lukasz-madon/awesome-remote-job
+https://github.com/kevin-2023-code/Tech-Interview-Questions, 这个仓库整理了 370 多家科技公司的真实面试和 OA 题目, 涵盖 Google、Meta、Amazon、OpenAI、Anthropic、NVIDIA 等公司. 截至目前收录约 7,800 道题, 按公司、面试轮次、职级和时间分类, 覆盖算法、系统设计、SQL、OOP、AI Coding 和行为面试等方向. 数据持续更新, 每道题还可以跳转到 TrueInterview 进行练习. 准备跳槽、面试, 或者想了解大厂最近在考什么技术问题, 这个资源很实用
+https://github.com/JOYCEQL/magic-resume, 个免费简历生成器, 你听说了没?  工具是拿 TanStack Start 加 TypeScript 搭的, 最大卖点是实时预览和本地存储: 不用注册, 打开就能直接用, 数据默认只留在你本机浏览器里. 功能上支持多套模板、自定义主题、一键导出 PDF, 还内置了 AI 辅助润色和语法纠错——DeepSeek、OpenAI 这类主流大模型都能接, 用来打磨经历描述, 甚至能照着目标岗位的关键词做定向优化.
+
 
 ===内核===
 https://github.com/tamnd/kernel-index
 https://github.com/withesse/linux-kernel-analysis
-
+https://omarchy-web.dothash.workers.dev, 用 unkernel 在浏览器里运行精简版 @omarchy
+[2026/11/29, Alexey Fateev @superalesha, 我将一个 21 KB 的递归决策模型嵌入到 Linux 6.12 eBPF LSM 钩子中, 用于在 5.65 微秒内捕获 AI 代理的秘密外泄行为, 在第 1 个数据包离开机器之前. ](https://x.com/superalesha/status/2126747754898579601), [完整的 eBPF LSM C 源码、支持运行时权重热切换的用户态守护程序、KVM 测试环境, 以及预训练的 21 KB INT8 模型包(MIT 许可证)](https://github.com/alesha-pro/llm.asm/tree/main/05-ebpf-jev) 在真实的 Linux 6.12 上运行, Python/C/eBPF 三者的结果与 500/500 的测试用例完全一致. 你会把这套方案部署到 AI 智能体的微虚拟机里吗?
 
 https://www.llm-book.com/
 https://github.com/handsOnLLM/Hands-On-Large-Language-Models
@@ -1721,18 +1900,30 @@ https://github.com/Feather-2/Burner-X
 [无颜 @WY_mask, 突然注意到还分享了100多个开源的aiAgent项目](https://x.com/WY_mask/status/2053428837015343286)
 
 
-obsidian
+===obsidian===
 notebook navigator 插件
 https://docs.ollama.com/integrations/claude-desktop
 https://github.com/danielrosehill/Awesome-Obsidian-AI-Tools
 阅迹 Pro
 bijitongbu.site
+https://github.com/zhaohongxuan/obsidian-weread-plugin, Obsidian 微信读书插件. 把微信读书的划线、想法和书评同步到 Obsidian, 再通过书架、日历、阅读统计与收藏画布, 重新发现自己的阅读记录.
+https://github.com/kepano/kepano-obsidian, kepano 是 Obsidian 的 CEO. Obsidian 笔记越记越多, 最麻烦的不是写笔记, 而是整理笔记. 有人把自己长期使用的知识库模板直接开源了. 它提供一套实际使用的 Obsidian 笔记组织方案: 减少文件夹分类: 主要靠属性、标签和双向链接组织内容; 现成笔记模板: 覆盖书籍、人物、项目、会议、日记等; 内容分离: 原创笔记、外部资料和网页剪藏分别管理; 开箱即用: 下载仓库, 用 Obsidian 直接打开即可; 核心思路是先记录, 再逐步建立关联, 不必一开始就设计复杂的分类体系.
+https://21obsidian.com, 让 Obsidian 记住一切/井井有条/开箱即用. 搭建 50 年后依然可读、可用、可管理的个人记忆库
+[2026/12/07, 诺诺 @shenghouxuyao, 写完笔记 3 分钟双发公众号 + X 长文Obsidian 插件「稿渡」实战手册(从安装连接到应用、全套 AI 提示词)](https://x.com/shenghouxuyao/status/2129946652903719380) 「稿渡(X-W)」是[作者 诺诺 @shenghouxuyao](https://x.com/shenghouxuyao)为 Obsidian 自研的 writing-publishing 插件, 主打写完笔记 3 分钟双发微信公众号与 X Articles. 它让写作者留在 Obsidian 内完成排版、校对与推送: 从 GitHub 安装 Obsidian 本体包和浏览器扩展包, 工作台即实时渲染长文. 公众号支持 10 套字体、4 大精排参数、8 套配色、自定义品牌色及宽表转卡片等; 可调好后存为「预设」, 后续一键复刻. AI 三件套(排版 / 润色 / 检阅)提示词全公开可改、结果逐段勾选, 并内置去 AI 味与事实数字防护, 避免机械改写. X 长文提供居中预览与标红避坑, 推送时自动兼容清理, 原稿不动. 接口配置只需微信 AppID/Secret、IP 白名单及任意 OpenAI 格式 AI 模型, 测试通过即可直推草稿箱. 整体把多平台发布的碎片流程收敛为本地、可控、可复用的单窗口闭环.
+[2026/12/08, cxuan @criscxuan, Obsidian 用完真回不去了(从 0 到 1 实战教程)](https://x.com/criscxuan/status/2130139942395453643)
+https://github.com/DavidLam-oss/obsidian-wechat-converter, 微信公众号排版转换器 (Wechat Converter) 让技术写作回归优雅与纯粹. 长文排版 · 知识卡片 · 多平台同步, 为创作者打造的全能发布助手.
+
 
 ===浏览器插件===
 https://x.com/Jolyne_AI/status/2071820285645586718
-https://github.com/027xiguapi/code-box 免登录复制代码: 不用扫码, 不用登录, 看到代码直接一键拿走. 强解关注限制: 什么“关注博主阅读全文”, 统统强制解锁, 懂的都懂. 一键文章扒站: 直接把整篇文章下载成 Markdown 或 HTML, 本地囤货爽翻. 流氓弹窗杀手: 恶心的登录弹窗、强制跳转 APP 提示, 全部干碎. 
-https://github.com/scriptscat/scriptcat, 在 GitHub 挖到一款比油猴(Tampermonkey)更狠的浏览器脚本插件: ScriptCat. 油猴脚本完全兼容不说, 最大杀手锏是支持后台脚本: 网页关了也照跑. 再加上云同步和脚本订阅, 从安装到管理一条龙, 脚本控直接省心. 
-https://github.com/qufei1993/skills-hub, X 赛博清洁工：高置信垃圾账号黄框标注，一键原生拉黑，全端同步消失
+https://github.com/027xiguapi/code-box 免登录复制代码: 不用扫码, 不用登录, 看到代码直接一键拿走. 强解关注限制: 什么“关注博主阅读全文”, 统统强制解锁, 懂的都懂. 一键文章扒站: 直接把整篇文章下载成 Markdown 或 HTML, 本地囤货爽翻. 流氓弹窗杀手: 恶心的登录弹窗、强制跳转 APP 提示, 全部干碎.
+https://github.com/scriptscat/scriptcat, 在 GitHub 挖到一款比油猴(Tampermonkey)更狠的浏览器脚本插件: ScriptCat. 油猴脚本完全兼容不说, 最大杀手锏是支持后台脚本: 网页关了也照跑. 再加上云同步和脚本订阅, 从安装到管理一条龙, 脚本控直接省心.
+https://github.com/qufei1993/skills-hub, X 赛博清洁工: 高置信垃圾账号黄框标注, 一键原生拉黑, 全端同步消失
+https://github.com/FluentRead/FluentRead, 一款开源的浏览器双语翻译插件.
+蓝V大神 - X 创作者收益与爆款助手, https://chromewebstore.google.com/detail/xguru-x-creator-earnings/pbnggceodeakkmobobkkghmcdcjcdolb
+https://github.com/voyager-crew/voyager,  面向 Gemini、AI Studio、Claude、ChatGPT 与 DeepSeek 的增强套件; 其中的提示词管理器可用于任意网站, 如 DeepSeek Harness.
+
+
 ===爬虫===
 https://github.com/D4Vinci/Scrapling
 https://github.com/withoneai/cli
@@ -1742,16 +1933,18 @@ https://github.com/unclecode/crawl4ai
 jina.ai/reader/
 markdowndown.vercel.app
 https://youmind.com/zh-CN/landing/markdown-to-x-article
-https://github.com/NanmiCoder/MediaCrawler 深度优化的爬虫工具  ||  省时省心; 一个功能强大的多平台自媒体数据采集工具, 支持小红书、音、快手、B站、抖音微博、贴吧、知乎等主流平台的公开信息抓取. 
+https://github.com/NanmiCoder/MediaCrawler 深度优化的爬虫工具  ||  省时省心; 一个功能强大的多平台自媒体数据采集工具, 支持小红书、音、快手、B站、抖音微博、贴吧、知乎等主流平台的公开信息抓取.
 https://github.com/miantiao-me/ssh-ai-chat, 813
 https://github.com/raiyanyahya/kit
-https://github.com/1broseidon/ketch,  ketch, 一个命令行工具, 集成了网页搜索、代码搜索、文档查询和网页抓取等功能. 
-https://feedsieve.win/lists/keywords, 福滤娃把屏蔽关键词已经全部开源公开到官网了 
-https://github.com/aizhimou/javranking-extension, 这是真牛逼，一键展示 JAV 封面与排行榜数据的浏览器扩展，省去逐个翻页的麻烦，快速浏览热门排名。
+https://github.com/1broseidon/ketch,  ketch, 一个命令行工具, 集成了网页搜索、代码搜索、文档查询和网页抓取等功能.
+https://feedsieve.win/lists/keywords, 福滤娃把屏蔽关键词已经全部开源公开到官网了
+https://github.com/aizhimou/javranking-extension, 这是真牛逼, 一键展示 JAV 封面与排行榜数据的浏览器扩展, 省去逐个翻页的麻烦, 快速浏览热门排名.
+https://readray.ai/cn/?utm_source=x&utm_medium=organic&utm_campaign=viral1126, 读论文的 AI透镜, [2026/11/26, John Oh @john_h_oh, 我为博士生做了一个 Chrome 扩展, 能让论文里的图表动起来](https://x.com/john_h_oh/status/2125883529691349006)
+https://github.com/open-wxa/wxa-runner, 微信小程序搬进 Chrome 浏览器里跑?
+https://chromewebstore.google.com/detail/wechat-article-markdown-e/gkhmflfjppelfccncinhjdjciadgidbi, WeChat Article Markdown Exporter, 下载为 Markdown 格式存到本地, 图片也下载了.
 
 
-
-电子书
+===能力提升===
 https://github.com/jbiaojerry/ebook-treasure-chest
 https://github.com/bookorbit/bookorbit
 https://github.com/LiuMengxuan04/shushu-internship-tool
@@ -1761,19 +1954,36 @@ https://github.com/freeCodeCamp/freeCodeCamp 我的天神爷, 发现一个全球
 https://github.com/TapXWorld/ChinaTextbook
 https://github.com/jbiaojerry/ebook-treasure-chest
 https://github.com/BryanHoo/FeedFuse
-https://tstrs.me/#google_vignette, 里面包含了200多万本书，种类更是多达上百种. 最舒服的还是不用登录  不用积分等等条件，搜完直接跳资源页。以前找书像在用腿跑论坛，现在基本是输入完就结束。
+https://tstrs.me/#google_vignette, 里面包含了200多万本书, 种类更是多达上百种. 最舒服的还是不用登录  不用积分等等条件, 搜完直接跳资源页. 以前找书像在用腿跑论坛, 现在基本是输入完就结束.
+https://github.com/ERRRC/kaogongzhentizhengliu, 2016–2026 国考/省考/联考真题按考点重组的深度标注笔记的判断推理和资料分析部分
 
+====RSS===
+https://sebastianraschka.com/llm-architecture-gallery/rss.xml
 
-信用卡
-card.lengziyu.cn 的 PC 版来了：http://card-fi.com, 把查卡、选卡、对比和办卡前需要了解的信息，整理到一个更适合电脑使用的网站里。
+===信用卡===
+card.lengziyu.cn 的 PC 版来了: http://card-fi.com, 把查卡、选卡、对比和办卡前需要了解的信息, 整理到一个更适合电脑使用的网站里.
 https://haiwaibiaoju.com/hot
+
+
+===引擎===
+https://github.com/yihuatan000/aipe-engine
+
+
+===算法与数据结构===
+https://visualgo.net/en
+https://github.com/krahets/hello-algo,  《Hello 算法》: 动画图解、一键运行的数据结构与算法教程. 支持简中、繁中、English、日本語, 提供 Python, Java, C++, C, C#, JS, Go, Swift, Rust, Ruby, Kotlin, TS, Dart 等代码实现
+https://byte-sized-algorithms.vercel.app/#/big-o/1, 免费算法可视化网站 Algo Lab: 86 节课, 点一步看算法动一步, 支持多语言
+
+===18+===
+https://twisave.jp/ranking, 推特视频保存排行榜 24小时
+https://github.com/twobirdsfly/Hentai-Park, 跨平台成人内容聚合客户端: 图集、视频、音声、小说与游戏资源, 支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护
+https://dy-nps.pages.dev, 抖音女菩萨
+http://nv-pu-sa.pages.dev, 女菩萨画廊
 
 
 bun update -g opencode-ai
 opencode models --refresh
 cd ~/.config/opencode && bun update oh-my-openagent
-
-
 
 
 
@@ -1813,7 +2023,7 @@ opencode/nemotron-3-ultra-free
 opencode/north-mini-code-free
 
 1. 配置 oh-my-opencode-slim 的各个 agent 为合适的模型
-2. 其中 opencode/big-pickle 模型是大概率不会失效的，将其加入到 fallback 序列
+2. 其中 opencode/big-pickle 模型是大概率不会失效的, 将其加入到 fallback 序列
 
 各模型的能力优先级
 
@@ -1824,12 +2034,12 @@ deepseek-v4-flash-free > laguna-s-2.1-free > ling-3.0-flash-free > big-pickle > 
 
 
 
-生成整个仓库的整体架构图, 以及各个子 AGENT 的架构图. 
+生成整个仓库的整体架构图, 以及各个子 AGENT 的架构图.
 
 
 
 1. 你已经实现了好多次, 但是我都不满意, 请参考 diagrams/kde-overview.html 的样式, 这个是我最满意的样式和架构
-2. HTML 格式即可. 保存在 diagrams 目录下. 
+2. HTML 格式即可. 保存在 diagrams 目录下.
 
 
 
@@ -1845,7 +2055,7 @@ deepseek-v4-flash-free > laguna-s-2.1-free > ling-3.0-flash-free > big-pickle > 
 
 
 
-《AI 时代的编码新范式》. 全系列共 9 篇, 基于 43 篇行业文献、学术论文与一线实践报告, 探讨 Spec-Driven Development 如何在 AI Agent 时代从边缘实践变为工程的基础设施. 每篇可独立阅读. 
+《AI 时代的编码新范式》. 全系列共 9 篇, 基于 43 篇行业文献、学术论文与一线实践报告, 探讨 Spec-Driven Development 如何在 AI Agent 时代从边缘实践变为工程的基础设施. 每篇可独立阅读.
 [2026/07/02, SagaSu @sujingshen, #01-Vibe Coding 的尽头是规划先行](https://www.sagasu.art/p/vibe-coding-end-is-planning-first)
 
 
@@ -1853,13 +2063,16 @@ deepseek-v4-flash-free > laguna-s-2.1-free > ling-3.0-flash-free > big-pickle > 
 
 
 
+wechat/Flash-MoE
 
 
+[推理优化: 稀疏MoE上投机解码为何超预期](https://mp.weixin.qq.com/s/MzESGWUPFHZzrqGnWf-0YA)
+这篇文章就是针对这篇论文的分析, 但是这个公众号的文章讲的非常不清楚, 你把原版下载下来, 然后继续润色下. 注意润色后的文章单独保存. 两篇文档都保存到 ./arxiv/2610.38981/wechat 目录下, 其中原版要标注下出处链接
 
-1. 详细分析下论文 https://arxiv.org/abs/2601.17063
-2. 论文下载到 ./arxiv/2601.17063/paper
-2. 将分析结果保存在 ./arxiv/2601.17063/paper-analyzer
-3. 按照 storytelling, academic, concise风格分别输出
+/paper-analyzer 分析下论文 https://arxiv.org/abs/2507.20984
+1. 论文下载到 ./arxiv/2507.20984/paper
+2. 将分析结果保存在 ./arxiv/2507.20984/paper-analyzer
+3. 按照 storytelling, academic, concise 风格分别输出
 4. 需要配图, 建议优先使用论文中的图, 并结合配图进行分析讲解
 
 
@@ -1871,18 +2084,18 @@ deepseek-v4-flash-free > laguna-s-2.1-free > ling-3.0-flash-free > big-pickle > 
 4. 需要配图, 建议优先使用论文中的图, 并结合配图进行分解
 
 
-当前仓库 Flash-MoE: Running a 397B Parameter Model on a Laptop 支持在端侧运行 397B 的大模型。
-其中有代码实现和相关论文，以及文档。
-阅读 docs 下的文档和 paper 下的论文，结合代码详细分析下，Flash-MoE 是怎么搞定大 397B 的大模型入端的
+当前仓库 Flash-MoE: Running a 397B Parameter Model on a Laptop 支持在端侧运行 397B 的大模型.
+其中有代码实现和相关论文, 以及文档.
+阅读 docs 下的文档和 paper 下的论文, 结合代码详细分析下, Flash-MoE 是怎么搞定大 397B 的大模型入端的
 
-公众号中有很多 [Understanding LLMs from Scratch Using Middle School Math](https://towardsdatascience.com/understanding-llms-from-scratch-using-middle-school-math-e602d27ec876) 的分析和翻译。
-1. 查找下所有相关相关的文章和技术分享，将文章保存到 wechat/Understanding-LLMs。标题不限于：初中数学/中学数学 理解 LLM 之类的。
-2. 我自己也列了一些文章，这些文档如果没在搜索的列表中的话，帮我加进去
+公众号中有很多 [Understanding LLMs from Scratch Using Middle School Math](https://towardsdatascience.com/understanding-llms-from-scratch-using-middle-school-math-e602d27ec876) 的分析和翻译.
+1. 查找下所有相关相关的文章和技术分享, 将文章保存到 wechat/Understanding-LLMs. 标题不限于: 初中数学/中学数学 理解 LLM 之类的.
+2. 我自己也列了一些文章, 这些文档如果没在搜索的列表中的话, 帮我加进去
 
-3. 分析下这些文章，看下哪个文章讲的最好。
+3. 分析下这些文章, 看下哪个文章讲的最好.
 
 
-当前目录下有 omlx 和 mlx 的源代码。
+当前目录下有 omlx 和 mlx 的源代码.
 1. 帮忙分析下 omlx 在 KVCache 以及长序列下有没有什么优化
 2. 将分析结果保存到 docs 目录下
 
@@ -1895,22 +2108,22 @@ deepseek-v4-flash-free > laguna-s-2.1-free > ling-3.0-flash-free > big-pickle > 
 [`yizhiyanhua-ai/fireworks-tech-graph`](https://github.com/yizhiyanhua-ai/fireworks-tech-graph)
 [`architecture-diagram`](https://skills.sh/cocoon-ai/architecture-diagram-generator/architecture-diagram)
 
-当前目录下有 omlx 和 mlx 的源代码。
+当前目录下有 omlx 和 mlx 的源代码.
 1. 整体架构分析
-1.1. 分析 mlx 和 oMLX  的源代码，分别输出 mlx 和 oMLX 的设计架构，保存到 docs 目录下
-1.2 使用 architecture-diagram skills 分别生成 mlx 和 oMLX 的架构图，保存成 html 格式，保存到 diagrams  目录下即可
+1.1. 分析 mlx 和 oMLX  的源代码, 分别输出 mlx 和 oMLX 的设计架构, 保存到 docs 目录下
+1.2 使用 architecture-diagram skills 分别生成 mlx 和 oMLX 的架构图, 保存成 html 格式, 保存到 diagrams  目录下即可
 2. 再重点分析下两个框架在量化/KVCache/长序列等方向有没有什么优化
-2.1 针对两个框架分别输出详细的分析报告，保存到 docs 目录下。
-2.2 再分析下两个模块在这些方向上如何协作，结合前面的几份报告和架构图，输出一份整体的分析报告，保存到 docs 目录下
+2.1 针对两个框架分别输出详细的分析报告, 保存到 docs 目录下.
+2.2 再分析下两个模块在这些方向上如何协作, 结合前面的几份报告和架构图, 输出一份整体的分析报告, 保存到 docs 目录下
 
 
 当前目录下 colibri 的源代码仓库
-详细分析这个仓库的实现。
+详细分析这个仓库的实现.
 分析下当前仓库怎么支撑大模型入端的
 分析结果保存到 ~/Work/GitHub/Knowledge/wechat/Flash-MoE/JustVugg_colibri.md
 
 
-[2025/11/12, 微信公众号--林间有风, 白话Transformer（上）](https://mp.weixin.qq.com/s/vqvr-1YVn9mIW2ZOdvfTDQ)
+[2025/11/12, 微信公众号--林间有风, 白话Transformer(上)](https://mp.weixin.qq.com/s/vqvr-1YVn9mIW2ZOdvfTDQ)
 
 
 [2026/01/08, 微信公众号--戴戴向前冲, 如何只用初中数学讲清楚大语言的原理](https://mp.weixin.qq.com/s/o30u71WGGgLvVIOvs-9hIw)
@@ -1919,10 +2132,10 @@ deepseek-v4-flash-free > laguna-s-2.1-free > ling-3.0-flash-free > big-pickle > 
 [2024/01/01, 微信公众号--AINLPer, 揭秘 Transformer 的数学原理](https://mp.weixin.qq.com/s/qVZqwpD7ngdSX-UzIj68hw)
 [2025/01/05, 微信公众号--林锵锵, 使用初中数学从零开始理解 LLMs](https://mp.weixin.qq.com/s/OEfhumiSYgLP5Tlmni-Rfw)
 [2025/09/05, 微信公众号--Ai学习的老章, 用初中数学从零理解大模型](https://mp.weixin.qq.com/s/PMJX7w_4-EPAjPUo9h0wHQ)
-[2026/05/04, 微信公众号--AI大模型应用实践, 中学生就能看懂：从零开始理解LLM内部原理【十四，大结局】｜理解 Transformer 架构](https://mp.weixin.qq.com/s/ixtL65L50QPmtaxRQ57drA)
+[2026/05/04, 微信公众号--AI大模型应用实践, 中学生就能看懂: 从零开始理解LLM内部原理【十四, 大结局】｜理解 Transformer 架构](https://mp.weixin.qq.com/s/ixtL65L50QPmtaxRQ57drA)
 [2025/09/24, 微信公众号--IRR 实验室, 如何用中学知识理解大模型技术原理](https://mp.weixin.qq.com/s/QyotH4Fw3Ybl72-eGSBnfA)
 [2024/11/30, 微信公众号--数学中国, 用初中数学理解LLM工作原理](https://mp.weixin.qq.com/s/vofXHc5UsM2izj_J9CJ16g)
-[2025/01/08, 微信公众号--丁师兄大模型, LLM工作原理，很直观很好懂!](https://mp.weixin.qq.com/s/iIZF58iFHXqU15n8_4nEOg)
+[2025/01/08, 微信公众号--丁师兄大模型, LLM工作原理, 很直观很好懂!](https://mp.weixin.qq.com/s/iIZF58iFHXqU15n8_4nEOg)
 [2024/12/20, 微信公众号--数据派THU, 独家 | 用初中数学从零开始理解大语言模型(下)](https://mp.weixin.qq.com/s/Jf9TkeXgc5JpVelmvvNZTg)
 
 
@@ -1934,42 +2147,42 @@ deepseek-v4-flash-free > laguna-s-2.1-free > ling-3.0-flash-free > big-pickle > 
 
 
 
-[Claude Code橙皮书：AI编程实战](https://leshu8.com/bookDetail/6a553b30256fc04cfd3454ff)
+[Claude Code橙皮书: AI编程实战](https://leshu8.com/bookDetail/6a553b30256fc04cfd3454ff)
 [全解深度学习——九大核心算法](https://leshu8.com/bookDetail/6a0f756ff0265f5ccb2b614d)
 [CPU自制入门](https://leshu8.com/bookDetail/67c40697c0fd5e1542814e51)
-[x86汇编与逆向工程：软件破解与防护的艺术](https://leshu8.com/bookDetail/67a7b3167048e060f362eea1)
+[x86汇编与逆向工程: 软件破解与防护的艺术](https://leshu8.com/bookDetail/67a7b3167048e060f362eea1)
 [图解算法](https://leshu8.com/bookDetail/678638f05ddc0d9d8321d1f2)
 [机器学习算法与实践](https://leshu8.com/bookDetail/6a3ed5ebd27a8a755d052cb9)
-[Happy-LLM：从零开始构建大模型](https://leshu8.com/bookDetail/6a31758ce257020abe55fa35)
+[Happy-LLM: 从零开始构建大模型](https://leshu8.com/bookDetail/6a31758ce257020abe55fa35)
 [Transformer模型开发从0到1——原理深入与项目实践, 李瑞涛 著](https://leshu8.com/bookDetail/6a0f748af0265f5ccb2b6141)
 [百面大模型](https://leshu8.com/bookDetail/69bef6daa5e0aa6794cc6dbc)
-[Vibe Coding：AI编程时代的认知重构](https://leshu8.com/bookDetail/69bef5f8a5e0aa6794cc6dae)
-[AI知识库：个人与企业的智慧玩法](https://leshu8.com/bookDetail/69b55b4a2e19dd42a86757db)
+[Vibe Coding: AI编程时代的认知重构](https://leshu8.com/bookDetail/69bef5f8a5e0aa6794cc6dae)
+[AI知识库: 个人与企业的智慧玩法](https://leshu8.com/bookDetail/69b55b4a2e19dd42a86757db)
 [ChatGPT的基本原理与核心算法](https://leshu8.com/bookDetail/68448cd18c9df63d5479b75c)
-[计算机系统：从应用程序到底层实现](https://leshu8.com/bookDetail/682677e6e5855184fcc82baf)
-[深入浅出人工智能：原理、技术与应用](https://leshu8.com/bookDetail/68239b99a0a9db7b3cd2103b)
-[神探狗狗 12：AI之乱](https://leshu8.com/bookDetail/6822b24d15733ea2d9b8c94b)
+[计算机系统: 从应用程序到底层实现](https://leshu8.com/bookDetail/682677e6e5855184fcc82baf)
+[深入浅出人工智能: 原理、技术与应用](https://leshu8.com/bookDetail/68239b99a0a9db7b3cd2103b)
+[神探狗狗 12: AI之乱](https://leshu8.com/bookDetail/6822b24d15733ea2d9b8c94b)
 
-[奇思妙想：C++青少年趣味编程100例（视频教学版）](https://leshu8.com/bookDetail/68140731b7370142234e4225)
-[人工智能编程实践（C++编程5级）](https://leshu8.com/bookDetail/67b13053ad79cbc5f79a7c40)
+[奇思妙想: C++青少年趣味编程100例(视频教学版)](https://leshu8.com/bookDetail/68140731b7370142234e4225)
+[人工智能编程实践(C++编程5级)](https://leshu8.com/bookDetail/67b13053ad79cbc5f79a7c40)
 
-[AI驱动下的量化策略构建（微课视频版）](https://leshu8.com/bookDetail/67c8f7080a61c2c80f1001c2)
-[AI助理：用ChatGPT轻松搞定工作](https://leshu8.com/bookDetail/67caa3cfe16c42fc401527a8)
+[AI驱动下的量化策略构建(微课视频版)](https://leshu8.com/bookDetail/67c8f7080a61c2c80f1001c2)
+[AI助理: 用ChatGPT轻松搞定工作](https://leshu8.com/bookDetail/67caa3cfe16c42fc401527a8)
 [深度学习的数学](https://leshu8.com/bookDetail/67c5066caea13c95690dedf2)
-[大语言模型：基础与前沿](https://leshu8.com/bookDetail/679ff66729ec665fe5b85866)
+[大语言模型: 基础与前沿](https://leshu8.com/bookDetail/679ff66729ec665fe5b85866)
 [零基础学机器学习](https://leshu8.com/bookDetail/679b25bb79f495b8c731944d)
-[程序员的三门课：技术精进、架构修炼、管理探秘](https://leshu8.com/bookDetail/67925f1cda9e0d9e1ec464c1)
+[程序员的三门课: 技术精进、架构修炼、管理探秘](https://leshu8.com/bookDetail/67925f1cda9e0d9e1ec464c1)
 [漫画图解人工智能](https://leshu8.com/bookDetail/679175b400a38be1f546dfbb)
-[大模型入门：技术原理与实战应用](https://leshu8.com/bookDetail/6790cdd61b457309fb4176dc)
+[大模型入门: 技术原理与实战应用](https://leshu8.com/bookDetail/6790cdd61b457309fb4176dc)
 [如何高效向GPT提问](https://leshu8.com/bookDetail/676dbcd6794bab40a55b8352)
-[大语言模型：原理、应用与优化](https://leshu8.com/bookDetail/6761fe255a0436c4075b59e0)
-[GPT图解：大模型是怎样构建的](https://leshu8.com/bookDetail/674e3afa61a867158db271b8)
-[通识AI：人工智能基础概念与应用](https://leshu8.com/bookDetail/67455ce1b5ae8b5c3e00c163)
-[一本书读懂大模型：技术创新、商业应用与产业变革](https://leshu8.com/bookDetail/673e4a91d46f08b6c2693d38)\
-[大型语言模型实战指南：应用实践与场景落地](https://leshu8.com/bookDetail/67350cfce367121fda7fda83)
+[大语言模型: 原理、应用与优化](https://leshu8.com/bookDetail/6761fe255a0436c4075b59e0)
+[GPT图解: 大模型是怎样构建的](https://leshu8.com/bookDetail/674e3afa61a867158db271b8)
+[通识AI: 人工智能基础概念与应用](https://leshu8.com/bookDetail/67455ce1b5ae8b5c3e00c163)
+[一本书读懂大模型: 技术创新、商业应用与产业变革](https://leshu8.com/bookDetail/673e4a91d46f08b6c2693d38)\
+[大型语言模型实战指南: 应用实践与场景落地](https://leshu8.com/bookDetail/67350cfce367121fda7fda83)
 [CPU眼里的C/C++[Plus版]](https://leshu8.com/bookDetail/6a7251bea16f506259f19b33)
 [青少年的AI学习力](https://leshu8.com/bookDetail/69fa2db3f0265f5ccb292a30)
-[动手学AI：孩子的AI魔法书](https://leshu8.com/bookDetail/6a22c5c47374f706c6fdad7c)
+[动手学AI: 孩子的AI魔法书](https://leshu8.com/bookDetail/6a22c5c47374f706c6fdad7c)
 
 
 
@@ -1985,42 +2198,42 @@ command goal: https://commandcode.ai/docs/plans/goat
 
 
 Understanding_Attention_Handbook_01.pdf  Understanding_Attention_Handbook_01_zh-CN.pdf 分别是 Understanding_Attention 的英文版本和中文版本
-1. 帮我做一个中英文对照的版本，最好是一段英文下面配套一段中文的版本，最后保存成 epub 和 pdf 格式
-2. 对照的时候注意下，完整的大块的公式不需要中英文对照。因为这些是不会翻译成中文的，对照之后，公式会显示两遍。
+1. 帮我做一个中英文对照的版本, 最好是一段英文下面配套一段中文的版本, 最后保存成 epub 和 pdf 格式
+2. 对照的时候注意下, 完整的大块的公式不需要中英文对照. 因为这些是不会翻译成中文的, 对照之后, 公式会显示两遍.
 
 
 
 其中文字中的公式部门没有处理好
 Take query row qi and key row kj. Their dot product is
-取查询行 qi 和键行 kj，它们的点积为：
+取查询行 qi 和键行 kj, 它们的点积为:
 The complete matrix multiplication QK
 computes every query-key dot product in parallel:
 完整的矩阵乘法 QKT 会并行计算所有查询与键的点积
 
-q_i 和 k_j i j 都是下标。然后 QKT T 是上标。这些公式格式不对
+q_i 和 k_j i j 都是下标. 然后 QKT T 是上标. 这些公式格式不对
 
 
 我对中英文带公式的时候的处理依旧不满意
 
 The paper gives a specific motivation. Suppose the components of q and k are independent random
 variables with mean zero and variance one. Then q⊤k = X dk qrkr
-论文给出了一个具体动机。假设 q 和 k 的分量是相互独立、均值为 0、方差为 1 的随机变量，那么：
+论文给出了一个具体动机. 假设 q 和 k 的分量是相互独立、均值为 0、方差为 1 的随机变量, 那么:
 has mean zero and variance dk. As dk grows, unscaled dot products can therefore grow in
 magnitude. Large- magnitude logits can push softmax into a saturated regime with very small
 gradients. Dividing by √dk normalizes this illustrative variance from dk to approximately one. [3] A
 short derivation under those assumptions is
-的均值为 0，方差为 dk。因此，随着 dk 增大，未经缩放的点积可能变得更大。绝对值较大的 logits 可能把 softmax
-推入梯度很小的饱和区间。除以
- √dk，可以将这个示例中的方差从
-在上述假设下，简短的推导为：
+的均值为 0, 方差为 dk. 因此, 随着 dk 增大, 未经缩放的点积可能变得更大. 绝对值较大的 logits 可能把 softmax
+推入梯度很小的饱和区间. 除以
+ √dk, 可以将这个示例中的方差从
+在上述假设下, 简短的推导为:
 
 
-这里还是公式没处理好，这里明明是一句话但是被你因为 q⊤k = X dk qrkr 这个公式，给阶段成了两句话，然后中文中这个公式直接消失了q⊤k = X dk qrkr
+这里还是公式没处理好, 这里明明是一句话但是被你因为 q⊤k = X dk qrkr 这个公式, 给阶段成了两句话, 然后中文中这个公式直接消失了q⊤k = X dk qrkr
 
-类似这种地方还有很多，好好改下，检查下
+类似这种地方还有很多, 好好改下, 检查下
 
 
-opencode 配置文件 ~/.config/opencode/opencode.json 中配置 themes 为 tokyonight 为啥没生效。帮我解决下
+opencode 配置文件 ~/.config/opencode/opencode.json 中配置 themes 为 tokyonight 为啥没生效. 帮我解决下
 
 
 
@@ -2035,20 +2248,193 @@ https://opencode.ai/docs/zh-cn/go
 
 
 
-我想同时安装 workbuddy 和 workbuddy 国际版，分别在如下两个目录下。
+我想同时安装 workbuddy 和 workbuddy 国际版, 分别在如下两个目录下.
 D:\Software\WorkBuddy\WorkBuddyCN
 D:\Software\WorkBuddy\WorkBuddyAI
-但是现在安装完两个软件之后，一打开 workbuddy，他直接开始更新，更新成了 WorkBuddy 国际版，并且感觉上像是在自己安装目录 D:\Software\WorkBuddy\WorkBuddyAI 下安装了  workbuddy 国际版
-帮我确认下怎么回事。我当前已经把两个人软件全部卸载，当前只安装了 workbuddy 国际版，没敢继续去安装 workbuddy
+但是现在安装完两个软件之后, 一打开 workbuddy, 他直接开始更新, 更新成了 WorkBuddy 国际版, 并且感觉上像是在自己安装目录 D:\Software\WorkBuddy\WorkBuddyAI 下安装了  workbuddy 国际版
+帮我确认下怎么回事. 我当前已经把两个人软件全部卸载, 当前只安装了 workbuddy 国际版, 没敢继续去安装 workbuddy
 
 两个安装包位于
 
 
 
 
-我想同时安装 workbuddy，到如下目录下
+我想同时安装 workbuddy, 到如下目录下
 D:\Software\WorkBuddy\WorkBuddyCN
-但是现在安装完，一打开 workbuddy，他直接开始更新，更新成了 WorkBuddy 国际版，并且感觉上像是在自己安装目录 D:\Software\WorkBuddy\WorkBuddyCN 下安装了  workbuddy 国际版，两个版本共存，但是只有国际版能正常打开。
-帮我确认下怎么回事。按道理 workbuddy 不应该升级成国际版的
+但是现在安装完, 一打开 workbuddy, 他直接开始更新, 更新成了 WorkBuddy 国际版, 并且感觉上像是在自己安装目录 D:\Software\WorkBuddy\WorkBuddyCN 下安装了  workbuddy 国际版, 两个版本共存, 但是只有国际版能正常打开.
+帮我确认下怎么回事. 按道理 workbuddy 不应该升级成国际版的
 
-分析下这个仓库的整体架构以及实现，特别是 KIMI K3 是怎么做到 2.78T 的参数量，在端侧 8G 内存的设备上跑起来的，分析结果总结到 docs 目录
+分析下这个仓库的整体架构以及实现, 特别是 KIMI K3 是怎么做到 2.78T 的参数量, 在端侧 8G 内存的设备上跑起来的, 分析结果总结到 docs 目录
+
+
+
+2. 使用 /oil-diff SKILL 把分析的最近改动做成 HTML 汇报页.
+1. v1.0 从建立空仓库~7fd9603
+2. v1.1 7fd9603-943a0de
+3. v1.2 943a0de-48aeef0
+4. v1.4 -48aeef0-97e9716
+拆解的 HTML 保存到 docs/cann-local-lm/diff
+命名方式中, 注意保留最后 COMMIT 的日期, COMMIT 号, 版本号
+
+├── @liustack/modlens@3.27.3
+├── @michengai/dsh-skills-manager@1.3.1
+├── billion-context@0.1.213
+├── cc-safety-net@2.7.6
+├── dsh-better-sidebar@0.30.1
+├── dsh-context@0.83.0
+├── dsh-genui@0.3.3
+├── dsh-prompt@0.4.41
+├── dsh-sidenote@0.8.4
+├── dsh-ssh@0.4.3
+├── dsh-synapse@0.5.7
+├── dsh-weread@0.3.0
+└── dshmarket@1.73.16
+
+
+
+https://x.com/EqbymCi/status/2118172026460590213
+https://x.com/alex_verem/status/2120063960733089974
+https://x.com/GitTrend0x/status/2120147118237114757
+https://x.com/qingke_ai/status/2120214551543341437
+https://x.com/xueyu1125/status/2120114122847297705
+https://x.com/WattterDjiang/status/2120085095008866808
+介绍 FlashState ⚡: 一个灵活管理混合 LLM 前缀缓存的推理系统, 专为代理工作负载设计.
+https://x.com/kevinma_dev_zh/status/2120001154163843427
+https://x.com/BoxMrChen/status/2120142200776565085
+[2026/11/24, vaneeth Krishnan @navaneethvb, 在 NVIDIA Hopper 和 Blackwell GPU 上, 你可以从 GPU 全局内存加载一块数据, 并使用仅一个内存传输操作将其发送到多个 CUDA 线程块的共享内存中. 而这正是通过一种名为 TMA Multicast 的技术实现的. ](https://x.com/navaneethvb/status/2125236561780633673)
+[2026/11/24, Wei @wei_wang, 本地推理慢, 很多时候不是卡不行, 是没人先算过这张卡的天花板在哪. ](https://x.com/wei_wang/status/2125056318985695661)
+[2026/11/21, Alexey Fateev @superalesha, 我花了4个多月时间, 在4张RTX 3090上推送4000亿+参数的MoE模型, 并用我的代理修补推理引擎. ](https://x.com/superalesha/status/2124128158072922512)
+[2026/11/21, Alexey Fateev @superalesha, 我为 Inkling 2 Mini 构建了一个自定义引擎, 并将单个 RTX 3090 推至 129.5 tok/s, 上下文达 344K. ](https://x.com/superalesha/status/2124102269138346409z)
+[2026/11/21, @hiru_2005, 关于Sync-Strata的引擎, 我发布了一个保留了原版Strata开发历史和作者信息的分支. 此前只放了一个汇总了历史记录的副本. 感谢提出意见的. 感谢创建Strata的Niko1221以及所有贡献者. ](https://x.com/hiru_2005/status/2124165049581539723)
+
+
+需要登https://chatgpt.com/api/auth/session提取
+复制全部, 发个txt或者word  宝宝
+
+
+
+
+export OPENAI_API_KEY=sk-1q2w3e4r5t6y7u
+
+docker run -it --pull always --name hindsight --restart unless-stopped -p 8888:8888 -p 9999:9999 \
+  -e HINDSIGHT_API_LLM_API_KEY=$OPENAI_API_KEY \
+  -v hindsight-data:/home/chengjian/Work/Package/hindsight/data/.pg0 \
+  ghcr.io/vectorize-io/hindsight:latest
+
+
+DSH_TELEMETRY_DISABLED=1 DSH_TELEMETRY_MODE=DISABLED
+NODE_TLS_REJECT_UNAUTHORIZED=0 bili dsh --profile web --no-open
+
+
+
+我更新了 cann-local-lm 的代码到最新版本, 继续基于最新的代码更新分析结果
+1. 请基于最新的代码, 继续分析下整体架构, 并更新 docs 下的分析文档, 注意在文档最前面添加版本号和修正号, 描述每次代码新增和修改的功能
+2. 使用 /oil-diff SKILL 把分析的最近改动做成 HTML 汇报页, 保存到 docs/cann-local-lm/diff, 注意保留最后 COMMIT 的日期, COMMIT 号, 版本号, 最后列一个表格, 列下从前到后哦合入的 MR 及其对应合入链接, 以及修改的具体内容描述
+3. API 如果有更新请 docs/cann-local-lm/api, 展示下 CANN-LOCAL-LM 提供的 API, 以及其 分别是由 NNRT 和 HIAI 哪些接口实现的.
+
+
+4. docs/cann-local-lm/diff/ 中每个版本的 html, 能不能整理下梳理下对应的合入 MR.
+每个版本的最后, 列一个表格, 列下从前到后哦合入的 MR 及其对应合入链接, 以及修改的具体内容描述
+
+
+npm cache clean --force
+npm update -g @deepseek-ai/dsh
+
+
+[2026/12/08, Xudong Han @Xudong07452910, Harness 在做减法: 模型变强以后, 还需要替它做多少决定? ](https://x.com/Xudong07452910/status/2130097891440021797)
+
+
+
+[](https://x.com/swarogan/status/2130001632838492183)
+
+
+[](https://x.com/Xudong07452910/status/2130097891440021797)
+
+
+[今天看了 Dario 的访谈说未来人们应该如何使用AI. ](https://x.com/mikelee205/status/2131497392361079294)
+
+
+
+https://tweetapi.com/dashboard/api-keys
+sk_061c2c5b4d2435dc2a6e651f920ad1c68c539a95
+
+我运行之后, 每个帖子的内容不全, 只显示到了"显示更多"之前的内容, 帮我修复下这个问题
+python parse_reposts.py gatieme1024 --max-pages 1 --out reposts.json --md reposts.md --api-key "sk_061c2c5b4d2435dc2a 6e651f920ad1c68c539a95"
+
+
+我执行完 nvm reinstall-packages 25
+nvm 并没有把"跳过失败包、把能装的都装了“
+
+25 版本
+npm list -g --depth=0
+/home/chengjian/.nvm/versions/node/v25.6.0/lib
+├── @anthropic-ai/claude-code@2.1.317
+├── @code-yeongyu/comment-checker@0.7.0
+├── @colbymchenry/codegraph@1.3.1
+├── @deepseek-ai/dsh@0.2.2-rc.5
+├── @getpaseo/cli@0.11.1
+├── @jackwener/opencli@1.7.2
+├── @mathew-cf/opencode-terminal-notifier@0.1.3
+├── @monid-ai/cli@0.1.7
+├── @onmyway133/ccview@1.0.3
+├── @slkiser/opencode-quota@3.1.2
+├── @zsviczian/excalidraw@0.18.0-80
+├── agent-browser@0.26.0
+├── amp@0.3.1
+├── any-buddy@2.2.0
+├── billion-context@0.1.217
+├── ccstatusline@2.2.7
+├── cheerio@1.2.0
+├── claude-replay@0.8.1
+├── codeburn@0.9.6
+├── diffx-cli@0.10.0
+├── install@0.13.0
+├── node-gyp@12.2.0
+├── npm@11.12.1
+├── oh-my-opencode@3.12.3
+├── opencode-agent-tmux@1.3.0
+├── opencode-ai@1.18.30
+├── opencode-replay@1.1.0
+├── opentmux@1.5.7
+├── prebuild@13.0.1
+└── tokscale@2.0.14
+
+
+26 版本
+npm list -g --depth=0
+/home/chengjian/.nvm/versions/node/v26.13.1/lib
+└── npm@11.20.0
+
+
+使用 Argo 搜索和分析, 请围绕“打造面向 Android、iOS、macOS、HarmonyOS 等端侧设备的多模态推理引擎与生态”这一目标, 系统调研当前业界所有相关多模态推理引擎和框架, 并输出一份结构化调研报告. 具体要求如下:
+
+1. 调研范围与对象
+覆盖端侧与云侧的多模态推理引擎、框架及运行栈, 重点包括生图、生视频、音频生成/理解等多模态能力.
+调研对象需包含具体名称, 而非仅列类别; 至少覆盖主流开源框架、商业引擎、硬件厂商自带推理栈、云侧多模态推理服务框架.
+每个对象需说明: 所属公司/社区、开源或闭源、许可证、支持平台(Android/iOS/macOS/HarmonyOS/其他)、支持模态(文生图、图生图、文生视频、图生视频、音频生成、音频理解等)、模型格式与转换能力、硬件加速后端(CPU/GPU/NPU/DSP)、部署方式、典型性能指标(延迟、内存占用、功耗、吞吐, 若公开可得)、典型应用场景.
+2. 生态健壮性与使用群体调研
+对每个引擎/框架评估生态健壮性, 至少包含: 社区活跃度(GitHub Star、Issue/PR 响应情况、版本发布频率、维护者数量)、文档与教程完整度、商业支持情况、硬件厂商适配广度、模型与插件生态、许可证风险、已知主要限制.
+调研其使用群体画像: 开发者类型(个人/企业/科研)、企业规模、行业分布、地域分布、典型采用案例、公开的市场份额或采用率证据.
+对无法获得公开数据的维度, 需明确标注“无公开数据”或“推断”, 并说明依据.
+3. 对比与评估
+输出端侧/云侧分类对比矩阵, 按平台支持、模态能力、性能、生态成熟度、部署复杂度、商业可用性等维度进行分级或打分.
+对比结论需区分“事实”与“推断”, 并注明信息来源与信息截止日期.
+4. 启发与建议
+基于调研结果, 提出将引擎打造成“端侧多模态推理底座”的关键能力清单, 至少涵盖: 统一接口与模型抽象、模型转换/量化/压缩工具链、跨平台运行时、硬件后端抽象与调度、内存与功耗优化、多模态流水线编排、开发者工具与文档、生态运营与合作伙伴策略.
+对每项能力给出优先级、实现难点、风险与建议落地路线图.
+明确说明哪些能力应自研、哪些可复用现有生态、哪些需要与硬件厂商或社区合作.
+5. 输出格式
+5.1 输出一份 Markdown 调研报告, 报告需包含: 摘要、引擎/框架分类清单、对比矩阵、生态健壮性评估、使用群体分析、启发与建议、参考链接. 所有关键结论需尽量给出具体引擎名称、数据或案例支撑, 避免泛泛而谈.
+信息需注明截止日期, 并区分公开事实、行业推断与个人建议. 分析文档保存到 docs 目录下
+5.2 输出一份 PPT 页面级内容, 建议 15–25 页, 包含: 封面、背景与目标、调研方法、市场格局、核心对比矩阵、生态健壮性、使用群体、端侧机会、架构建议、路线图、风险与结论; 每页需给出页面标题、核心观点、建议图表/表格、数据来源.
+所有关键结论需可追溯来源; 避免泛泛而谈, 需给出具体对比、判断依据和可执行建议. 保存到 docs 目录下
+
+
+对所有的帖子进行总结和分类, 不管是帖子, 长文, 还是对 github 仓库的介绍, 统一规整到如下结构, 按照转贴顺序排序
+
+| 发帖日期 | 项目 | 描述 | 支持 | 推荐星级 | Star 数量 |
+|:---:|:---:|:----:|:---:|:-------:|:--------:|
+| 2026/12/27 | [phuryn/pm-skills](https://github.com/phuryn/pm-skills) | PM 技能市场: AI 操作系统, 助力产品决策更佳. 65 项项目管理技能和 36 个链式工作流程, 分布在 8 个插件中. Claude Code、Cowork 等. 从发现到战略、执行、启动和增长. | Claude Code | ⭐⭐ | 9,724 |
+| 2026/12/28 | [2026/11/28, 程序员小灰 @XiaohuiAI666, Codex 最推荐的15个skill, 每一个都值得收藏！(11月最新版)](https://x.com/XiaohuiAI666/status/2126693611307974847)  | 详细描述 | NA | NA |
+
+总结和分类的内容, 淡出输出到 summary.md 中

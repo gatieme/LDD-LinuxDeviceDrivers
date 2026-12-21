@@ -116,8 +116,8 @@ GCC 的支持 eBPF 经过了 3 个阶段.
 
 | 日期 | LWN | 翻译 |
 |:---:|:---:|:---:|
-| 2019/09/27 | [Compiling to BPF with GCC](https://lwn.net/Articles/800606) | [LWN：使用 GCC 编译生成 BPF 程序](https://blog.csdn.net/Linux_Everything/article/details/102513211) |
-| 2020/09/25 | [BPF in GCC](https://lwn.net/Articles/831402) | [LWN：GCC 也支持 BPF 了！](https://blog.csdn.net/Linux_Everything/article/details/108806492) |
+| 2019/09/27 | [Compiling to BPF with GCC](https://lwn.net/Articles/800606) | [LWN: 使用 GCC 编译生成 BPF 程序](https://blog.csdn.net/Linux_Everything/article/details/102513211) |
+| 2020/09/25 | [BPF in GCC](https://lwn.net/Articles/831402) | [LWN: GCC 也支持 BPF 了！](https://blog.csdn.net/Linux_Everything/article/details/108806492) |
 
 
 [GCC-DOC 3.19.14 eBPF Options](https://gcc.gnu.org/onlinedocs/gcc/eBPF-ptions.html)
@@ -486,6 +486,9 @@ raw_tracepoint 相比 tracepoint
 | 2017/05/26 | Shubham Bansal <illusionist.neo@gmail.com> | [arm: eBPF JIT compiler](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=39c13c204bb1150d401e27d41a9d8b332be47c49) | 1495754003-21099-1-git-send-email-illusionist.neo@gmail.com | v2 ☑✓ 4.14-rc1 | [LORE](https://lore.kernel.org/all/1495754003-21099-1-git-send-email-illusionist.neo@gmail.com)<br>*-*-*-*-*-*-*-* <br>[LORE v4](https://lore.kernel.org/lkml/1503383553-5650-1-git-send-email-illusionist.neo@gmail.com) |
 | 2014/08/26 | Zi Shen Lim <zlim.lnx@gmail.com> | [arm64: eBPF JIT compiler](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/log/?id=e54bcde3d69d40023ae77727213d14f920eb264a) | 1409112930-25677-1-git-send-email-zlim.lnx@gmail.com | v2 ☐☑✓ | [LORE v1,00/14](https://lore.kernel.org/lkml/1405708100-13604-1-git-send-email-zlim.lnx@gmail.com)<br>*-*-*-*-*-*-*-* <br>[LORE v2,0/14](https://lore.kernel.org/all/1409112930-25677-1-git-send-email-zlim.lnx@gmail.com) |
 
+| 日期 | 概要 | 论文/链接 | 团队 | 描述 |
+|:---:|:----:|:-------:|:----:|:---:|
+| 2026-11-16 | 以"证明序列 + 原生代码"双形式解耦验证与执行, 让内核模块安全注入 eBPF 原生操作, 避免改动 Verifier 与 ISA | [ATC '26, BPF-Ext: Safely Extending the eBPF Compilation Pipeline with Native Operations](https://dl.acm.org/doi/full/10.1145/3828523.3857078) |     UC Santa Cruz | eBPF 因 ISA 可验证性优先、JIT 保持极简, 运行耗时可达原生代码两倍, 主要失分在"硬件惯用法"(如 64 位旋转在 x86-64 只需 1 条指令, eBPF 却展开成 15 条). 现有思路要么受限于 ISA 生不出缺失指令, 要么扩充 ISA/升级 JIT 会扩大 TCB. BPF-Ext 让每个新操作同时提供等价的 vanilla eBPF 证明序列(供 Verifier 检查)与各架构原生机器码(供 CPU 执行), Verifier 永不接触原生码, TCB 仅新增"生成原生码的代码". 实现上复用两条现有指令槽(携 52 位载荷的 sidecar + 调用 BTF stub kfunc 的 call), 不碰 ISA 解码; 用户态识别器(LLVM 后端 2,126 行 + 独立重写工具 6,967 行)位于 TCB 之外. 基于此构建 Kinsn 七类惯用法(rotate、条件选择、位提取、字节序交换、预取、批量拷贝、LEA), 等价性由 9,047 行 Lean 4 证明. 微基准提速 1.242×/1.222×(x86-64/ARM64), 生产应用最高 +12%; 同一接口整程序原生化可让 Cilium +19%, 但 TCB 更大. 局限: 约六成性能差距源自全局寄存器分配与跨块融合, 超出局部替换能力; 模型-代码一致性与预取等微架构效应仍难刻画.  |
 
 ## 3.6 10 BPF allocator
 -------
@@ -569,13 +572,13 @@ glcc 则实现了 eBPF 驱动和 libbpf 的支持, 允许 eBPF 程序无需修�
 
 [微信公众号 - Linux 内核之旅 -- 内核 trace 三板斧 - surtrace-cmd](https://mp.weixin.qq.com/s/XanaxrLDwkqTqcfq9B2eOw)
 
-[龙蜥开源内核追踪利器 Surftrace：协议包解析效率提升 10 倍！ | 龙蜥技术](https://mp.weixin.qq.com/s/o3Q-spZmBbs4Gbhv-3U91g)
+[龙蜥开源内核追踪利器 Surftrace: 协议包解析效率提升 10 倍！ | 龙蜥技术](https://mp.weixin.qq.com/s/o3Q-spZmBbs4Gbhv-3U91g)
 
-[iofsstat：帮你轻松定位 IO 突高, 前因后果一目了然 | 龙蜥技术](https://developer.aliyun.com/article/867067)
+[iofsstat: 帮你轻松定位 IO 突高, 前因后果一目了然 | 龙蜥技术](https://developer.aliyun.com/article/867067)
 
 [libbpf 编译平台 LCC——eBPF 从入门到享受 | 龙蜥大讲堂第 20 期](https://www.bilibili.com/video/BV1Ar4y1G7R8)
 
-[eBPF 在低版本内核如何跑起来？| 龙蜥大讲堂第 46 期](https://www.bilibili.com/video/BV1Se411u7zD)
+[eBPF 在低版本内核如何跑起来? | 龙蜥大讲堂第 46 期](https://www.bilibili.com/video/BV1Se411u7zD)
 
 ## 8.4 eunomia-bpf
 -------
@@ -603,7 +606,7 @@ glcc 则实现了 eBPF 驱动和 libbpf 的支持, 允许 eBPF 程序无需修�
 
 [An introduction to the BPF Compiler Collection](https://lwn.net/Articles/742082)
 
-[bcc/ebpf 安装及示例（2019）](http://arthurchiao.art/blog/bcc-ebpf-tutorial-zh)
+[bcc/ebpf 安装及示例(2019)](http://arthurchiao.art/blog/bcc-ebpf-tutorial-zh)
 
 ## 8.7 continuous profiling
 -------
@@ -633,7 +636,7 @@ glcc 则实现了 eBPF 驱动和 libbpf 的支持, 允许 eBPF 程序无需修�
 
 | 项目 | 描述 | 支持 | 推荐星级 | Star 数量 |
 |:---:|:----:|:---:|:-------:|:--------:|
-| [pandaadir05/snoop](https://github.com/pandaadir05/snoop) | 基于 eBPF 的现代系统调用跟踪工具, 类似 strace 但具有实时 TUI 界面、智能过滤器、TLS 解密和可读输出。支持多种输出格式(raw、json、explain)、60+ 系统调用参数解码、容器支持、TLS 捕获、堆跟踪、记录回放和火焰图生成. 使用 Rust 和 aya 编写 eBPF 程序, 无需内核模块和 C 工具链. | 系统调用跟踪、性能分析 | ⭐ | 150 |
+| [pandaadir05/snoop](https://github.com/pandaadir05/snoop) | 基于 eBPF 的现代系统调用跟踪工具, 类似 strace 但具有实时 TUI 界面、智能过滤器、TLS 解密和可读输出. 支持多种输出格式(raw、json、explain)、60+ 系统调用参数解码、容器支持、TLS 捕获、堆跟踪、记录回放和火焰图生成. 使用 Rust 和 aya 编写 eBPF 程序, 无需内核模块和 C 工具链. | 系统调用跟踪、性能分析 | ⭐ | 150 |
 | [pktz](https://github.com/immanuwell/pktz) | 基于 eBPF 的网络流量监控工具, 提供进程级和连接级的实时流量监控. 核心功能包括: 实时 RX/TX 速率显示、连接详情查看、Unicode 图表、GeoIP 标记 + ASN 信息、DNS 解析. 支持三种模式: TUI 交互模式、Log 模式(NDJSON 输出)、Prometheus metrics 模式. 技术上基于 Go 语言 + eBPF 技术, 直接挂钩内核, 无需轮询 /proc, 无采样, 每个字节每个进程都不放过. 适用于网络流量监控、调试、安全审计等场景. | Linux | ⭐ | 83 |
 
 # 9 WASM(WebAssembly)
